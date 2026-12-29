@@ -11,4 +11,25 @@
   <PBB_WithFurniture>Place furniture</PBB_WithFurniture>
   <PBB_WithPower>Use electricity</PBB_WithPower>
   <PBB_WithFloors>Place floors</PBB_WithFloors>
+  <PBB_ShapeSquare>Square</PBB_ShapeSquare>
+  <PBB_ShapeRectangle>Rectangle</PBB_ShapeRectangle>
+  <PBB_ShapeRound>Round</PBB_ShapeRound>
+  <PBB_ShapeOther>Bases and other shapes</PBB_ShapeOther>
+  <PBB_ShapeDesc>Choose a ready-made plan of this shape.</PBB_ShapeDesc>
+  <PBB_LibraryTitle>Choose a plan</PBB_LibraryTitle>
+  <PBB_RoomAll>All rooms</PBB_RoomAll>
+  <PBB_RoomBase>Bases</PBB_RoomBase>
+  <PBB_RoomBedroom>Bedrooms</PBB_RoomBedroom>
+  <PBB_RoomBarracks>Barracks</PBB_RoomBarracks>
+  <PBB_RoomDining>Dining and recreation</PBB_RoomDining>
+  <PBB_RoomKitchen>Kitchens</PBB_RoomKitchen>
+  <PBB_RoomHospital>Infirmaries</PBB_RoomHospital>
+  <PBB_RoomWorkshop>Workshops</PBB_RoomWorkshop>
+  <PBB_RoomLaboratory>Laboratories</PBB_RoomLaboratory>
+  <PBB_RoomStorage>Storage</PBB_RoomStorage>
+  <PBB_RoomPrison>Prisons</PBB_RoomPrison>
+  <PBB_RoomGreenhouse>Greenhouses</PBB_RoomGreenhouse>
+  <PBB_RoomPower>Power</PBB_RoomPower>
+  <PBB_RoomBarn>Barns</PBB_RoomBarn>
+  <PBB_RoomEmpty>Empty rooms</PBB_RoomEmpty>
 </LanguageData>

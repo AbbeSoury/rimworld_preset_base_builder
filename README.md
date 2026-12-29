@@ -2,7 +2,9 @@
 
 Des pièces et des bases prêtes à poser : murs, portes, câbles et mobilier en un clic. Les colons n'ont plus qu'à construire.
 
-![Les plans](docs/plans.png)
+54 plans, rangés par forme puis par type de pièce : [carrés](docs/plans-carres.png), [rectangles](docs/plans-rectangles.png), [ronds](docs/plans-ronds.png), [bases et autres formes](docs/plans-autres.png).
+
+![Plans ronds](docs/plans-ronds.png)
 
 ## Installer
 
@@ -12,7 +14,7 @@ Des pièces et des bases prêtes à poser : murs, portes, câbles et mobilier en
 
 ## Utiliser
 
-Menu **Architecte > Préfabs**, choisis un plan, puis clique sur la carte.
+Menu **Architecte > Préfabs**, choisis une forme, un type de pièce et un plan, puis clique sur la carte.
 
 - **Q / E** (touches de rotation du jeu) tournent le plan.
 - Le panneau en bas à gauche règle le matériau des murs, celui des portes et meubles, et active ou non le mobilier, l'électricité et les sols (désactivés au départ, car ils coûtent cher).
@@ -22,7 +24,7 @@ Menu **Architecte > Préfabs**, choisis un plan, puis clique sur la carte.
 
 ## Ajouter ou modifier un plan
 
-Les plans sont décrits dans `tools/build_plans.py`. Après une modification, lance `python3 tools/build_plans.py` (Pillow requis) : le script vérifie les plans (chevauchements, accès, toit, électricité), puis régénère `Defs/PresetPlans.xml`, les icônes et l'image ci-dessus.
+Les plans sont décrits dans `tools/build_plans.py`. Après une modification, lance `python3 tools/build_plans.py` (Pillow requis) : le script vérifie les plans (chevauchements, accès, toit, établis à portée des caisses à outils, lits à côté d'un moniteur), place les câbles sous les murs, puis régénère `Defs/PresetPlans.xml`, les icônes et les images ci-dessus.
 
 ## Compiler
 

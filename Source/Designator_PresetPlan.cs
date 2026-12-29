@@ -29,7 +29,7 @@ public class Designator_PresetPlan : Designator
         this.plan = plan;
         defaultLabel = plan.LabelCap;
         defaultDesc = plan.description;
-        icon = plan.iconPath.NullOrEmpty() ? BaseContent.BadTex : ContentFinder<Texture2D>.Get(plan.iconPath);
+        icon = plan.Icon;
         soundDragSustain = SoundDefOf.Designate_DragStandard;
         soundDragChanged = SoundDefOf.Designate_DragStandard_Changed;
         soundSucceeded = SoundDefOf.Designate_PlaceBuilding;

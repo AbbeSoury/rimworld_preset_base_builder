@@ -2,41 +2,20 @@
 <!-- Généré par tools/build_plans.py -->
 <Defs>
   <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Shell13</defName>
-    <label>empty room 13x13</label>
-    <description>An empty 13x13 room with one door. Its roof needs no columns.</description>
-    <iconPath>PresetBaseBuilder/Shell13</iconPath>
-    <order>10</order>
-    <floor>WoodPlankFloor</floor>
-    <rows>
-      <li>#############</li>
-      <li>#...........#</li>
-      <li>#...........#</li>
-      <li>#...........#</li>
-      <li>#...........#</li>
-      <li>#...........#</li>
-      <li>#...........#</li>
-      <li>#...........#</li>
-      <li>#...........#</li>
-      <li>#...........#</li>
-      <li>#...........#</li>
-      <li>#...........#</li>
-      <li>######D######</li>
-    </rows>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
     <defName>PBB_Bedroom5</defName>
     <label>single bedroom 5x5</label>
     <description>A small, cheap bedroom for one colonist.</description>
     <iconPath>PresetBaseBuilder/Bedroom5</iconPath>
-    <order>20</order>
+    <order>10</order>
+    <shape>Square</shape>
+    <room>Bedroom</room>
     <floor>WoodPlankFloor</floor>
     <rows>
-      <li>%%%%%</li>
+      <li>#####</li>
       <li>#...#</li>
       <li>#...#</li>
       <li>#...#</li>
-      <li>##D##</li>
+      <li>%#D##</li>
     </rows>
     <things>
       <li><def>Bed</def><at>(1,2)</at><rot>South</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
@@ -51,16 +30,18 @@
     <label>double bedroom 7x7</label>
     <description>A comfortable bedroom for a couple.</description>
     <iconPath>PresetBaseBuilder/Bedroom7</iconPath>
-    <order>30</order>
+    <order>20</order>
+    <shape>Square</shape>
+    <room>Bedroom</room>
     <floor>WoodPlankFloor</floor>
     <rows>
-      <li>%%%%%%%</li>
+      <li>#######</li>
       <li>#.....#</li>
       <li>#.....#</li>
       <li>#.....#</li>
       <li>#.....#</li>
       <li>#.....#</li>
-      <li>###D###</li>
+      <li>%##D###</li>
     </rows>
     <things>
       <li><def>DoubleBed</def><at>(2,4)</at><rot>South</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
@@ -77,7 +58,9 @@
     <label>four bedrooms 13x13</label>
     <description>Four double bedrooms along a central corridor.</description>
     <iconPath>PresetBaseBuilder/Bedrooms13</iconPath>
-    <order>40</order>
+    <order>30</order>
+    <shape>Square</shape>
+    <room>Bedroom</room>
     <floor>WoodPlankFloor</floor>
     <rows>
       <li>#############</li>
@@ -85,9 +68,9 @@
       <li>#.....#.....#</li>
       <li>#.....#.....#</li>
       <li>#.....#.....#</li>
-      <li>%%%+%%%%%+%%%</li>
-      <li>D...........D</li>
       <li>###D#####D###</li>
+      <li>D...........D</li>
+      <li>###D#%###D###</li>
       <li>#.....#.....#</li>
       <li>#.....#.....#</li>
       <li>#.....#.....#</li>
@@ -122,11 +105,87 @@
     </things>
   </PresetBaseBuilder.PresetPlanDef>
   <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Bedrooms17</defName>
+    <label>eight bedrooms 17x17</label>
+    <description>Eight double bedrooms on both sides of a wide corridor.</description>
+    <iconPath>PresetBaseBuilder/Bedrooms17</iconPath>
+    <order>40</order>
+    <shape>Square</shape>
+    <room>Bedroom</room>
+    <floor>WoodPlankFloor</floor>
+    <rows>
+      <li>#################</li>
+      <li>#...#...#...#...#</li>
+      <li>#...#...#...#...#</li>
+      <li>#...#...#...#...#</li>
+      <li>#...#...#...#...#</li>
+      <li>#...#...#...#...#</li>
+      <li>##D###D###D###D##</li>
+      <li>#...............#</li>
+      <li>D...............D</li>
+      <li>#...............#</li>
+      <li>##D###D%%%D###D##</li>
+      <li>#...#...#...#...#</li>
+      <li>#...#...#...#...#</li>
+      <li>#...#...#...#...#</li>
+      <li>#...#...#...#...#</li>
+      <li>#...#...#...#...#</li>
+      <li>#################</li>
+    </rows>
+    <things>
+      <li><def>DoubleBed</def><at>(1,14)</at><rot>South</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(3,15)</at><rot>South</rot></li>
+      <li><def>Dresser</def><at>(1,12)</at><rot>East</rot></li>
+      <li><def>StandingLamp</def><at>(1,11)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(3,11)</at><rot>North</rot></li>
+      <li><def>DoubleBed</def><at>(1,1)</at><rot>North</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(3,1)</at><rot>North</rot></li>
+      <li><def>Dresser</def><at>(1,3)</at><rot>East</rot></li>
+      <li><def>StandingLamp</def><at>(1,5)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(3,5)</at><rot>North</rot></li>
+      <li><def>DoubleBed</def><at>(5,14)</at><rot>South</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(7,15)</at><rot>South</rot></li>
+      <li><def>Dresser</def><at>(5,12)</at><rot>East</rot></li>
+      <li><def>StandingLamp</def><at>(5,11)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(7,11)</at><rot>North</rot></li>
+      <li><def>DoubleBed</def><at>(5,1)</at><rot>North</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(7,1)</at><rot>North</rot></li>
+      <li><def>Dresser</def><at>(5,3)</at><rot>East</rot></li>
+      <li><def>StandingLamp</def><at>(5,5)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(7,5)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(4,9)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>DoubleBed</def><at>(9,14)</at><rot>South</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(11,15)</at><rot>South</rot></li>
+      <li><def>Dresser</def><at>(9,12)</at><rot>East</rot></li>
+      <li><def>StandingLamp</def><at>(9,11)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(11,11)</at><rot>North</rot></li>
+      <li><def>DoubleBed</def><at>(9,1)</at><rot>North</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(11,1)</at><rot>North</rot></li>
+      <li><def>Dresser</def><at>(9,3)</at><rot>East</rot></li>
+      <li><def>StandingLamp</def><at>(9,5)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(11,5)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(8,9)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>DoubleBed</def><at>(13,14)</at><rot>South</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(15,15)</at><rot>South</rot></li>
+      <li><def>Dresser</def><at>(13,12)</at><rot>East</rot></li>
+      <li><def>StandingLamp</def><at>(13,11)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(15,11)</at><rot>North</rot></li>
+      <li><def>DoubleBed</def><at>(13,1)</at><rot>North</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(15,1)</at><rot>North</rot></li>
+      <li><def>Dresser</def><at>(13,3)</at><rot>East</rot></li>
+      <li><def>StandingLamp</def><at>(13,5)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(15,5)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(12,9)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
     <defName>PBB_Barracks13</defName>
     <label>barracks 13x13</label>
     <description>Ten beds and a shared table under one roof.</description>
     <iconPath>PresetBaseBuilder/Barracks13</iconPath>
     <order>50</order>
+    <shape>Square</shape>
+    <room>Barracks</room>
     <floor>WoodPlankFloor</floor>
     <rows>
       <li>#############</li>
@@ -141,7 +200,7 @@
       <li>#...........#</li>
       <li>#...........#</li>
       <li>#...........#</li>
-      <li>%%%%%%+%%%%%%</li>
+      <li>#####%D######</li>
     </rows>
     <things>
       <li><def>Bed</def><at>(1,10)</at><rot>South</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
@@ -182,6 +241,8 @@
     <description>Sixteen seats, a chess table and a television corner.</description>
     <iconPath>PresetBaseBuilder/Dining13</iconPath>
     <order>60</order>
+    <shape>Square</shape>
+    <room>Dining</room>
     <floor>WoodPlankFloor</floor>
     <rows>
       <li>#############</li>
@@ -196,7 +257,7 @@
       <li>#...........#</li>
       <li>#...........#</li>
       <li>#...........#</li>
-      <li>%%%%%%+%%%%%%</li>
+      <li>#####%D######</li>
     </rows>
     <things>
       <li><def>Table2x4c</def><at>(2,8)</at><rot>East</rot></li>
@@ -236,11 +297,56 @@
     </things>
   </PresetBaseBuilder.PresetPlanDef>
   <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Recreation11</defName>
+    <label>recreation room 11x11</label>
+    <description>Billiards with room to play, chess, the game of Ur, television and books.</description>
+    <iconPath>PresetBaseBuilder/Recreation11</iconPath>
+    <order>70</order>
+    <shape>Square</shape>
+    <room>Dining</room>
+    <floor>WoodPlankFloor</floor>
+    <rows>
+      <li>###########</li>
+      <li>#.........#</li>
+      <li>#.........#</li>
+      <li>#.........#</li>
+      <li>#.........#</li>
+      <li>#.........#</li>
+      <li>#.........#</li>
+      <li>%.........#</li>
+      <li>%.........#</li>
+      <li>%.........#</li>
+      <li>%%%%#D#####</li>
+    </rows>
+    <things>
+      <li><def>BilliardsTable</def><at>(6,6)</at><rot>North</rot></li>
+      <li><def>ChessTable</def><at>(2,2)</at><rot>North</rot></li>
+      <li><def>DiningChair</def><at>(1,2)</at><rot>East</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(3,2)</at><rot>West</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>GameOfUrBoard</def><at>(8,2)</at><rot>North</rot></li>
+      <li><def>DiningChair</def><at>(7,2)</at><rot>East</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(9,2)</at><rot>West</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>TubeTelevision</def><at>(2,9)</at><rot>South</rot></li>
+      <li><def>Armchair</def><at>(1,6)</at><rot>North</rot><fallbacks><li>DiningChair</li><li>Stool</li></fallbacks></li>
+      <li><def>Armchair</def><at>(2,6)</at><rot>North</rot><fallbacks><li>DiningChair</li><li>Stool</li></fallbacks></li>
+      <li><def>Armchair</def><at>(3,6)</at><rot>North</rot><fallbacks><li>DiningChair</li><li>Stool</li></fallbacks></li>
+      <li><def>Bookcase</def><at>(4,9)</at><rot>South</rot></li>
+      <li><def>StandingLamp</def><at>(1,4)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(9,4)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(4,1)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(6,1)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(1,9)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(3,9)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
     <defName>PBB_Kitchen13</defName>
     <label>kitchen and freezer 13x13</label>
     <description>A clean kitchen, a separate butcher room and a freezer with two coolers. Set the coolers to a negative temperature.</description>
     <iconPath>PresetBaseBuilder/Kitchen13</iconPath>
-    <order>70</order>
+    <order>80</order>
+    <shape>Square</shape>
+    <room>Kitchen</room>
     <floor>SterileTile</floor>
     <rows>
       <li>#############</li>
@@ -249,7 +355,7 @@
       <li>#...........#</li>
       <li>#...........#</li>
       <li>#...........#</li>
-      <li>%%+%%%+%%%%%%</li>
+      <li>##D##%D######</li>
       <li>#...#.......#</li>
       <li>#...#.......#</li>
       <li>#...#.......#</li>
@@ -283,14 +389,53 @@
     </things>
   </PresetBaseBuilder.PresetPlanDef>
   <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Infirmary9</defName>
+    <label>compact infirmary 9x9</label>
+    <description>Seven medical beds around a single vitals monitor, with one side left open to reach it.</description>
+    <iconPath>PresetBaseBuilder/Infirmary9</iconPath>
+    <order>90</order>
+    <shape>Square</shape>
+    <room>Hospital</room>
+    <floor>SterileTile</floor>
+    <rows>
+      <li>%%#######</li>
+      <li>%.......#</li>
+      <li>%.......#</li>
+      <li>%.......#</li>
+      <li>%.......#</li>
+      <li>%.......#</li>
+      <li>%.......#</li>
+      <li>%.......#</li>
+      <li>%%##D####</li>
+    </rows>
+    <things>
+      <li><def>VitalsMonitor</def><at>(4,4)</at><rot>North</rot></li>
+      <li><def>HospitalBed</def><at>(3,5)</at><rot>North</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>HospitalBed</def><at>(4,5)</at><rot>North</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>HospitalBed</def><at>(5,5)</at><rot>North</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>HospitalBed</def><at>(3,2)</at><rot>South</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>HospitalBed</def><at>(4,2)</at><rot>South</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>HospitalBed</def><at>(5,2)</at><rot>South</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>HospitalBed</def><at>(2,4)</at><rot>West</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>ShelfSmall</def><at>(7,5)</at><rot>North</rot></li>
+      <li><def>ShelfSmall</def><at>(7,3)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(1,1)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(7,7)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(7,1)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(1,7)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
     <defName>PBB_Infirmary13</defName>
     <label>infirmary 13x13</label>
     <description>Eight medical beds with vitals monitors. Mark the beds as medical if normal beds were used instead.</description>
     <iconPath>PresetBaseBuilder/Infirmary13</iconPath>
-    <order>80</order>
+    <order>100</order>
+    <shape>Square</shape>
+    <room>Hospital</room>
     <floor>SterileTile</floor>
     <rows>
-      <li>%%%%%%%%%%%%%</li>
+      <li>%%%%#########</li>
       <li>%...........#</li>
       <li>%...........#</li>
       <li>%...........#</li>
@@ -302,7 +447,7 @@
       <li>%...........#</li>
       <li>%...........#</li>
       <li>%...........#</li>
-      <li>%%%%%%+%%%%%%</li>
+      <li>%%%%%%D######</li>
     </rows>
     <things>
       <li><def>HospitalBed</def><at>(2,10)</at><rot>South</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
@@ -334,10 +479,12 @@
     <label>workshop 13x13</label>
     <description>Five workbenches, tool cabinets and storage.</description>
     <iconPath>PresetBaseBuilder/Workshop13</iconPath>
-    <order>90</order>
+    <order>110</order>
+    <shape>Square</shape>
+    <room>Workshop</room>
     <floor>Concrete</floor>
     <rows>
-      <li>%%%%%%%%%%%%%</li>
+      <li>%%%%#########</li>
       <li>%...........#</li>
       <li>%...........#</li>
       <li>%...........#</li>
@@ -349,7 +496,7 @@
       <li>%...........#</li>
       <li>%...........#</li>
       <li>%...........#</li>
-      <li>%%%%%%+%%%%%%</li>
+      <li>%%%%%%D######</li>
     </rows>
     <things>
       <li><def>ElectricTailoringBench</def><at>(1,11)</at><rot>North</rot><fallbacks><li>HandTailoringBench</li></fallbacks></li>
@@ -377,63 +524,107 @@
     </things>
   </PresetBaseBuilder.PresetPlanDef>
   <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Lab9x7</defName>
-    <label>simple laboratory 9x7</label>
-    <description>Two simple research benches.</description>
-    <iconPath>PresetBaseBuilder/Lab9x7</iconPath>
-    <order>100</order>
+    <defName>PBB_Lab7</defName>
+    <label>small laboratory 7x7</label>
+    <description>One simple research bench and books, for the first days.</description>
+    <iconPath>PresetBaseBuilder/Lab7</iconPath>
+    <order>120</order>
+    <shape>Square</shape>
+    <room>Laboratory</room>
     <floor>WoodPlankFloor</floor>
     <rows>
-      <li>%%%%%%%%%</li>
-      <li>#.......#</li>
-      <li>#.......#</li>
-      <li>#.......#</li>
-      <li>#.......#</li>
-      <li>#.......#</li>
-      <li>####D####</li>
+      <li>#######</li>
+      <li>#.....#</li>
+      <li>#.....#</li>
+      <li>#.....#</li>
+      <li>#.....#</li>
+      <li>#.....#</li>
+      <li>%##D###</li>
     </rows>
     <things>
-      <li><def>SimpleResearchBench</def><at>(1,4)</at><rot>North</rot></li>
-      <li><def>Stool</def><at>(2,3)</at><rot>North</rot></li>
-      <li><def>SimpleResearchBench</def><at>(5,4)</at><rot>North</rot></li>
-      <li><def>Stool</def><at>(6,3)</at><rot>North</rot></li>
-      <li><def>StandingLamp</def><at>(4,5)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
-      <li><def>Heater</def><at>(1,1)</at><rot>North</rot></li>
-      <li><def>Bookcase</def><at>(6,1)</at><rot>North</rot></li>
+      <li><def>SimpleResearchBench</def><at>(2,4)</at><rot>North</rot></li>
+      <li><def>Stool</def><at>(3,3)</at><rot>North</rot></li>
+      <li><def>Bookcase</def><at>(1,1)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(5,5)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(5,1)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(1,5)</at><rot>North</rot></li>
     </things>
   </PresetBaseBuilder.PresetPlanDef>
   <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_HiTechLab14x9</defName>
-    <label>hi-tech laboratory 14x9</label>
-    <description>Two hi-tech research benches sharing a multi-analyzer.</description>
-    <iconPath>PresetBaseBuilder/HiTechLab14x9</iconPath>
-    <order>110</order>
+    <defName>PBB_HiTechLab14</defName>
+    <label>hi-tech laboratory 14x14</label>
+    <description>Four hi-tech research benches and two multi-analyzers. A single door keeps the dirt out.</description>
+    <iconPath>PresetBaseBuilder/HiTechLab14</iconPath>
+    <order>130</order>
+    <shape>Square</shape>
+    <room>Laboratory</room>
     <floor>SterileTile</floor>
     <rows>
+      <li>##############</li>
+      <li>#............#</li>
+      <li>#............#</li>
+      <li>#............#</li>
+      <li>#............#</li>
+      <li>#............#</li>
+      <li>#............#</li>
+      <li>D............#</li>
+      <li>%............%</li>
+      <li>%............%</li>
+      <li>%............%</li>
+      <li>%............%</li>
+      <li>%............%</li>
       <li>%%%%%%%%%%%%%%</li>
-      <li>#............#</li>
-      <li>#............#</li>
-      <li>#............#</li>
-      <li>#............#</li>
-      <li>#............#</li>
-      <li>#............#</li>
-      <li>#............#</li>
-      <li>######D#######</li>
     </rows>
     <things>
-      <li><def>HiTechResearchBench</def><at>(1,6)</at><rot>North</rot></li>
-      <li><def>Stool</def><at>(3,5)</at><rot>North</rot></li>
-      <li><def>HiTechResearchBench</def><at>(8,6)</at><rot>North</rot></li>
-      <li><def>Stool</def><at>(10,5)</at><rot>North</rot></li>
-      <li><def>MultiAnalyzer</def><at>(6,6)</at><rot>North</rot></li>
-      <li><def>StandingLamp</def><at>(1,4)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
-      <li><def>StandingLamp</def><at>(12,4)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
-      <li><def>Heater</def><at>(1,3)</at><rot>North</rot></li>
-      <li><def>Heater</def><at>(12,3)</at><rot>North</rot></li>
-      <li><def>Bookcase</def><at>(3,1)</at><rot>North</rot></li>
-      <li><def>Bookcase</def><at>(9,1)</at><rot>North</rot></li>
-      <li><def>PlantPot</def><at>(1,1)</at><rot>North</rot></li>
-      <li><def>PlantPot</def><at>(12,1)</at><rot>North</rot></li>
+      <li><def>HiTechResearchBench</def><at>(1,11)</at><rot>North</rot></li>
+      <li><def>Stool</def><at>(3,10)</at><rot>North</rot></li>
+      <li><def>HiTechResearchBench</def><at>(1,1)</at><rot>South</rot></li>
+      <li><def>Stool</def><at>(3,3)</at><rot>South</rot></li>
+      <li><def>HiTechResearchBench</def><at>(8,11)</at><rot>North</rot></li>
+      <li><def>Stool</def><at>(10,10)</at><rot>North</rot></li>
+      <li><def>HiTechResearchBench</def><at>(8,1)</at><rot>South</rot></li>
+      <li><def>Stool</def><at>(10,3)</at><rot>South</rot></li>
+      <li><def>MultiAnalyzer</def><at>(6,11)</at><rot>North</rot></li>
+      <li><def>MultiAnalyzer</def><at>(6,1)</at><rot>North</rot></li>
+      <li><def>Bookcase</def><at>(6,6)</at><rot>East</rot></li>
+      <li><def>Bookcase</def><at>(7,6)</at><rot>West</rot></li>
+      <li><def>StandingLamp</def><at>(3,6)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(10,6)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(12,8)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(1,8)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(1,4)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(12,5)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(1,9)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(12,9)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(12,4)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Warehouse7</defName>
+    <label>storeroom 7x7</label>
+    <description>Six shelves for a small colony.</description>
+    <iconPath>PresetBaseBuilder/Warehouse7</iconPath>
+    <order>140</order>
+    <shape>Square</shape>
+    <room>Storage</room>
+    <floor>Concrete</floor>
+    <rows>
+      <li>#######</li>
+      <li>#.....#</li>
+      <li>#.....#</li>
+      <li>#.....#</li>
+      <li>#.....#</li>
+      <li>#.....#</li>
+      <li>%##D###</li>
+    </rows>
+    <things>
+      <li><def>Shelf</def><at>(1,1)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(4,1)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(1,3)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(4,3)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(1,5)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(4,5)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(3,5)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
     </things>
   </PresetBaseBuilder.PresetPlanDef>
   <PresetBaseBuilder.PresetPlanDef>
@@ -441,7 +632,9 @@
     <label>warehouse 13x13</label>
     <description>Twenty-four shelves with aisles and two doors.</description>
     <iconPath>PresetBaseBuilder/Warehouse13</iconPath>
-    <order>120</order>
+    <order>150</order>
+    <shape>Square</shape>
+    <room>Storage</room>
     <floor>Concrete</floor>
     <rows>
       <li>######D######</li>
@@ -456,7 +649,7 @@
       <li>#...........#</li>
       <li>#...........#</li>
       <li>#...........#</li>
-      <li>%%%%%%+%%%%%%</li>
+      <li>#####%D######</li>
     </rows>
     <things>
       <li><def>Shelf</def><at>(1,1)</at><rot>North</rot></li>
@@ -488,16 +681,1106 @@
     </things>
   </PresetBaseBuilder.PresetPlanDef>
   <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Rotunda13</defName>
-    <label>round hall 13x13</label>
-    <description>An octagonal dining hall around a large table.</description>
-    <iconPath>PresetBaseBuilder/Rotunda13</iconPath>
-    <order>130</order>
+    <defName>PBB_Prison13</defName>
+    <label>prison 13x13</label>
+    <description>Four cells and a single way out. Each cell has a bed, a table, a chair and a light. Set the beds for prisoners once built.</description>
+    <iconPath>PresetBaseBuilder/Prison13</iconPath>
+    <order>160</order>
+    <shape>Square</shape>
+    <room>Prison</room>
+    <floor>Concrete</floor>
+    <rows>
+      <li>#############</li>
+      <li>#.....#.....#</li>
+      <li>#.....#.....#</li>
+      <li>#.....#.....#</li>
+      <li>#.....#.....#</li>
+      <li>###D#####D###</li>
+      <li>D...........#</li>
+      <li>###D#%###D###</li>
+      <li>#.....#.....#</li>
+      <li>#.....#.....#</li>
+      <li>#.....#.....#</li>
+      <li>#.....#.....#</li>
+      <li>#############</li>
+    </rows>
+    <things>
+      <li><def>Bed</def><at>(1,10)</at><rot>South</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(2,11)</at><rot>South</rot></li>
+      <li><def>Table1x2c</def><at>(5,10)</at><rot>North</rot></li>
+      <li><def>DiningChair</def><at>(4,10)</at><rot>East</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(5,8)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(1,8)</at><rot>North</rot></li>
+      <li><def>Bed</def><at>(1,1)</at><rot>North</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(2,1)</at><rot>North</rot></li>
+      <li><def>Table1x2c</def><at>(5,1)</at><rot>North</rot></li>
+      <li><def>DiningChair</def><at>(4,2)</at><rot>East</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(5,4)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(1,4)</at><rot>North</rot></li>
+      <li><def>Bed</def><at>(7,10)</at><rot>South</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(8,11)</at><rot>South</rot></li>
+      <li><def>Table1x2c</def><at>(11,10)</at><rot>North</rot></li>
+      <li><def>DiningChair</def><at>(10,10)</at><rot>East</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(11,8)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(7,8)</at><rot>North</rot></li>
+      <li><def>Bed</def><at>(7,1)</at><rot>North</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(8,1)</at><rot>North</rot></li>
+      <li><def>Table1x2c</def><at>(11,1)</at><rot>North</rot></li>
+      <li><def>DiningChair</def><at>(10,2)</at><rot>East</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(11,4)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(7,4)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Greenhouse13</defName>
+    <label>greenhouse 13x13</label>
+    <description>Twenty-four hydroponics basins fill the light of one sun lamp. Colonists step over the basins to work.</description>
+    <iconPath>PresetBaseBuilder/Greenhouse13</iconPath>
+    <order>170</order>
+    <shape>Square</shape>
+    <room>Greenhouse</room>
+    <floor>Concrete</floor>
+    <rows>
+      <li>#############</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%...........%</li>
+      <li>%+%%%%%%%%%%%</li>
+    </rows>
+    <things>
+      <li><def>SunLamp</def><at>(6,6)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(1,4)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(1,8)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(2,2)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(2,6)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(2,7)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(2,9)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(2,10)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(3,2)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(4,1)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(4,5)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(4,11)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(5,1)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(5,8)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(6,1)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(6,7)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(6,9)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(6,10)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(7,1)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(7,6)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(8,1)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(9,2)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(10,2)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(10,7)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(11,4)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(1,11)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(11,1)</at><rot>North</rot></li>
+      <li><def>FirefoamPopper</def><at>(11,11)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Power9</defName>
+    <label>power room 9x9</label>
+    <description>Two wood-fired generators, six batteries and a firefoam popper. Use stone walls.</description>
+    <iconPath>PresetBaseBuilder/Power9</iconPath>
+    <order>180</order>
+    <shape>Square</shape>
+    <room>Power</room>
+    <floor>Concrete</floor>
+    <rows>
+      <li>#########</li>
+      <li>#.......#</li>
+      <li>%.......%</li>
+      <li>%.......%</li>
+      <li>%.......%</li>
+      <li>%.......%</li>
+      <li>%.......%</li>
+      <li>%.......%</li>
+      <li>%%%%+%%%%</li>
+    </rows>
+    <things>
+      <li><def>WoodFiredGenerator</def><at>(1,6)</at><rot>North</rot></li>
+      <li><def>WoodFiredGenerator</def><at>(6,6)</at><rot>North</rot></li>
+      <li><def>Battery</def><at>(1,1)</at><rot>North</rot></li>
+      <li><def>Battery</def><at>(2,1)</at><rot>North</rot></li>
+      <li><def>Battery</def><at>(3,1)</at><rot>North</rot></li>
+      <li><def>Battery</def><at>(5,1)</at><rot>North</rot></li>
+      <li><def>Battery</def><at>(6,1)</at><rot>North</rot></li>
+      <li><def>Battery</def><at>(7,1)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(4,7)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>FirefoamPopper</def><at>(4,4)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Barn13</defName>
+    <label>barn 13x13</label>
+    <description>Twenty-four sleeping boxes, shelves for hay and heating.</description>
+    <iconPath>PresetBaseBuilder/Barn13</iconPath>
+    <order>190</order>
+    <shape>Square</shape>
+    <room>Barn</room>
+    <floor>StrawMatting</floor>
+    <rows>
+      <li>#############</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%%%%%%D######</li>
+    </rows>
+    <things>
+      <li><def>AnimalSleepingBox</def><at>(2,3)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(3,3)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(4,3)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(8,3)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(9,3)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(10,3)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(2,5)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(3,5)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(4,5)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(8,5)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(9,5)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(10,5)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(2,7)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(3,7)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(4,7)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(8,7)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(9,7)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(10,7)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(2,9)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(3,9)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(4,9)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(8,9)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(9,9)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(10,9)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>Shelf</def><at>(1,11)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(3,11)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(8,11)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(10,11)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(6,11)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(1,1)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(11,1)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(1,6)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(11,6)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Shell7</defName>
+    <label>empty room 7x7</label>
+    <description>A small empty room with one door.</description>
+    <iconPath>PresetBaseBuilder/Shell7</iconPath>
+    <order>200</order>
+    <shape>Square</shape>
+    <room>Empty</room>
+    <floor>WoodPlankFloor</floor>
+    <rows>
+      <li>#######</li>
+      <li>#.....#</li>
+      <li>#.....#</li>
+      <li>#.....#</li>
+      <li>#.....#</li>
+      <li>#.....#</li>
+      <li>###D###</li>
+    </rows>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Shell13</defName>
+    <label>empty room 13x13</label>
+    <description>An empty 13x13 room with one door. Its roof needs no columns.</description>
+    <iconPath>PresetBaseBuilder/Shell13</iconPath>
+    <order>210</order>
+    <shape>Square</shape>
+    <room>Empty</room>
+    <floor>WoodPlankFloor</floor>
+    <rows>
+      <li>#############</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>######D######</li>
+    </rows>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Bedroom5x7</defName>
+    <label>double bedroom 5x7</label>
+    <description>A 3x5 interior, the cheapest size that can become very impressive once decorated.</description>
+    <iconPath>PresetBaseBuilder/Bedroom5x7</iconPath>
+    <order>220</order>
+    <shape>Rectangle</shape>
+    <room>Bedroom</room>
+    <floor>WoodPlankFloor</floor>
+    <rows>
+      <li>#####</li>
+      <li>#...#</li>
+      <li>#...#</li>
+      <li>#...#</li>
+      <li>#...#</li>
+      <li>#...#</li>
+      <li>%#D##</li>
+    </rows>
+    <things>
+      <li><def>DoubleBed</def><at>(1,4)</at><rot>South</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(3,5)</at><rot>South</rot></li>
+      <li><def>Dresser</def><at>(1,2)</at><rot>East</rot></li>
+      <li><def>StandingLamp</def><at>(1,1)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(3,1)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(3,2)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Bedrooms13x17</defName>
+    <label>six bedrooms 13x17</label>
+    <description>Six double bedrooms on both sides of a wide corridor.</description>
+    <iconPath>PresetBaseBuilder/Bedrooms13x17</iconPath>
+    <order>230</order>
+    <shape>Rectangle</shape>
+    <room>Bedroom</room>
+    <floor>WoodPlankFloor</floor>
+    <rows>
+      <li>#############</li>
+      <li>#...#...#...#</li>
+      <li>#...#...#...#</li>
+      <li>#...#...#...#</li>
+      <li>#...#...#...#</li>
+      <li>#...#...#...#</li>
+      <li>##D###D###D##</li>
+      <li>#...........#</li>
+      <li>D...........D</li>
+      <li>#...........#</li>
+      <li>##D##%D###D##</li>
+      <li>#...#...#...#</li>
+      <li>#...#...#...#</li>
+      <li>#...#...#...#</li>
+      <li>#...#...#...#</li>
+      <li>#...#...#...#</li>
+      <li>#############</li>
+    </rows>
+    <things>
+      <li><def>DoubleBed</def><at>(1,14)</at><rot>South</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(3,15)</at><rot>South</rot></li>
+      <li><def>Dresser</def><at>(1,12)</at><rot>East</rot></li>
+      <li><def>StandingLamp</def><at>(1,11)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(3,11)</at><rot>North</rot></li>
+      <li><def>DoubleBed</def><at>(1,1)</at><rot>North</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(3,1)</at><rot>North</rot></li>
+      <li><def>Dresser</def><at>(1,3)</at><rot>East</rot></li>
+      <li><def>StandingLamp</def><at>(1,5)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(3,5)</at><rot>North</rot></li>
+      <li><def>DoubleBed</def><at>(5,14)</at><rot>South</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(7,15)</at><rot>South</rot></li>
+      <li><def>Dresser</def><at>(5,12)</at><rot>East</rot></li>
+      <li><def>StandingLamp</def><at>(5,11)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(7,11)</at><rot>North</rot></li>
+      <li><def>DoubleBed</def><at>(5,1)</at><rot>North</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(7,1)</at><rot>North</rot></li>
+      <li><def>Dresser</def><at>(5,3)</at><rot>East</rot></li>
+      <li><def>StandingLamp</def><at>(5,5)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(7,5)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(4,9)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>DoubleBed</def><at>(9,14)</at><rot>South</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(11,15)</at><rot>South</rot></li>
+      <li><def>Dresser</def><at>(9,12)</at><rot>East</rot></li>
+      <li><def>StandingLamp</def><at>(9,11)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(11,11)</at><rot>North</rot></li>
+      <li><def>DoubleBed</def><at>(9,1)</at><rot>North</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(11,1)</at><rot>North</rot></li>
+      <li><def>Dresser</def><at>(9,3)</at><rot>East</rot></li>
+      <li><def>StandingLamp</def><at>(9,5)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(11,5)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(8,9)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Barracks17x9</defName>
+    <label>barracks 17x9</label>
+    <description>Fourteen beds in two rows with a wide aisle.</description>
+    <iconPath>PresetBaseBuilder/Barracks17x9</iconPath>
+    <order>240</order>
+    <shape>Rectangle</shape>
+    <room>Barracks</room>
+    <floor>WoodPlankFloor</floor>
+    <rows>
+      <li>#################</li>
+      <li>#...............#</li>
+      <li>#...............#</li>
+      <li>#...............#</li>
+      <li>#...............#</li>
+      <li>#...............#</li>
+      <li>#...............#</li>
+      <li>%...............%</li>
+      <li>%%%%%%%%+%%%%%%%%</li>
+    </rows>
+    <things>
+      <li><def>Bed</def><at>(1,6)</at><rot>South</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(3,6)</at><rot>South</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(5,6)</at><rot>South</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(7,6)</at><rot>South</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(9,6)</at><rot>South</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(11,6)</at><rot>South</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(13,6)</at><rot>South</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(15,6)</at><rot>South</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(2,7)</at><rot>South</rot></li>
+      <li><def>EndTable</def><at>(6,7)</at><rot>South</rot></li>
+      <li><def>EndTable</def><at>(10,7)</at><rot>South</rot></li>
+      <li><def>EndTable</def><at>(14,7)</at><rot>South</rot></li>
+      <li><def>Bed</def><at>(1,1)</at><rot>North</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(3,1)</at><rot>North</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(5,1)</at><rot>North</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(11,1)</at><rot>North</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(13,1)</at><rot>North</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(15,1)</at><rot>North</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(2,1)</at><rot>North</rot></li>
+      <li><def>EndTable</def><at>(6,1)</at><rot>North</rot></li>
+      <li><def>EndTable</def><at>(10,1)</at><rot>North</rot></li>
+      <li><def>EndTable</def><at>(14,1)</at><rot>North</rot></li>
+      <li><def>Dresser</def><at>(1,4)</at><rot>East</rot></li>
+      <li><def>Dresser</def><at>(15,4)</at><rot>West</rot></li>
+      <li><def>StandingLamp</def><at>(4,7)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(12,7)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(4,1)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(12,1)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(7,1)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(9,1)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Dining19x11</defName>
+    <label>great hall 19x11</label>
+    <description>Twenty-four seats, chess, the game of Ur and a television corner.</description>
+    <iconPath>PresetBaseBuilder/Dining19x11</iconPath>
+    <order>250</order>
+    <shape>Rectangle</shape>
+    <room>Dining</room>
+    <floor>WoodPlankFloor</floor>
+    <rows>
+      <li>###################</li>
+      <li>#.................#</li>
+      <li>#.................#</li>
+      <li>#.................#</li>
+      <li>#.................#</li>
+      <li>#.................#</li>
+      <li>#.................#</li>
+      <li>#.................#</li>
+      <li>#.................#</li>
+      <li>#.................#</li>
+      <li>#######%%+%%#######</li>
+    </rows>
+    <things>
+      <li><def>Table2x4c</def><at>(2,7)</at><rot>East</rot></li>
+      <li><def>DiningChair</def><at>(2,9)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(3,9)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(4,9)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(5,9)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(2,6)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(3,6)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(4,6)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(5,6)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>Table2x4c</def><at>(8,7)</at><rot>East</rot></li>
+      <li><def>DiningChair</def><at>(8,9)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(9,9)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(10,9)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(11,9)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(8,6)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(9,6)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(10,6)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(11,6)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>Table2x4c</def><at>(14,7)</at><rot>East</rot></li>
+      <li><def>DiningChair</def><at>(14,9)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(15,9)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(16,9)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(17,9)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(14,6)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(15,6)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(16,6)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(17,6)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>ChessTable</def><at>(2,3)</at><rot>North</rot></li>
+      <li><def>DiningChair</def><at>(1,3)</at><rot>East</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(3,3)</at><rot>West</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>GameOfUrBoard</def><at>(6,3)</at><rot>North</rot></li>
+      <li><def>DiningChair</def><at>(5,3)</at><rot>East</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(7,3)</at><rot>West</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>TubeTelevision</def><at>(14,1)</at><rot>North</rot></li>
+      <li><def>Armchair</def><at>(13,4)</at><rot>South</rot><fallbacks><li>DiningChair</li><li>Stool</li></fallbacks></li>
+      <li><def>Armchair</def><at>(14,4)</at><rot>South</rot><fallbacks><li>DiningChair</li><li>Stool</li></fallbacks></li>
+      <li><def>Armchair</def><at>(15,4)</at><rot>South</rot><fallbacks><li>DiningChair</li><li>Stool</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(4,1)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(11,3)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(1,5)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(17,5)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(8,1)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(10,1)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(1,1)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(17,1)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(1,9)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Kitchen17x9</defName>
+    <label>kitchen and freezer 17x9</label>
+    <description>Freezer on the left with the butcher table and a door outside for game, clean kitchen on the right. Set the coolers to a negative temperature.</description>
+    <iconPath>PresetBaseBuilder/Kitchen17x9</iconPath>
+    <order>260</order>
+    <shape>Rectangle</shape>
+    <room>Kitchen</room>
+    <floor>SterileTile</floor>
+    <rows>
+      <li>######%%#########</li>
+      <li>#.......#.......#</li>
+      <li>#.......#.......#</li>
+      <li>#.......#.......#</li>
+      <li>#.......#.......#</li>
+      <li>#.......D.......#</li>
+      <li>#.......#.......#</li>
+      <li>#.......#.......#</li>
+      <li>######D#####D####</li>
+    </rows>
+    <things>
+      <li><def>Cooler</def><at>(0,3)</at><rot>West</rot></li>
+      <li><def>Cooler</def><at>(0,5)</at><rot>West</rot></li>
+      <li><def>Shelf</def><at>(2,7)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(4,7)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(6,7)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(3,5)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(5,5)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(1,7)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>TableButcher</def><at>(2,1)</at><rot>South</rot></li>
+      <li><def>Stool</def><at>(3,2)</at><rot>South</rot></li>
+      <li><def>ElectricStove</def><at>(9,7)</at><rot>North</rot><fallbacks><li>FueledStove</li></fallbacks></li>
+      <li><def>Stool</def><at>(10,6)</at><rot>North</rot></li>
+      <li><def>ElectricStove</def><at>(13,7)</at><rot>North</rot><fallbacks><li>FueledStove</li></fallbacks></li>
+      <li><def>Stool</def><at>(14,6)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(9,1)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(14,1)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(12,7)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Infirmary15x9</defName>
+    <label>infirmary 15x9</label>
+    <description>Ten medical beds in pairs, one vitals monitor between each pair.</description>
+    <iconPath>PresetBaseBuilder/Infirmary15x9</iconPath>
+    <order>270</order>
+    <shape>Rectangle</shape>
+    <room>Hospital</room>
+    <floor>SterileTile</floor>
+    <rows>
+      <li>%%%%%%%%%%%%%%%</li>
+      <li>%.............%</li>
+      <li>#.............#</li>
+      <li>#.............#</li>
+      <li>#.............#</li>
+      <li>#.............#</li>
+      <li>#.............#</li>
+      <li>#.............#</li>
+      <li>#######D#######</li>
+    </rows>
+    <things>
+      <li><def>HospitalBed</def><at>(2,6)</at><rot>South</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>HospitalBed</def><at>(4,6)</at><rot>South</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>VitalsMonitor</def><at>(3,7)</at><rot>South</rot></li>
+      <li><def>HospitalBed</def><at>(6,6)</at><rot>South</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>HospitalBed</def><at>(8,6)</at><rot>South</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>VitalsMonitor</def><at>(7,7)</at><rot>South</rot></li>
+      <li><def>HospitalBed</def><at>(10,6)</at><rot>South</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>HospitalBed</def><at>(12,6)</at><rot>South</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>VitalsMonitor</def><at>(11,7)</at><rot>South</rot></li>
+      <li><def>HospitalBed</def><at>(2,1)</at><rot>North</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>HospitalBed</def><at>(4,1)</at><rot>North</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>VitalsMonitor</def><at>(3,1)</at><rot>North</rot></li>
+      <li><def>HospitalBed</def><at>(10,1)</at><rot>North</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>HospitalBed</def><at>(12,1)</at><rot>North</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>VitalsMonitor</def><at>(11,1)</at><rot>North</rot></li>
+      <li><def>ShelfSmall</def><at>(6,1)</at><rot>North</rot></li>
+      <li><def>ShelfSmall</def><at>(8,1)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(1,4)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(13,4)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(1,7)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(13,7)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(1,1)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(13,1)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Workshop17x9</defName>
+    <label>workshop 17x9</label>
+    <description>Six workbenches, each within reach of two tool cabinets.</description>
+    <iconPath>PresetBaseBuilder/Workshop17x9</iconPath>
+    <order>280</order>
+    <shape>Rectangle</shape>
+    <room>Workshop</room>
+    <floor>Concrete</floor>
+    <rows>
+      <li>%%%%%%%%%%%%%%%%%</li>
+      <li>%...............%</li>
+      <li>#...............#</li>
+      <li>#...............#</li>
+      <li>#...............#</li>
+      <li>#...............#</li>
+      <li>#...............#</li>
+      <li>#...............#</li>
+      <li>########D########</li>
+    </rows>
+    <things>
+      <li><def>ElectricTailoringBench</def><at>(1,7)</at><rot>North</rot><fallbacks><li>HandTailoringBench</li></fallbacks></li>
+      <li><def>Stool</def><at>(2,6)</at><rot>North</rot></li>
+      <li><def>TableMachining</def><at>(6,7)</at><rot>North</rot></li>
+      <li><def>Stool</def><at>(7,6)</at><rot>North</rot></li>
+      <li><def>FabricationBench</def><at>(11,6)</at><rot>North</rot></li>
+      <li><def>Stool</def><at>(13,5)</at><rot>North</rot></li>
+      <li><def>TableStonecutter</def><at>(1,1)</at><rot>South</rot></li>
+      <li><def>Stool</def><at>(2,2)</at><rot>South</rot></li>
+      <li><def>ElectricSmithy</def><at>(5,1)</at><rot>South</rot><fallbacks><li>FueledSmithy</li></fallbacks></li>
+      <li><def>Stool</def><at>(6,2)</at><rot>South</rot></li>
+      <li><def>DrugLab</def><at>(10,1)</at><rot>South</rot></li>
+      <li><def>Stool</def><at>(11,2)</at><rot>South</rot></li>
+      <li><def>ToolCabinet</def><at>(6,4)</at><rot>North</rot></li>
+      <li><def>ToolCabinet</def><at>(8,4)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(13,1)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(4,7)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(9,7)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(4,1)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(15,1)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(1,4)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(15,4)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Lab9x7</defName>
+    <label>simple laboratory 9x7</label>
+    <description>Two simple research benches.</description>
+    <iconPath>PresetBaseBuilder/Lab9x7</iconPath>
+    <order>290</order>
+    <shape>Rectangle</shape>
+    <room>Laboratory</room>
+    <floor>WoodPlankFloor</floor>
+    <rows>
+      <li>#########</li>
+      <li>#.......#</li>
+      <li>#.......#</li>
+      <li>#.......#</li>
+      <li>#.......#</li>
+      <li>#.......#</li>
+      <li>%###D####</li>
+    </rows>
+    <things>
+      <li><def>SimpleResearchBench</def><at>(1,4)</at><rot>North</rot></li>
+      <li><def>Stool</def><at>(2,3)</at><rot>North</rot></li>
+      <li><def>SimpleResearchBench</def><at>(5,4)</at><rot>North</rot></li>
+      <li><def>Stool</def><at>(6,3)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(4,5)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(1,1)</at><rot>North</rot></li>
+      <li><def>Bookcase</def><at>(6,1)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_HiTechLab14x9</defName>
+    <label>hi-tech laboratory 14x9</label>
+    <description>Two hi-tech research benches sharing a multi-analyzer.</description>
+    <iconPath>PresetBaseBuilder/HiTechLab14x9</iconPath>
+    <order>300</order>
+    <shape>Rectangle</shape>
+    <room>Laboratory</room>
+    <floor>SterileTile</floor>
+    <rows>
+      <li>##############</li>
+      <li>#............#</li>
+      <li>#............#</li>
+      <li>#............#</li>
+      <li>#............#</li>
+      <li>#............#</li>
+      <li>#............#</li>
+      <li>#............#</li>
+      <li>######+#######</li>
+    </rows>
+    <things>
+      <li><def>HiTechResearchBench</def><at>(1,6)</at><rot>North</rot></li>
+      <li><def>Stool</def><at>(3,5)</at><rot>North</rot></li>
+      <li><def>HiTechResearchBench</def><at>(8,6)</at><rot>North</rot></li>
+      <li><def>Stool</def><at>(10,5)</at><rot>North</rot></li>
+      <li><def>MultiAnalyzer</def><at>(6,6)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(1,4)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(12,4)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(1,3)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(12,3)</at><rot>North</rot></li>
+      <li><def>Bookcase</def><at>(3,1)</at><rot>North</rot></li>
+      <li><def>Bookcase</def><at>(9,1)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(1,1)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(12,1)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Warehouse19x9</defName>
+    <label>warehouse 19x9</label>
+    <description>Thirty-two shelves with aisles and two doors.</description>
+    <iconPath>PresetBaseBuilder/Warehouse19x9</iconPath>
+    <order>310</order>
+    <shape>Rectangle</shape>
+    <room>Storage</room>
+    <floor>Concrete</floor>
+    <rows>
+      <li>#########D#########</li>
+      <li>#.................#</li>
+      <li>#.................#</li>
+      <li>#.................#</li>
+      <li>#.................#</li>
+      <li>#.................#</li>
+      <li>#.................#</li>
+      <li>#.................#</li>
+      <li>#######%%+%%#######</li>
+    </rows>
+    <things>
+      <li><def>Shelf</def><at>(1,1)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(3,1)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(5,1)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(7,1)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(10,1)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(12,1)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(14,1)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(16,1)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(1,3)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(3,3)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(5,3)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(7,3)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(10,3)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(12,3)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(14,3)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(16,3)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(1,5)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(3,5)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(5,5)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(7,5)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(10,5)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(12,5)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(14,5)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(16,5)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(1,7)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(3,7)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(5,7)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(7,7)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(10,7)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(12,7)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(14,7)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(16,7)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(1,4)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(17,4)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Prison17x9</defName>
+    <label>prison 17x9</label>
+    <description>Four cells along one corridor. Each cell has a bed, a table, a chair and a light. Set the beds for prisoners once built.</description>
+    <iconPath>PresetBaseBuilder/Prison17x9</iconPath>
+    <order>320</order>
+    <shape>Rectangle</shape>
+    <room>Prison</room>
+    <floor>Concrete</floor>
+    <rows>
+      <li>#################</li>
+      <li>#...#...#...#...#</li>
+      <li>#...#...#...#...#</li>
+      <li>#...#...#...#...#</li>
+      <li>#...#...#...#...#</li>
+      <li>##D###D###D###D##</li>
+      <li>#...............#</li>
+      <li>#...............#</li>
+      <li>#######%+%#######</li>
+    </rows>
+    <things>
+      <li><def>Bed</def><at>(1,6)</at><rot>South</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Table1x2c</def><at>(3,6)</at><rot>North</rot></li>
+      <li><def>DiningChair</def><at>(3,5)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(1,4)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(3,4)</at><rot>North</rot></li>
+      <li><def>Bed</def><at>(5,6)</at><rot>South</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Table1x2c</def><at>(7,6)</at><rot>North</rot></li>
+      <li><def>DiningChair</def><at>(7,5)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(5,4)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(7,4)</at><rot>North</rot></li>
+      <li><def>Bed</def><at>(9,6)</at><rot>South</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Table1x2c</def><at>(11,6)</at><rot>North</rot></li>
+      <li><def>DiningChair</def><at>(11,5)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(9,4)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(11,4)</at><rot>North</rot></li>
+      <li><def>Bed</def><at>(13,6)</at><rot>South</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Table1x2c</def><at>(15,6)</at><rot>North</rot></li>
+      <li><def>DiningChair</def><at>(15,5)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(13,4)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(15,4)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(1,1)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(15,1)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Greenhouse24x13</defName>
+    <label>large greenhouse 24x13</label>
+    <description>Two sun lamps and forty-eight hydroponics basins. Colonists step over the basins to work.</description>
+    <iconPath>PresetBaseBuilder/Greenhouse24x13</iconPath>
+    <order>330</order>
+    <shape>Rectangle</shape>
+    <room>Greenhouse</room>
+    <floor>Concrete</floor>
+    <rows>
+      <li>################%%%%%%%%</li>
+      <li>#......................%</li>
+      <li>#......................%</li>
+      <li>#......................%</li>
+      <li>#......................%</li>
+      <li>#......................%</li>
+      <li>#......................%</li>
+      <li>%......................%</li>
+      <li>%......................%</li>
+      <li>%......................%</li>
+      <li>%......................%</li>
+      <li>%......................%</li>
+      <li>%%%%%%%%%%%+%%%%%%%%%%%%</li>
+    </rows>
+    <things>
+      <li><def>SunLamp</def><at>(6,6)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(1,4)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(1,8)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(2,2)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(2,6)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(2,7)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(2,9)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(2,10)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(3,2)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(4,1)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(4,5)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(4,11)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(5,1)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(5,8)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(6,1)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(6,7)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(6,9)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(6,10)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(7,1)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(7,6)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(8,1)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(9,2)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(10,2)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(10,7)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(11,4)</at><rot>North</rot></li>
+      <li><def>SunLamp</def><at>(17,6)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(12,4)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(12,8)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(13,2)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(13,6)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(13,7)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(13,9)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(13,10)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(14,2)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(15,1)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(15,5)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(15,11)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(16,1)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(16,8)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(17,1)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(17,7)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(17,9)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(17,10)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(18,1)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(18,6)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(19,1)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(20,2)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(21,2)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(21,7)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(22,4)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(1,1)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(22,1)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(1,11)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(22,11)</at><rot>North</rot></li>
+      <li><def>FirefoamPopper</def><at>(11,11)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Power13x7</defName>
+    <label>power room 13x7</label>
+    <description>Three wood-fired generators, eight batteries and a firefoam popper. Use stone walls.</description>
+    <iconPath>PresetBaseBuilder/Power13x7</iconPath>
+    <order>340</order>
+    <shape>Rectangle</shape>
+    <room>Power</room>
+    <floor>Concrete</floor>
+    <rows>
+      <li>%%%%%%%%%####</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%%%%%%+%%%%%#</li>
+    </rows>
+    <things>
+      <li><def>WoodFiredGenerator</def><at>(1,4)</at><rot>North</rot></li>
+      <li><def>WoodFiredGenerator</def><at>(4,4)</at><rot>North</rot></li>
+      <li><def>WoodFiredGenerator</def><at>(8,4)</at><rot>North</rot></li>
+      <li><def>Battery</def><at>(1,1)</at><rot>North</rot></li>
+      <li><def>Battery</def><at>(2,1)</at><rot>North</rot></li>
+      <li><def>Battery</def><at>(3,1)</at><rot>North</rot></li>
+      <li><def>Battery</def><at>(4,1)</at><rot>North</rot></li>
+      <li><def>Battery</def><at>(8,1)</at><rot>North</rot></li>
+      <li><def>Battery</def><at>(9,1)</at><rot>North</rot></li>
+      <li><def>Battery</def><at>(10,1)</at><rot>North</rot></li>
+      <li><def>Battery</def><at>(11,1)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(11,5)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>FirefoamPopper</def><at>(6,5)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Barn19x9</defName>
+    <label>barn 19x9</label>
+    <description>Thirty-two sleeping boxes, shelves for hay and heating.</description>
+    <iconPath>PresetBaseBuilder/Barn19x9</iconPath>
+    <order>350</order>
+    <shape>Rectangle</shape>
+    <room>Barn</room>
+    <floor>StrawMatting</floor>
+    <rows>
+      <li>%%%%%%%%%%%%%%%%%%%</li>
+      <li>%.................%</li>
+      <li>#.................#</li>
+      <li>#.................#</li>
+      <li>#.................#</li>
+      <li>#.................#</li>
+      <li>#.................#</li>
+      <li>#.................#</li>
+      <li>#########D#########</li>
+    </rows>
+    <things>
+      <li><def>AnimalSleepingBox</def><at>(2,2)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(3,2)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(4,2)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(5,2)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(6,2)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(7,2)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(11,2)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(12,2)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(13,2)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(14,2)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(15,2)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(16,2)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(2,4)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(3,4)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(4,4)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(5,4)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(6,4)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(7,4)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(11,4)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(12,4)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(13,4)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(14,4)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(15,4)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(16,4)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(2,6)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(3,6)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(4,6)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(5,6)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(13,6)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(14,6)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(15,6)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(16,6)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>Shelf</def><at>(7,7)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(10,7)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(9,7)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(1,1)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(17,1)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(1,7)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(17,7)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_Shell13x9</defName>
+    <label>empty room 13x9</label>
+    <description>An empty rectangular room with one door.</description>
+    <iconPath>PresetBaseBuilder/Shell13x9</iconPath>
+    <order>360</order>
+    <shape>Rectangle</shape>
+    <room>Empty</room>
+    <floor>WoodPlankFloor</floor>
+    <rows>
+      <li>#############</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>######D######</li>
+    </rows>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_BedroomRound9</defName>
+    <label>round bedroom 9x9</label>
+    <description>A round double bedroom.</description>
+    <iconPath>PresetBaseBuilder/BedroomRound9</iconPath>
+    <order>370</order>
+    <shape>Round</shape>
+    <room>Bedroom</room>
+    <floor>WoodPlankFloor</floor>
+    <rows>
+      <li>__#####__</li>
+      <li>_##...##_</li>
+      <li>##.....##</li>
+      <li>#.......#</li>
+      <li>#.......#</li>
+      <li>#.......#</li>
+      <li>%#.....##</li>
+      <li>_##...##_</li>
+      <li>__##D##__</li>
+    </rows>
+    <things>
+      <li><def>DoubleBed</def><at>(3,6)</at><rot>South</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(5,7)</at><rot>South</rot></li>
+      <li><def>Dresser</def><at>(7,4)</at><rot>West</rot></li>
+      <li><def>StandingLamp</def><at>(1,5)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(1,3)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(6,2)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_BedroomsRound17</defName>
+    <label>four round bedrooms 17x17</label>
+    <description>Four double bedrooms, one per quarter, around a cross-shaped corridor.</description>
+    <iconPath>PresetBaseBuilder/BedroomsRound17</iconPath>
+    <order>380</order>
+    <shape>Round</shape>
+    <room>Bedroom</room>
+    <floor>WoodPlankFloor</floor>
+    <rows>
+      <li>____####D####____</li>
+      <li>___##..#.#..##___</li>
+      <li>__##...#.#...##__</li>
+      <li>_##....#.#....##_</li>
+      <li>##.....#.D.....##</li>
+      <li>#......#.#......#</li>
+      <li>#......#.#......#</li>
+      <li>%%%%+###.########</li>
+      <li>%...............#</li>
+      <li>%%%%%%%%.###D####</li>
+      <li>#......%.#......#</li>
+      <li>#......%.#......#</li>
+      <li>##.....+.#.....##</li>
+      <li>_##....%.#....##_</li>
+      <li>__##...%.#...##__</li>
+      <li>___##..%.#..##___</li>
+      <li>____###%+%###____</li>
+    </rows>
+    <things>
+      <li><def>DoubleBed</def><at>(12,10)</at><rot>North</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
+      <li><def>DoubleBed</def><at>(10,3)</at><rot>East</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
+      <li><def>DoubleBed</def><at>(3,5)</at><rot>South</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
+      <li><def>DoubleBed</def><at>(5,12)</at><rot>West</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(14,10)</at><rot>North</rot></li>
+      <li><def>EndTable</def><at>(10,2)</at><rot>East</rot></li>
+      <li><def>EndTable</def><at>(2,6)</at><rot>South</rot></li>
+      <li><def>EndTable</def><at>(6,14)</at><rot>West</rot></li>
+      <li><def>Dresser</def><at>(11,14)</at><rot>South</rot></li>
+      <li><def>Dresser</def><at>(14,4)</at><rot>West</rot></li>
+      <li><def>Dresser</def><at>(4,2)</at><rot>North</rot></li>
+      <li><def>Dresser</def><at>(2,11)</at><rot>East</rot></li>
+      <li><def>StandingLamp</def><at>(10,15)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(15,6)</at><rot>East</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(6,1)</at><rot>South</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(1,10)</at><rot>West</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(10,10)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(10,6)</at><rot>East</rot></li>
+      <li><def>Heater</def><at>(6,6)</at><rot>South</rot></li>
+      <li><def>Heater</def><at>(6,10)</at><rot>West</rot></li>
+      <li><def>PlantPot</def><at>(13,13)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(13,3)</at><rot>East</rot></li>
+      <li><def>PlantPot</def><at>(3,3)</at><rot>South</rot></li>
+      <li><def>PlantPot</def><at>(3,13)</at><rot>West</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_BarracksRound13</defName>
+    <label>round barracks 13x13</label>
+    <description>Nine beds around a shared table.</description>
+    <iconPath>PresetBaseBuilder/BarracksRound13</iconPath>
+    <order>390</order>
+    <shape>Round</shape>
+    <room>Barracks</room>
+    <floor>WoodPlankFloor</floor>
+    <rows>
+      <li>___%%#####___</li>
+      <li>_%%%.....###_</li>
+      <li>_%.........#_</li>
+      <li>%%.........##</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%%.........##</li>
+      <li>_%.........#_</li>
+      <li>_%%%.....###_</li>
+      <li>___%%#D###___</li>
+    </rows>
+    <things>
+      <li><def>Bed</def><at>(4,10)</at><rot>South</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(10,8)</at><rot>West</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(1,4)</at><rot>East</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(6,10)</at><rot>South</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(10,6)</at><rot>West</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(1,6)</at><rot>East</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(8,10)</at><rot>South</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(10,4)</at><rot>West</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(1,8)</at><rot>East</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(5,11)</at><rot>South</rot></li>
+      <li><def>EndTable</def><at>(11,7)</at><rot>West</rot></li>
+      <li><def>EndTable</def><at>(1,5)</at><rot>East</rot></li>
+      <li><def>EndTable</def><at>(7,11)</at><rot>South</rot></li>
+      <li><def>EndTable</def><at>(11,5)</at><rot>West</rot></li>
+      <li><def>EndTable</def><at>(1,7)</at><rot>East</rot></li>
+      <li><def>Table2x2c</def><at>(6,6)</at><rot>North</rot></li>
+      <li><def>DiningChair</def><at>(6,8)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(7,8)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(6,5)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(7,5)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(10,10)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(2,2)</at><rot>South</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(2,10)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(10,2)</at><rot>North</rot></li>
+      <li><def>Dresser</def><at>(3,2)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_DiningRound13</defName>
+    <label>round dining hall 13x13</label>
+    <description>Twelve seats around a large central table.</description>
+    <iconPath>PresetBaseBuilder/DiningRound13</iconPath>
+    <order>400</order>
+    <shape>Round</shape>
+    <room>Dining</room>
     <floor>WoodPlankFloor</floor>
     <rows>
       <li>___###D###___</li>
-      <li>__##.....##__</li>
-      <li>_##.......##_</li>
+      <li>_###.....###_</li>
+      <li>_#.........#_</li>
       <li>##.........##</li>
       <li>#...........#</li>
       <li>#...........#</li>
@@ -505,88 +1788,540 @@
       <li>#...........#</li>
       <li>#...........#</li>
       <li>##.........##</li>
-      <li>_##.......##_</li>
-      <li>__##.....##__</li>
-      <li>___#%%+%%#___</li>
+      <li>_#.........#_</li>
+      <li>_###.....###_</li>
+      <li>___##%D###___</li>
     </rows>
     <things>
       <li><def>Table3x3c</def><at>(5,5)</at><rot>North</rot></li>
       <li><def>DiningChair</def><at>(5,8)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
-      <li><def>DiningChair</def><at>(6,8)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
-      <li><def>DiningChair</def><at>(7,8)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
-      <li><def>DiningChair</def><at>(5,4)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
-      <li><def>DiningChair</def><at>(6,4)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(8,7)</at><rot>West</rot><fallbacks><li>Stool</li></fallbacks></li>
       <li><def>DiningChair</def><at>(7,4)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
       <li><def>DiningChair</def><at>(4,5)</at><rot>East</rot><fallbacks><li>Stool</li></fallbacks></li>
-      <li><def>DiningChair</def><at>(4,6)</at><rot>East</rot><fallbacks><li>Stool</li></fallbacks></li>
-      <li><def>DiningChair</def><at>(4,7)</at><rot>East</rot><fallbacks><li>Stool</li></fallbacks></li>
-      <li><def>DiningChair</def><at>(8,5)</at><rot>West</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(6,8)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
       <li><def>DiningChair</def><at>(8,6)</at><rot>West</rot><fallbacks><li>Stool</li></fallbacks></li>
-      <li><def>DiningChair</def><at>(8,7)</at><rot>West</rot><fallbacks><li>Stool</li></fallbacks></li>
-      <li><def>StandingLamp</def><at>(1,6)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(6,4)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(4,6)</at><rot>East</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(7,8)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(8,5)</at><rot>West</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(5,4)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(4,7)</at><rot>East</rot><fallbacks><li>Stool</li></fallbacks></li>
       <li><def>StandingLamp</def><at>(11,6)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
-      <li><def>Heater</def><at>(4,1)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(1,6)</at><rot>South</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
       <li><def>Heater</def><at>(8,1)</at><rot>North</rot></li>
-      <li><def>PlantPot</def><at>(1,4)</at><rot>North</rot></li>
-      <li><def>PlantPot</def><at>(11,4)</at><rot>North</rot></li>
-      <li><def>PlantPot</def><at>(1,8)</at><rot>North</rot></li>
-      <li><def>PlantPot</def><at>(11,8)</at><rot>North</rot></li>
-      <li><def>PlantPot</def><at>(4,11)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(4,1)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(10,10)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(10,2)</at><rot>East</rot></li>
+      <li><def>PlantPot</def><at>(2,2)</at><rot>South</rot></li>
+      <li><def>PlantPot</def><at>(2,10)</at><rot>West</rot></li>
       <li><def>PlantPot</def><at>(8,11)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(4,11)</at><rot>North</rot></li>
     </things>
   </PresetBaseBuilder.PresetPlanDef>
   <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_CrossRec13</defName>
-    <label>cross-shaped recreation room 13x13</label>
-    <description>Television, chess, the game of Ur and books, one per arm.</description>
-    <iconPath>PresetBaseBuilder/CrossRec13</iconPath>
-    <order>140</order>
+    <defName>PBB_RecreationRound13</defName>
+    <label>round recreation room 13x13</label>
+    <description>Billiards in the centre, television, chess and the game of Ur around it.</description>
+    <iconPath>PresetBaseBuilder/RecreationRound13</iconPath>
+    <order>410</order>
+    <shape>Round</shape>
+    <room>Dining</room>
     <floor>WoodPlankFloor</floor>
     <rows>
-      <li>___%######___</li>
-      <li>___%.....#___</li>
-      <li>___%.....#___</li>
-      <li>###%.....####</li>
-      <li>#...........#</li>
-      <li>#...........#</li>
-      <li>#...........#</li>
-      <li>#...........#</li>
-      <li>#...........#</li>
-      <li>####.....####</li>
-      <li>___#.....#___</li>
-      <li>___#.....#___</li>
-      <li>___###D###___</li>
+      <li>___%%#####___</li>
+      <li>_%%%.....###_</li>
+      <li>_%.........#_</li>
+      <li>%%.........##</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%%.........##</li>
+      <li>_%.........#_</li>
+      <li>_%%%.....###_</li>
+      <li>___%%#D###___</li>
     </rows>
     <things>
+      <li><def>BilliardsTable</def><at>(5,5)</at><rot>North</rot></li>
       <li><def>TubeTelevision</def><at>(6,11)</at><rot>South</rot></li>
       <li><def>Armchair</def><at>(5,8)</at><rot>North</rot><fallbacks><li>DiningChair</li><li>Stool</li></fallbacks></li>
       <li><def>Armchair</def><at>(6,8)</at><rot>North</rot><fallbacks><li>DiningChair</li><li>Stool</li></fallbacks></li>
       <li><def>Armchair</def><at>(7,8)</at><rot>North</rot><fallbacks><li>DiningChair</li><li>Stool</li></fallbacks></li>
-      <li><def>ChessTable</def><at>(2,6)</at><rot>North</rot></li>
-      <li><def>DiningChair</def><at>(1,6)</at><rot>East</rot><fallbacks><li>Stool</li></fallbacks></li>
-      <li><def>DiningChair</def><at>(3,6)</at><rot>West</rot><fallbacks><li>Stool</li></fallbacks></li>
-      <li><def>GameOfUrBoard</def><at>(10,6)</at><rot>North</rot></li>
-      <li><def>DiningChair</def><at>(9,6)</at><rot>East</rot><fallbacks><li>Stool</li></fallbacks></li>
-      <li><def>DiningChair</def><at>(11,6)</at><rot>West</rot><fallbacks><li>Stool</li></fallbacks></li>
-      <li><def>Bookcase</def><at>(4,1)</at><rot>East</rot></li>
-      <li><def>Bookcase</def><at>(8,1)</at><rot>West</rot></li>
-      <li><def>StandingLamp</def><at>(6,6)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
-      <li><def>Heater</def><at>(4,4)</at><rot>North</rot></li>
-      <li><def>Heater</def><at>(8,4)</at><rot>North</rot></li>
-      <li><def>PlantPot</def><at>(1,4)</at><rot>North</rot></li>
-      <li><def>PlantPot</def><at>(1,8)</at><rot>North</rot></li>
-      <li><def>PlantPot</def><at>(11,4)</at><rot>North</rot></li>
-      <li><def>PlantPot</def><at>(11,8)</at><rot>North</rot></li>
-      <li><def>PlantPot</def><at>(4,11)</at><rot>North</rot></li>
+      <li><def>ChessTable</def><at>(10,6)</at><rot>East</rot></li>
+      <li><def>DiningChair</def><at>(10,7)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(10,5)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>GameOfUrBoard</def><at>(2,6)</at><rot>West</rot></li>
+      <li><def>DiningChair</def><at>(2,5)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(2,7)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(10,10)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(2,2)</at><rot>South</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(10,2)</at><rot>East</rot></li>
+      <li><def>Heater</def><at>(2,10)</at><rot>West</rot></li>
+      <li><def>Bookcase</def><at>(7,1)</at><rot>North</rot></li>
+      <li><def>Bookcase</def><at>(4,11)</at><rot>South</rot></li>
       <li><def>PlantPot</def><at>(8,11)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(4,1)</at><rot>North</rot></li>
     </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_KitchenRound13</defName>
+    <label>round kitchen and freezer 13x13</label>
+    <description>Freezer with the butcher table in the upper half and a door outside for game, clean kitchen below. Set the coolers to a negative temperature.</description>
+    <iconPath>PresetBaseBuilder/KitchenRound13</iconPath>
+    <order>420</order>
+    <shape>Round</shape>
+    <room>Kitchen</room>
+    <floor>SterileTile</floor>
+    <rows>
+      <li>___#######___</li>
+      <li>_###.....###_</li>
+      <li>_#.........#_</li>
+      <li>##.........##</li>
+      <li>#...........D</li>
+      <li>#...........#</li>
+      <li>####%#D######</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>##.........##</li>
+      <li>_#.........#_</li>
+      <li>_###.....###_</li>
+      <li>___###D###___</li>
+    </rows>
+    <things>
+      <li><def>Cooler</def><at>(5,12)</at><rot>North</rot></li>
+      <li><def>Cooler</def><at>(7,12)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(1,7)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(3,7)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(8,7)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(10,7)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(2,9)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(4,9)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(2,10)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>TableButcher</def><at>(8,10)</at><rot>North</rot></li>
+      <li><def>Stool</def><at>(9,9)</at><rot>North</rot></li>
+      <li><def>ElectricStove</def><at>(2,5)</at><rot>North</rot><fallbacks><li>FueledStove</li></fallbacks></li>
+      <li><def>Stool</def><at>(3,4)</at><rot>North</rot></li>
+      <li><def>ElectricStove</def><at>(8,5)</at><rot>North</rot><fallbacks><li>FueledStove</li></fallbacks></li>
+      <li><def>Stool</def><at>(9,4)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(7,1)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(2,3)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(10,3)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_InfirmaryRound13</defName>
+    <label>round infirmary 13x13</label>
+    <description>Nine medical beds in three groups, medicine by the door.</description>
+    <iconPath>PresetBaseBuilder/InfirmaryRound13</iconPath>
+    <order>430</order>
+    <shape>Round</shape>
+    <room>Hospital</room>
+    <floor>SterileTile</floor>
+    <rows>
+      <li>___%%%%%%%___</li>
+      <li>_%%%.....%%%_</li>
+      <li>_%.........%_</li>
+      <li>%%.........%%</li>
+      <li>%...........%</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>##.........##</li>
+      <li>_#.........#_</li>
+      <li>_###.....###_</li>
+      <li>___###D###___</li>
+    </rows>
+    <things>
+      <li><def>HospitalBed</def><at>(4,10)</at><rot>South</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>HospitalBed</def><at>(10,8)</at><rot>West</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>HospitalBed</def><at>(1,4)</at><rot>East</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>HospitalBed</def><at>(6,10)</at><rot>South</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>HospitalBed</def><at>(10,6)</at><rot>West</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>HospitalBed</def><at>(1,6)</at><rot>East</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>HospitalBed</def><at>(8,10)</at><rot>South</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>HospitalBed</def><at>(10,4)</at><rot>West</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>HospitalBed</def><at>(1,8)</at><rot>East</rot><fallbacks><li>Bed</li><li>SleepingSpot</li></fallbacks></li>
+      <li><def>VitalsMonitor</def><at>(5,11)</at><rot>South</rot></li>
+      <li><def>VitalsMonitor</def><at>(11,7)</at><rot>West</rot></li>
+      <li><def>VitalsMonitor</def><at>(1,5)</at><rot>East</rot></li>
+      <li><def>VitalsMonitor</def><at>(7,11)</at><rot>South</rot></li>
+      <li><def>VitalsMonitor</def><at>(11,5)</at><rot>West</rot></li>
+      <li><def>VitalsMonitor</def><at>(1,7)</at><rot>East</rot></li>
+      <li><def>ShelfSmall</def><at>(4,1)</at><rot>North</rot></li>
+      <li><def>ShelfSmall</def><at>(5,1)</at><rot>North</rot></li>
+      <li><def>ShelfSmall</def><at>(7,1)</at><rot>North</rot></li>
+      <li><def>ShelfSmall</def><at>(8,1)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(6,6)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(10,10)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(2,10)</at><rot>West</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(10,2)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(2,2)</at><rot>East</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_WorkshopRound13</defName>
+    <label>round workshop 13x13</label>
+    <description>Three workbenches around two tool cabinets, with shelves beside each bench.</description>
+    <iconPath>PresetBaseBuilder/WorkshopRound13</iconPath>
+    <order>440</order>
+    <shape>Round</shape>
+    <room>Workshop</room>
+    <floor>Concrete</floor>
+    <rows>
+      <li>___#######___</li>
+      <li>_###.....###_</li>
+      <li>_#.........#_</li>
+      <li>##.........##</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%%.........##</li>
+      <li>_%.........#_</li>
+      <li>_%%%.....###_</li>
+      <li>___%%%D###___</li>
+    </rows>
+    <things>
+      <li><def>ElectricTailoringBench</def><at>(5,11)</at><rot>North</rot><fallbacks><li>HandTailoringBench</li></fallbacks></li>
+      <li><def>Stool</def><at>(6,10)</at><rot>North</rot></li>
+      <li><def>TableMachining</def><at>(11,5)</at><rot>East</rot></li>
+      <li><def>Stool</def><at>(10,6)</at><rot>East</rot></li>
+      <li><def>ElectricSmithy</def><at>(1,5)</at><rot>West</rot><fallbacks><li>FueledSmithy</li></fallbacks></li>
+      <li><def>Stool</def><at>(2,6)</at><rot>West</rot></li>
+      <li><def>ToolCabinet</def><at>(5,6)</at><rot>North</rot></li>
+      <li><def>ToolCabinet</def><at>(5,5)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(8,10)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(10,3)</at><rot>East</rot></li>
+      <li><def>Shelf</def><at>(2,8)</at><rot>West</rot></li>
+      <li><def>Shelf</def><at>(3,10)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(10,8)</at><rot>East</rot></li>
+      <li><def>Shelf</def><at>(2,3)</at><rot>West</rot></li>
+      <li><def>StandingLamp</def><at>(10,2)</at><rot>East</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(2,2)</at><rot>South</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(7,6)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(8,1)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_LabRound13</defName>
+    <label>round hi-tech laboratory 13x13</label>
+    <description>Three hi-tech research benches and two multi-analyzers.</description>
+    <iconPath>PresetBaseBuilder/LabRound13</iconPath>
+    <order>450</order>
+    <shape>Round</shape>
+    <room>Laboratory</room>
+    <floor>SterileTile</floor>
+    <rows>
+      <li>___%%#####___</li>
+      <li>_%%%.....###_</li>
+      <li>_%.........#_</li>
+      <li>%%.........##</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%%.........##</li>
+      <li>_%.........#_</li>
+      <li>_%%%.....###_</li>
+      <li>___%%#D###___</li>
+    </rows>
+    <things>
+      <li><def>HiTechResearchBench</def><at>(4,10)</at><rot>North</rot></li>
+      <li><def>HiTechResearchBench</def><at>(10,4)</at><rot>East</rot></li>
+      <li><def>HiTechResearchBench</def><at>(1,4)</at><rot>West</rot></li>
+      <li><def>Stool</def><at>(6,9)</at><rot>North</rot></li>
+      <li><def>Stool</def><at>(9,6)</at><rot>East</rot></li>
+      <li><def>Stool</def><at>(3,6)</at><rot>West</rot></li>
+      <li><def>MultiAnalyzer</def><at>(4,7)</at><rot>North</rot></li>
+      <li><def>MultiAnalyzer</def><at>(7,7)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(10,10)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(2,10)</at><rot>West</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Bookcase</def><at>(7,1)</at><rot>North</rot></li>
+      <li><def>Bookcase</def><at>(4,1)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(10,2)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(2,2)</at><rot>East</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_WarehouseRound13</defName>
+    <label>round warehouse 13x13</label>
+    <description>Twenty shelves with a central aisle and two doors.</description>
+    <iconPath>PresetBaseBuilder/WarehouseRound13</iconPath>
+    <order>460</order>
+    <shape>Round</shape>
+    <room>Storage</room>
+    <floor>Concrete</floor>
+    <rows>
+      <li>___##%D###___</li>
+      <li>_###.....###_</li>
+      <li>_#.........#_</li>
+      <li>##.........##</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>##.........##</li>
+      <li>_#.........#_</li>
+      <li>_###.....###_</li>
+      <li>___###D###___</li>
+    </rows>
+    <things>
+      <li><def>Shelf</def><at>(7,2)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(9,2)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(4,2)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(2,2)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(7,4)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(9,4)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(4,4)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(2,4)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(7,6)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(9,6)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(4,6)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(2,6)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(7,8)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(9,8)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(4,8)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(2,8)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(7,10)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(9,10)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(4,10)</at><rot>North</rot></li>
+      <li><def>Shelf</def><at>(2,10)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(11,7)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(1,7)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_PrisonRound17</defName>
+    <label>round prison 17x17</label>
+    <description>Four cells, one per quarter, and a single way out. Each cell has a bed, a table, a chair and a light. Set the beds for prisoners once built.</description>
+    <iconPath>PresetBaseBuilder/PrisonRound17</iconPath>
+    <order>470</order>
+    <shape>Round</shape>
+    <room>Prison</room>
+    <floor>Concrete</floor>
+    <rows>
+      <li>____#########____</li>
+      <li>___##..#.#..##___</li>
+      <li>__##...#.#...##__</li>
+      <li>_##....#.#....##_</li>
+      <li>##.....#.D.....##</li>
+      <li>#......#.#......#</li>
+      <li>#......#.#......#</li>
+      <li>%%%%+###.########</li>
+      <li>%...............#</li>
+      <li>%%%%%%%%.###D####</li>
+      <li>#......%.#......#</li>
+      <li>#......%.#......#</li>
+      <li>##.....+.#.....##</li>
+      <li>_##....%.#....##_</li>
+      <li>__##...%.#...##__</li>
+      <li>___##..%.#..##___</li>
+      <li>____###%+%###____</li>
+    </rows>
+    <things>
+      <li><def>Bed</def><at>(13,10)</at><rot>North</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(10,3)</at><rot>East</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(3,5)</at><rot>South</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>Bed</def><at>(5,13)</at><rot>West</rot><fallbacks><li>SleepingSpot</li></fallbacks></li>
+      <li><def>EndTable</def><at>(14,10)</at><rot>North</rot></li>
+      <li><def>EndTable</def><at>(10,2)</at><rot>East</rot></li>
+      <li><def>EndTable</def><at>(2,6)</at><rot>South</rot></li>
+      <li><def>EndTable</def><at>(6,14)</at><rot>West</rot></li>
+      <li><def>Table1x2c</def><at>(11,14)</at><rot>East</rot></li>
+      <li><def>Table1x2c</def><at>(14,4)</at><rot>South</rot></li>
+      <li><def>Table1x2c</def><at>(4,2)</at><rot>West</rot></li>
+      <li><def>Table1x2c</def><at>(2,11)</at><rot>North</rot></li>
+      <li><def>DiningChair</def><at>(11,13)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(13,5)</at><rot>East</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(5,3)</at><rot>South</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(3,11)</at><rot>West</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(10,15)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(15,6)</at><rot>East</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(6,1)</at><rot>South</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(1,10)</at><rot>West</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(10,10)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(10,6)</at><rot>East</rot></li>
+      <li><def>Heater</def><at>(6,6)</at><rot>South</rot></li>
+      <li><def>Heater</def><at>(6,10)</at><rot>West</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_GreenhouseRound13</defName>
+    <label>round greenhouse 13x13</label>
+    <description>The exact shape of a sun lamp's light, with no wasted wall. Twenty-four hydroponics basins fill the light of one sun lamp. Colonists step over the basins to work.</description>
+    <iconPath>PresetBaseBuilder/GreenhouseRound13</iconPath>
+    <order>480</order>
+    <shape>Round</shape>
+    <room>Greenhouse</room>
+    <floor>Concrete</floor>
+    <rows>
+      <li>___%%%%%%%___</li>
+      <li>_%%%.....%##_</li>
+      <li>_%.........#_</li>
+      <li>##.........##</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>##.........##</li>
+      <li>_#.........#_</li>
+      <li>_###.....###_</li>
+      <li>___#####D#___</li>
+    </rows>
+    <things>
+      <li><def>SunLamp</def><at>(6,6)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(1,4)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(1,8)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(2,2)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(2,6)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(2,7)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(2,9)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(2,10)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(3,2)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(4,1)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(4,5)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(4,11)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(5,1)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(5,8)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(6,1)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(6,7)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(6,9)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(6,10)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(7,1)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(7,6)</at><rot>East</rot></li>
+      <li><def>HydroponicsBasin</def><at>(8,2)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(9,2)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(10,2)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(10,7)</at><rot>North</rot></li>
+      <li><def>HydroponicsBasin</def><at>(11,4)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_PowerRound9</defName>
+    <label>round power room 9x9</label>
+    <description>One wood-fired generator, four batteries and a firefoam popper. Use stone walls.</description>
+    <iconPath>PresetBaseBuilder/PowerRound9</iconPath>
+    <order>490</order>
+    <shape>Round</shape>
+    <room>Power</room>
+    <floor>Concrete</floor>
+    <rows>
+      <li>__#####__</li>
+      <li>_%%...##_</li>
+      <li>%%.....##</li>
+      <li>%.......#</li>
+      <li>%.......%</li>
+      <li>%.......%</li>
+      <li>%%.....%%</li>
+      <li>_%%...%%_</li>
+      <li>__%%+%%__</li>
+    </rows>
+    <things>
+      <li><def>WoodFiredGenerator</def><at>(3,6)</at><rot>North</rot></li>
+      <li><def>Battery</def><at>(1,4)</at><rot>North</rot></li>
+      <li><def>Battery</def><at>(7,4)</at><rot>North</rot></li>
+      <li><def>Battery</def><at>(2,2)</at><rot>North</rot></li>
+      <li><def>Battery</def><at>(6,2)</at><rot>North</rot></li>
+      <li><def>StandingLamp</def><at>(6,6)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>FirefoamPopper</def><at>(2,6)</at><rot>North</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_BarnRound13</defName>
+    <label>round barn 13x13</label>
+    <description>Twenty-four sleeping boxes in a ring.</description>
+    <iconPath>PresetBaseBuilder/BarnRound13</iconPath>
+    <order>500</order>
+    <shape>Round</shape>
+    <room>Barn</room>
+    <floor>StrawMatting</floor>
+    <rows>
+      <li>___%%#####___</li>
+      <li>_%%%.....###_</li>
+      <li>_%.........#_</li>
+      <li>%%.........##</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%...........#</li>
+      <li>%%.........##</li>
+      <li>_%.........#_</li>
+      <li>_%%%.....###_</li>
+      <li>___%%#D###___</li>
+    </rows>
+    <things>
+      <li><def>AnimalSleepingBox</def><at>(7,9)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(9,5)</at><rot>East</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(5,3)</at><rot>South</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(3,7)</at><rot>West</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(8,9)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(9,4)</at><rot>East</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(4,3)</at><rot>South</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(3,8)</at><rot>West</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(7,10)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(10,5)</at><rot>East</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(5,2)</at><rot>South</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(2,7)</at><rot>West</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(5,9)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(9,7)</at><rot>East</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(7,3)</at><rot>South</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(3,5)</at><rot>West</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(4,9)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(9,8)</at><rot>East</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(8,3)</at><rot>South</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(3,4)</at><rot>West</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(5,10)</at><rot>North</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(10,7)</at><rot>East</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(7,2)</at><rot>South</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>AnimalSleepingBox</def><at>(2,5)</at><rot>West</rot><fallbacks><li>AnimalSleepingSpot</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(6,6)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(10,10)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>StandingLamp</def><at>(2,2)</at><rot>South</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(10,2)</at><rot>East</rot></li>
+      <li><def>Heater</def><at>(2,10)</at><rot>West</rot></li>
+      <li><def>Shelf</def><at>(5,11)</at><rot>South</rot></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_ShellRound13</defName>
+    <label>empty round room 13x13</label>
+    <description>An empty round room. Its roof needs no columns.</description>
+    <iconPath>PresetBaseBuilder/ShellRound13</iconPath>
+    <order>510</order>
+    <shape>Round</shape>
+    <room>Empty</room>
+    <floor>WoodPlankFloor</floor>
+    <rows>
+      <li>___#######___</li>
+      <li>_###.....###_</li>
+      <li>_#.........#_</li>
+      <li>##.........##</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>##.........##</li>
+      <li>_#.........#_</li>
+      <li>_###.....###_</li>
+      <li>___###D###___</li>
+    </rows>
   </PresetBaseBuilder.PresetPlanDef>
   <PresetBaseBuilder.PresetPlanDef>
     <defName>PBB_HouseL13</defName>
     <label>L-shaped starter house 13x13</label>
     <description>Three beds, a cooking corner, a table and a research bench. A good first building.</description>
     <iconPath>PresetBaseBuilder/HouseL13</iconPath>
-    <order>150</order>
+    <order>520</order>
+    <shape>Other</shape>
+    <room>Base</room>
     <floor>WoodPlankFloor</floor>
     <rows>
       <li>#######______</li>
@@ -595,7 +2330,7 @@
       <li>#.....#______</li>
       <li>#.....#______</li>
       <li>#.....#______</li>
-      <li>%%%+%%%######</li>
+      <li>###D#%#######</li>
       <li>#...........#</li>
       <li>#...........#</li>
       <li>#...........#</li>
@@ -632,7 +2367,9 @@
     <label>complete base 37x25</label>
     <description>Four bedrooms, dining and recreation, kitchen with freezer and a warehouse, all connected.</description>
     <iconPath>PresetBaseBuilder/FullBase37x25</iconPath>
-    <order>160</order>
+    <order>530</order>
+    <shape>Other</shape>
+    <room>Base</room>
     <floor>WoodPlankFloor</floor>
     <rows>
       <li>____________#############____________</li>
@@ -641,25 +2378,25 @@
       <li>____________#...........#____________</li>
       <li>____________#...........#____________</li>
       <li>____________#...........#____________</li>
-      <li>____________%%+%%%+%%%%%%____________</li>
-      <li>____________%...#.......#____________</li>
-      <li>____________%...#.......#____________</li>
-      <li>____________%...#.......#____________</li>
-      <li>____________%...#.......#____________</li>
-      <li>____________%...#.......#____________</li>
-      <li>############%#####D###########D######</li>
-      <li>#.....#.....%...........#...........#</li>
-      <li>#.....#.....%...........#...........#</li>
-      <li>#.....#.....%...........#...........#</li>
-      <li>#.....#.....%...........#...........#</li>
-      <li>%%%+%%%%%+%%%...........#...........#</li>
-      <li>D...........+...........D...........#</li>
-      <li>###D#####D##%...........#...........#</li>
-      <li>#.....#.....%...........#...........#</li>
-      <li>#.....#.....%...........#...........#</li>
-      <li>#.....#.....%...........#...........#</li>
-      <li>#.....#.....%...........#...........#</li>
-      <li>############%%%%%%+%%%%%%%%%%%+%%%%%%</li>
+      <li>____________##D###D###%%%____________</li>
+      <li>____________#...#.......%____________</li>
+      <li>____________#...#.......%____________</li>
+      <li>____________#...#.......%____________</li>
+      <li>____________#...#.......%____________</li>
+      <li>____________#...#.......%____________</li>
+      <li>###########%%%%%%%+%%%%%%%%%%%D######</li>
+      <li>#.....#.....%...........%...........#</li>
+      <li>#.....#.....%...........%...........#</li>
+      <li>#.....#.....%...........%...........#</li>
+      <li>#.....#.....%...........%...........#</li>
+      <li>###D###%%+%%%...........%...........#</li>
+      <li>D...........D...........D...........#</li>
+      <li>###D#####D###...........#...........#</li>
+      <li>#.....#.....#...........#...........#</li>
+      <li>#.....#.....#...........#...........#</li>
+      <li>#.....#.....#...........#...........#</li>
+      <li>#.....#.....#...........#...........#</li>
+      <li>##################D###########D######</li>
     </rows>
     <things>
       <li><def>DoubleBed</def><at>(2,10)</at><rot>South</rot><fallbacks><li>DoubleSleepingSpot</li></fallbacks></li>
@@ -768,6 +2505,54 @@
       <li><def>Shelf</def><at>(34,11)</at><rot>North</rot></li>
       <li><def>StandingLamp</def><at>(30,6)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
       <li><def>StandingLamp</def><at>(35,6)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+    </things>
+  </PresetBaseBuilder.PresetPlanDef>
+  <PresetBaseBuilder.PresetPlanDef>
+    <defName>PBB_CrossRec13</defName>
+    <label>cross-shaped recreation room 13x13</label>
+    <description>Television, chess, the game of Ur and books, one per arm.</description>
+    <iconPath>PresetBaseBuilder/CrossRec13</iconPath>
+    <order>540</order>
+    <shape>Other</shape>
+    <room>Dining</room>
+    <floor>WoodPlankFloor</floor>
+    <rows>
+      <li>___#######___</li>
+      <li>___#.....#___</li>
+      <li>___#.....#___</li>
+      <li>##%#.....####</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>#...........#</li>
+      <li>####.....####</li>
+      <li>___#.....#___</li>
+      <li>___#.....#___</li>
+      <li>___###D###___</li>
+    </rows>
+    <things>
+      <li><def>TubeTelevision</def><at>(6,11)</at><rot>South</rot></li>
+      <li><def>Armchair</def><at>(5,8)</at><rot>North</rot><fallbacks><li>DiningChair</li><li>Stool</li></fallbacks></li>
+      <li><def>Armchair</def><at>(6,8)</at><rot>North</rot><fallbacks><li>DiningChair</li><li>Stool</li></fallbacks></li>
+      <li><def>Armchair</def><at>(7,8)</at><rot>North</rot><fallbacks><li>DiningChair</li><li>Stool</li></fallbacks></li>
+      <li><def>ChessTable</def><at>(2,6)</at><rot>North</rot></li>
+      <li><def>DiningChair</def><at>(1,6)</at><rot>East</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(3,6)</at><rot>West</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>GameOfUrBoard</def><at>(10,6)</at><rot>North</rot></li>
+      <li><def>DiningChair</def><at>(9,6)</at><rot>East</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>DiningChair</def><at>(11,6)</at><rot>West</rot><fallbacks><li>Stool</li></fallbacks></li>
+      <li><def>Bookcase</def><at>(4,1)</at><rot>East</rot></li>
+      <li><def>Bookcase</def><at>(8,1)</at><rot>West</rot></li>
+      <li><def>StandingLamp</def><at>(6,6)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
+      <li><def>Heater</def><at>(4,4)</at><rot>North</rot></li>
+      <li><def>Heater</def><at>(8,4)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(1,4)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(1,8)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(11,4)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(11,8)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(4,11)</at><rot>North</rot></li>
+      <li><def>PlantPot</def><at>(8,11)</at><rot>North</rot></li>
     </things>
   </PresetBaseBuilder.PresetPlanDef>
 </Defs>
