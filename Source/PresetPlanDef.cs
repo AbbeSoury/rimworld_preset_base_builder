@@ -5,10 +5,7 @@ using Verse;
 
 namespace ReadyMadeRooms;
 
-/// <summary>Premier niveau du menu : la forme.</summary>
-public enum PlanShape { Square, Rectangle, Round, Other }
-
-/// <summary>Second niveau du menu : l'usage de la pièce, dans l'ordre d'affichage.</summary>
+/// <summary>L'usage de la pièce, dans l'ordre d'affichage.</summary>
 public enum PlanRoom { Base, Bedroom, Barracks, Dining, Kitchen, Hospital, Workshop, Laboratory, Storage, Prison, Greenhouse, Power, Barn, Empty }
 
 /// <summary>Un meuble du plan. <c>at</c> est le coin bas gauche de la surface occupée.</summary>
@@ -29,7 +26,6 @@ public class PresetPlanDef : Def
 {
     [NoTranslate] public string iconPath;
     public int order;
-    public PlanShape shape;
     public PlanRoom room;
     public TerrainDef floor;
     [NoTranslate] public List<string> rows = new();

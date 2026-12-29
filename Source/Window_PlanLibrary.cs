@@ -1,4 +1,3 @@
-using System;
 using System.Collections.Generic;
 using System.Linq;
 using RimWorld;
@@ -7,38 +6,27 @@ using Verse;
 
 namespace ReadyMadeRooms;
 
-/// <summary>Bibliothèque de plans : la forme en haut, le type de pièce à gauche, les plans à droite.</summary>
+/// <summary>Bibliothèque de plans : le type de pièce à gauche, les plans à droite.</summary>
 public class Window_PlanLibrary : Window
 {
     private const float SideWidth = 190f, CardWidth = 152f, CardHeight = 186f, Gap = 10f, ImageSize = 132f;
 
-    // Gardé d'une ouverture à l'autre ; null = toutes les pièces.
-    private static PlanRoom? room;
-
-    private PlanShape shape;
-    private List<PresetPlanDef> plans;
-    private List<PlanRoom> rooms;
+    private readonly List<PresetPlanDef> plans;
+    private readonly List<PlanRoom> rooms;
+    private PlanRoom? room; // null = toutes les pièces
     private Vector2 scroll;
 
     public override Vector2 InitialSize => new(900f, 640f);
 
-    public Window_PlanLibrary(PlanShape shape)
+    public Window_PlanLibrary(PlanRoom room)
     {
+        this.room = room;
         doCloseX = true;
         closeOnClickedOutside = true;
         absorbInputAroundWindow = false;
         draggable = true;
-        Show(shape);
-    }
-
-    private void Show(PlanShape newShape)
-    {
-        shape = newShape;
-        plans = DefDatabase<PresetPlanDef>.AllDefsListForReading
-            .Where(p => p.shape == shape && p.rows.Count > 0).OrderBy(p => p.order).ToList();
+        plans = DefDatabase<PresetPlanDef>.AllDefsListForReading.Where(p => p.rows.Count > 0).OrderBy(p => p.order).ToList();
         rooms = plans.Select(p => p.room).Distinct().OrderBy(r => (int)r).ToList();
-        if (room.HasValue && !rooms.Contains(room.Value)) room = null;
-        scroll = Vector2.zero;
     }
 
     public override void DoWindowContents(Rect inRect)
@@ -47,13 +35,7 @@ public class Window_PlanLibrary : Window
         Widgets.Label(new Rect(0f, 0f, inRect.width - 40f, 34f), "RMR_LibraryTitle".Translate());
         Text.Font = GameFont.Small;
 
-        var shapes = (PlanShape[])Enum.GetValues(typeof(PlanShape));
-        float w = (inRect.width - Gap * (shapes.Length - 1)) / shapes.Length;
-        for (int i = 0; i < shapes.Length; i++)
-            if (Choice(new Rect(i * (w + Gap), 42f, w, 34f), ("RMR_Shape" + shapes[i]).Translate(), shapes[i] == shape))
-                Show(shapes[i]);
-
-        float y = 90f;
+        float y = 44f;
         if (Choice(new Rect(0f, y, SideWidth, 30f), "RMR_RoomAll".Translate(), room == null)) Pick(null);
         foreach (PlanRoom r in rooms)
         {
@@ -61,7 +43,7 @@ public class Window_PlanLibrary : Window
             if (Choice(new Rect(0f, y, SideWidth, 30f), ("RMR_Room" + r).Translate(), room == r)) Pick(r);
         }
 
-        DrawPlans(new Rect(SideWidth + 16f, 90f, inRect.width - SideWidth - 16f, inRect.height - 90f));
+        DrawPlans(new Rect(SideWidth + 16f, 44f, inRect.width - SideWidth - 16f, inRect.height - 44f));
     }
 
     private void Pick(PlanRoom? r)

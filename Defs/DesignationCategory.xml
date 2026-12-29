@@ -6,10 +6,20 @@
     <description>Ready-made rooms and bases: walls, doors and furniture placed in one click.</description>
     <order>650</order>
     <specialDesignatorClasses>
-      <li>ReadyMadeRooms.Designator_SquarePlans</li>
-      <li>ReadyMadeRooms.Designator_RectanglePlans</li>
-      <li>ReadyMadeRooms.Designator_RoundPlans</li>
-      <li>ReadyMadeRooms.Designator_OtherPlans</li>
+      <li>ReadyMadeRooms.Designator_BasePlans</li>
+      <li>ReadyMadeRooms.Designator_BedroomPlans</li>
+      <li>ReadyMadeRooms.Designator_BarracksPlans</li>
+      <li>ReadyMadeRooms.Designator_DiningPlans</li>
+      <li>ReadyMadeRooms.Designator_KitchenPlans</li>
+      <li>ReadyMadeRooms.Designator_HospitalPlans</li>
+      <li>ReadyMadeRooms.Designator_WorkshopPlans</li>
+      <li>ReadyMadeRooms.Designator_LaboratoryPlans</li>
+      <li>ReadyMadeRooms.Designator_StoragePlans</li>
+      <li>ReadyMadeRooms.Designator_PrisonPlans</li>
+      <li>ReadyMadeRooms.Designator_GreenhousePlans</li>
+      <li>ReadyMadeRooms.Designator_PowerPlans</li>
+      <li>ReadyMadeRooms.Designator_BarnPlans</li>
+      <li>ReadyMadeRooms.Designator_EmptyPlans</li>
       <li>Designator_Cancel</li>
       <li>Designator_Deconstruct</li>
     </specialDesignatorClasses>

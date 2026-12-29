@@ -1,111 +1,99 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <RMR_Bedroom5.label>chambre simple 5x5</RMR_Bedroom5.label>
-  <RMR_Bedroom5.description>Une petite chambre bon marché pour un colon.</RMR_Bedroom5.description>
-  <RMR_Bedroom7.label>chambre double 7x7</RMR_Bedroom7.label>
-  <RMR_Bedroom7.description>Une chambre confortable pour un couple.</RMR_Bedroom7.description>
-  <RMR_Bedrooms13.label>quatre chambres 13x13</RMR_Bedrooms13.label>
-  <RMR_Bedrooms13.description>Quatre chambres doubles autour d'un couloir central.</RMR_Bedrooms13.description>
-  <RMR_Bedrooms17.label>huit chambres 17x17</RMR_Bedrooms17.label>
-  <RMR_Bedrooms17.description>Huit chambres doubles de part et d'autre d'un large couloir.</RMR_Bedrooms17.description>
-  <RMR_Barracks13.label>dortoir 13x13</RMR_Barracks13.label>
-  <RMR_Barracks13.description>Dix lits et une table commune sous un même toit.</RMR_Barracks13.description>
-  <RMR_Dining13.label>salle à manger et loisirs 13x13</RMR_Dining13.label>
-  <RMR_Dining13.description>Seize places, une table d'échecs et un coin télévision.</RMR_Dining13.description>
-  <RMR_Recreation11.label>salle de loisirs 11x11</RMR_Recreation11.label>
-  <RMR_Recreation11.description>Un billard avec la place de jouer, des échecs, un jeu d'Ur, une télévision et des livres.</RMR_Recreation11.description>
-  <RMR_Kitchen13.label>cuisine et chambre froide 13x13</RMR_Kitchen13.label>
-  <RMR_Kitchen13.description>Une cuisine propre, une boucherie séparée et une chambre froide avec deux climatiseurs. Règle les climatiseurs sur une température négative.</RMR_Kitchen13.description>
-  <RMR_Infirmary9.label>infirmerie compacte 9x9</RMR_Infirmary9.label>
-  <RMR_Infirmary9.description>Sept lits médicalisés autour d'un seul moniteur, avec un côté libre pour y accéder.</RMR_Infirmary9.description>
-  <RMR_Infirmary13.label>infirmerie 13x13</RMR_Infirmary13.label>
-  <RMR_Infirmary13.description>Huit lits médicalisés avec moniteurs. Si des lits normaux sont posés à la place, marque-les comme médicaux.</RMR_Infirmary13.description>
-  <RMR_Workshop13.label>atelier 13x13</RMR_Workshop13.label>
-  <RMR_Workshop13.description>Cinq établis, des caisses à outils et du rangement.</RMR_Workshop13.description>
-  <RMR_Lab7.label>petit laboratoire 7x7</RMR_Lab7.label>
-  <RMR_Lab7.description>Un poste de recherche basique et des livres, pour les premiers jours.</RMR_Lab7.description>
-  <RMR_HiTechLab14.label>laboratoire hi-tech 14x14</RMR_HiTechLab14.label>
-  <RMR_HiTechLab14.description>Quatre postes de recherche hi-tech et deux multi-analyseurs. Une seule porte limite la saleté.</RMR_HiTechLab14.description>
-  <RMR_Warehouse7.label>réserve 7x7</RMR_Warehouse7.label>
-  <RMR_Warehouse7.description>Six étagères pour une petite colonie.</RMR_Warehouse7.description>
-  <RMR_Warehouse13.label>entrepôt 13x13</RMR_Warehouse13.label>
-  <RMR_Warehouse13.description>Vingt-quatre étagères avec allées et deux portes.</RMR_Warehouse13.description>
-  <RMR_Prison13.label>prison 13x13</RMR_Prison13.label>
-  <RMR_Prison13.description>Quatre cellules et une seule sortie. Chaque cellule a un lit, une table, une chaise et une lumière. Réserve les lits aux prisonniers une fois construits.</RMR_Prison13.description>
-  <RMR_Greenhouse13.label>serre 13x13</RMR_Greenhouse13.label>
-  <RMR_Greenhouse13.description>Vingt-quatre bassins hydroponiques remplissent la lumière d'une lampe horticole. Les colons enjambent les bassins pour travailler.</RMR_Greenhouse13.description>
-  <RMR_Power9.label>salle électrique 9x9</RMR_Power9.label>
-  <RMR_Power9.description>Deux générateurs à bois, six batteries et un extincteur à mousse. Préfère des murs en pierre.</RMR_Power9.description>
-  <RMR_Barn13.label>étable 13x13</RMR_Barn13.label>
-  <RMR_Barn13.description>Vingt-quatre box, des étagères à foin et du chauffage.</RMR_Barn13.description>
-  <RMR_Shell7.label>pièce vide 7x7</RMR_Shell7.label>
-  <RMR_Shell7.description>Une petite pièce vide avec une porte.</RMR_Shell7.description>
-  <RMR_Shell13.label>pièce vide 13x13</RMR_Shell13.label>
-  <RMR_Shell13.description>Une pièce vide de 13x13 avec une porte. Son toit tient sans colonne.</RMR_Shell13.description>
+  <RMR_HouseL13.label>maison de départ en L 13x13</RMR_HouseL13.label>
+  <RMR_HouseL13.description>Trois lits, un coin cuisine, une table et un poste de recherche. Un bon premier bâtiment.</RMR_HouseL13.description>
+  <RMR_StartBase31x13.label>base de départ 31x13</RMR_StartBase31x13.label>
+  <RMR_StartBase31x13.description>Quatre chambres doubles, une salle à manger avec loisirs et une cuisine avec chambre froide, le tout relié.</RMR_StartBase31x13.description>
+  <RMR_FullBase37x25.label>base complète 37x25</RMR_FullBase37x25.label>
+  <RMR_FullBase37x25.description>Quatre chambres, salle à manger et loisirs, cuisine avec chambre froide et entrepôt, le tout relié.</RMR_FullBase37x25.description>
   <RMR_Bedroom5x7.label>chambre double 5x7</RMR_Bedroom5x7.label>
   <RMR_Bedroom5x7.description>Un intérieur de 3x5, la plus petite taille qui peut devenir très impressionnante une fois décorée.</RMR_Bedroom5x7.description>
+  <RMR_Bedroom7.label>chambre double 7x7</RMR_Bedroom7.label>
+  <RMR_Bedroom7.description>Une chambre confortable pour un couple.</RMR_Bedroom7.description>
+  <RMR_BedroomRound9.label>chambre ronde 9x9</RMR_BedroomRound9.label>
+  <RMR_BedroomRound9.description>Une chambre double ronde.</RMR_BedroomRound9.description>
+  <RMR_Bedrooms13.label>quatre chambres 13x13</RMR_Bedrooms13.label>
+  <RMR_Bedrooms13.description>Quatre chambres doubles autour d'un couloir central.</RMR_Bedrooms13.description>
   <RMR_Bedrooms13x17.label>six chambres 13x17</RMR_Bedrooms13x17.label>
   <RMR_Bedrooms13x17.description>Six chambres doubles de part et d'autre d'un large couloir.</RMR_Bedrooms13x17.description>
+  <RMR_Bedrooms17.label>huit chambres 17x17</RMR_Bedrooms17.label>
+  <RMR_Bedrooms17.description>Huit chambres doubles de part et d'autre d'un large couloir.</RMR_Bedrooms17.description>
+  <RMR_Barracks9x7.label>petit dortoir 9x7</RMR_Barracks9x7.label>
+  <RMR_Barracks9x7.description>Quatre lits pour les premières nuits.</RMR_Barracks9x7.description>
+  <RMR_Barracks13.label>dortoir 13x13</RMR_Barracks13.label>
+  <RMR_Barracks13.description>Dix lits et une table commune sous un même toit.</RMR_Barracks13.description>
   <RMR_Barracks17x9.label>dortoir 17x9</RMR_Barracks17x9.label>
   <RMR_Barracks17x9.description>Quatorze lits en deux rangées avec une large allée.</RMR_Barracks17x9.description>
+  <RMR_Dining7.label>petite salle à manger 7x7</RMR_Dining7.label>
+  <RMR_Dining7.description>Huit places dans le plus petit espace.</RMR_Dining7.description>
+  <RMR_DiningRound13.label>salle à manger ronde 13x13</RMR_DiningRound13.label>
+  <RMR_DiningRound13.description>Douze places autour d'une grande table centrale.</RMR_DiningRound13.description>
+  <RMR_Dining13.label>salle à manger et loisirs 13x13</RMR_Dining13.label>
+  <RMR_Dining13.description>Seize places, une table d'échecs et un coin télévision. Trois portes, pour servir de centre à la base.</RMR_Dining13.description>
   <RMR_Dining19x11.label>grande salle 19x11</RMR_Dining19x11.label>
   <RMR_Dining19x11.description>Vingt-quatre places, des échecs, un jeu d'Ur et un coin télévision.</RMR_Dining19x11.description>
+  <RMR_Recreation11.label>salle de loisirs 11x11</RMR_Recreation11.label>
+  <RMR_Recreation11.description>Un billard avec la place de jouer, des échecs, un jeu d'Ur, une télévision et des livres.</RMR_Recreation11.description>
+  <RMR_Kitchen7x13.label>petite cuisine et chambre froide 7x13</RMR_Kitchen7x13.label>
+  <RMR_Kitchen7x13.description>Deux cuisinières juste à côté de la chambre froide, les repas près de l'entrée. La chambre froide a sa propre porte. Règle le climatiseur sur une température négative.</RMR_Kitchen7x13.description>
+  <RMR_Kitchen13.label>cuisine et chambre froide 13x13</RMR_Kitchen13.label>
+  <RMR_Kitchen13.description>Une cuisine propre, une boucherie séparée et une chambre froide avec sa propre porte, pour que les porteurs ne traversent pas la cuisine. Règle les climatiseurs sur une température négative.</RMR_Kitchen13.description>
   <RMR_Kitchen17x9.label>cuisine et chambre froide 17x9</RMR_Kitchen17x9.label>
   <RMR_Kitchen17x9.description>Chambre froide à gauche avec la boucherie et une porte vers l'extérieur pour le gibier, cuisine propre à droite. Règle les climatiseurs sur une température négative.</RMR_Kitchen17x9.description>
-  <RMR_Infirmary15x9.label>infirmerie 15x9</RMR_Infirmary15x9.label>
-  <RMR_Infirmary15x9.description>Dix lits médicalisés par paires, un moniteur entre les deux lits.</RMR_Infirmary15x9.description>
+  <RMR_Infirmary7.label>petite infirmerie 7x7</RMR_Infirmary7.label>
+  <RMR_Infirmary7.description>Deux lits médicalisés qui partagent un moniteur, avec les médicaments à portée.</RMR_Infirmary7.description>
+  <RMR_Infirmary9.label>infirmerie compacte 9x9</RMR_Infirmary9.label>
+  <RMR_Infirmary9.description>Sept lits médicalisés autour d'un seul moniteur, avec un côté libre pour y accéder.</RMR_Infirmary9.description>
+  <RMR_Infirmary13x9.label>infirmerie 13x9</RMR_Infirmary13x9.label>
+  <RMR_Infirmary13x9.description>Huit lits médicalisés par paires, un moniteur entre les deux, et une large allée pour les médecins.</RMR_Infirmary13x9.description>
+  <RMR_Infirmary19x9.label>grande infirmerie 19x9</RMR_Infirmary19x9.label>
+  <RMR_Infirmary19x9.description>Seize lits médicalisés par paires, un moniteur entre les deux, et une large allée pour les médecins.</RMR_Infirmary19x9.description>
+  <RMR_Workshop7x9.label>petit atelier 7x9</RMR_Workshop7x9.label>
+  <RMR_Workshop7x9.description>Trois établis à portée de deux caisses à outils.</RMR_Workshop7x9.description>
+  <RMR_Workshop13x9.label>atelier 13x9</RMR_Workshop13x9.label>
+  <RMR_Workshop13x9.description>Cinq établis, chacun à portée de deux caisses à outils, et des étagères près de la porte pour les matériaux.</RMR_Workshop13x9.description>
   <RMR_Workshop17x9.label>atelier 17x9</RMR_Workshop17x9.label>
   <RMR_Workshop17x9.description>Six établis, chacun à portée de deux caisses à outils.</RMR_Workshop17x9.description>
+  <RMR_Lab7.label>petit laboratoire 7x7</RMR_Lab7.label>
+  <RMR_Lab7.description>Un poste de recherche basique et des livres, pour les premiers jours.</RMR_Lab7.description>
   <RMR_Lab9x7.label>laboratoire simple 9x7</RMR_Lab9x7.label>
   <RMR_Lab9x7.description>Deux postes de recherche basiques.</RMR_Lab9x7.description>
   <RMR_HiTechLab14x9.label>laboratoire hi-tech 14x9</RMR_HiTechLab14x9.label>
   <RMR_HiTechLab14x9.description>Deux postes de recherche hi-tech reliés à un multi-analyseur.</RMR_HiTechLab14x9.description>
+  <RMR_HiTechLab14x11.label>grand laboratoire hi-tech 14x11</RMR_HiTechLab14x11.label>
+  <RMR_HiTechLab14x11.description>Quatre postes de recherche hi-tech et deux multi-analyseurs. Une seule porte limite la saleté.</RMR_HiTechLab14x11.description>
+  <RMR_Warehouse7.label>réserve 7x7</RMR_Warehouse7.label>
+  <RMR_Warehouse7.description>Six étagères pour une petite colonie.</RMR_Warehouse7.description>
+  <RMR_Warehouse13.label>entrepôt 13x13</RMR_Warehouse13.label>
+  <RMR_Warehouse13.description>Vingt-quatre grandes étagères et douze petites. Chacune borde une allée, avec une porte de chaque côté.</RMR_Warehouse13.description>
   <RMR_Warehouse19x9.label>entrepôt 19x9</RMR_Warehouse19x9.label>
   <RMR_Warehouse19x9.description>Trente-deux étagères avec allées et deux portes.</RMR_Warehouse19x9.description>
+  <RMR_Prison9x7.label>cellule commune 9x7</RMR_Prison9x7.label>
+  <RMR_Prison9x7.description>Trois lits et une table pour les premiers prisonniers. Réserve les lits aux prisonniers une fois construits.</RMR_Prison9x7.description>
+  <RMR_Prison13.label>prison 13x13</RMR_Prison13.label>
+  <RMR_Prison13.description>Quatre cellules et une seule sortie. Chaque cellule a un lit, une table, une chaise et une lumière. Réserve les lits aux prisonniers une fois construits.</RMR_Prison13.description>
   <RMR_Prison17x9.label>prison 17x9</RMR_Prison17x9.label>
   <RMR_Prison17x9.description>Quatre cellules le long d'un couloir. Chaque cellule a un lit, une table, une chaise et une lumière. Réserve les lits aux prisonniers une fois construits.</RMR_Prison17x9.description>
-  <RMR_Greenhouse24x13.label>grande serre 24x13</RMR_Greenhouse24x13.label>
-  <RMR_Greenhouse24x13.description>Deux lampes horticoles et quarante-huit bassins hydroponiques. Les colons enjambent les bassins pour travailler.</RMR_Greenhouse24x13.description>
-  <RMR_Power13x7.label>salle électrique 13x7</RMR_Power13x7.label>
-  <RMR_Power13x7.description>Trois générateurs à bois, huit batteries et un extincteur à mousse. Préfère des murs en pierre.</RMR_Power13x7.description>
-  <RMR_Barn19x9.label>étable 19x9</RMR_Barn19x9.label>
-  <RMR_Barn19x9.description>Trente-deux box, des étagères à foin et du chauffage.</RMR_Barn19x9.description>
-  <RMR_Shell13x9.label>pièce vide 13x9</RMR_Shell13x9.label>
-  <RMR_Shell13x9.description>Une pièce rectangulaire vide avec une porte.</RMR_Shell13x9.description>
-  <RMR_BedroomRound9.label>chambre ronde 9x9</RMR_BedroomRound9.label>
-  <RMR_BedroomRound9.description>Une chambre double ronde.</RMR_BedroomRound9.description>
-  <RMR_BedroomsRound17.label>quatre chambres en rond 17x17</RMR_BedroomsRound17.label>
-  <RMR_BedroomsRound17.description>Quatre chambres doubles, une par quartier, autour d'un couloir en croix.</RMR_BedroomsRound17.description>
-  <RMR_BarracksRound13.label>dortoir rond 13x13</RMR_BarracksRound13.label>
-  <RMR_BarracksRound13.description>Neuf lits autour d'une table commune.</RMR_BarracksRound13.description>
-  <RMR_DiningRound13.label>salle à manger ronde 13x13</RMR_DiningRound13.label>
-  <RMR_DiningRound13.description>Douze places autour d'une grande table centrale.</RMR_DiningRound13.description>
-  <RMR_RecreationRound13.label>salle de loisirs ronde 13x13</RMR_RecreationRound13.label>
-  <RMR_RecreationRound13.description>Un billard au centre, entouré d'une télévision, d'échecs et d'un jeu d'Ur.</RMR_RecreationRound13.description>
-  <RMR_KitchenRound13.label>cuisine et chambre froide rondes 13x13</RMR_KitchenRound13.label>
-  <RMR_KitchenRound13.description>Chambre froide et boucherie en haut avec une porte vers l'extérieur pour le gibier, cuisine propre en bas. Règle les climatiseurs sur une température négative.</RMR_KitchenRound13.description>
-  <RMR_InfirmaryRound13.label>infirmerie ronde 13x13</RMR_InfirmaryRound13.label>
-  <RMR_InfirmaryRound13.description>Neuf lits médicalisés en trois groupes, les médicaments près de la porte.</RMR_InfirmaryRound13.description>
-  <RMR_WorkshopRound13.label>atelier rond 13x13</RMR_WorkshopRound13.label>
-  <RMR_WorkshopRound13.description>Trois établis autour de deux caisses à outils, avec des étagères à côté de chaque établi.</RMR_WorkshopRound13.description>
-  <RMR_LabRound13.label>laboratoire hi-tech rond 13x13</RMR_LabRound13.label>
-  <RMR_LabRound13.description>Trois postes de recherche hi-tech et deux multi-analyseurs.</RMR_LabRound13.description>
-  <RMR_WarehouseRound13.label>entrepôt rond 13x13</RMR_WarehouseRound13.label>
-  <RMR_WarehouseRound13.description>Vingt étagères avec une allée centrale et deux portes.</RMR_WarehouseRound13.description>
-  <RMR_PrisonRound17.label>prison ronde 17x17</RMR_PrisonRound17.label>
-  <RMR_PrisonRound17.description>Quatre cellules, une par quartier, et une seule sortie. Chaque cellule a un lit, une table, une chaise et une lumière. Réserve les lits aux prisonniers une fois construits.</RMR_PrisonRound17.description>
+  <RMR_Greenhouse13.label>serre avec allées 13x13</RMR_Greenhouse13.label>
+  <RMR_Greenhouse13.description>Quatorze bassins hydroponiques sous une lampe horticole, chacun le long d'une allée.</RMR_Greenhouse13.description>
   <RMR_GreenhouseRound13.label>serre ronde 13x13</RMR_GreenhouseRound13.label>
   <RMR_GreenhouseRound13.description>La forme exacte de la lumière d'une lampe horticole, sans mur perdu. Vingt-quatre bassins hydroponiques remplissent la lumière d'une lampe horticole. Les colons enjambent les bassins pour travailler.</RMR_GreenhouseRound13.description>
-  <RMR_PowerRound9.label>salle électrique ronde 9x9</RMR_PowerRound9.label>
-  <RMR_PowerRound9.description>Un générateur à bois, quatre batteries et un extincteur à mousse. Préfère des murs en pierre.</RMR_PowerRound9.description>
-  <RMR_BarnRound13.label>étable ronde 13x13</RMR_BarnRound13.label>
-  <RMR_BarnRound13.description>Vingt-quatre box en anneau.</RMR_BarnRound13.description>
+  <RMR_Greenhouse24x13.label>grande serre 24x13</RMR_Greenhouse24x13.label>
+  <RMR_Greenhouse24x13.description>Vingt-huit bassins hydroponiques sous deux lampes horticoles, chacun le long d'une allée.</RMR_Greenhouse24x13.description>
+  <RMR_Power9.label>salle électrique 9x9</RMR_Power9.label>
+  <RMR_Power9.description>Deux générateurs à bois, six batteries et un extincteur à mousse. Préfère des murs en pierre.</RMR_Power9.description>
+  <RMR_Power13x7.label>salle électrique 13x7</RMR_Power13x7.label>
+  <RMR_Power13x7.description>Trois générateurs à bois, huit batteries et un extincteur à mousse. Préfère des murs en pierre.</RMR_Power13x7.description>
+  <RMR_Barn13.label>étable 13x13</RMR_Barn13.label>
+  <RMR_Barn13.description>Vingt-quatre box, des étagères à foin et du chauffage.</RMR_Barn13.description>
+  <RMR_Barn19x9.label>étable 19x9</RMR_Barn19x9.label>
+  <RMR_Barn19x9.description>Trente-deux box, des étagères à foin et du chauffage.</RMR_Barn19x9.description>
+  <RMR_Shell7.label>pièce vide 7x7</RMR_Shell7.label>
+  <RMR_Shell7.description>Une petite pièce vide avec une porte.</RMR_Shell7.description>
+  <RMR_Shell13x9.label>pièce vide 13x9</RMR_Shell13x9.label>
+  <RMR_Shell13x9.description>Une pièce rectangulaire vide avec une porte.</RMR_Shell13x9.description>
+  <RMR_Shell13.label>pièce vide 13x13</RMR_Shell13.label>
+  <RMR_Shell13.description>Une pièce vide de 13x13 avec une porte. Son toit tient sans colonne.</RMR_Shell13.description>
   <RMR_ShellRound13.label>pièce ronde vide 13x13</RMR_ShellRound13.label>
   <RMR_ShellRound13.description>Une pièce ronde vide. Son toit tient sans colonne.</RMR_ShellRound13.description>
-  <RMR_HouseL13.label>maison de départ en L 13x13</RMR_HouseL13.label>
-  <RMR_HouseL13.description>Trois lits, un coin cuisine, une table et un poste de recherche. Un bon premier bâtiment.</RMR_HouseL13.description>
-  <RMR_FullBase37x25.label>base complète 37x25</RMR_FullBase37x25.label>
-  <RMR_FullBase37x25.description>Quatre chambres, salle à manger et loisirs, cuisine avec chambre froide et entrepôt, le tout relié.</RMR_FullBase37x25.description>
-  <RMR_CrossRec13.label>salle de loisirs en croix 13x13</RMR_CrossRec13.label>
-  <RMR_CrossRec13.description>Télévision, échecs, jeu d'Ur et livres, un par branche.</RMR_CrossRec13.description>
 </LanguageData>

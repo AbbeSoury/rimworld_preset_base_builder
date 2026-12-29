@@ -11,11 +11,6 @@
   <RMR_WithFurniture>Poser le mobilier</RMR_WithFurniture>
   <RMR_WithPower>Utiliser l'électricité</RMR_WithPower>
   <RMR_WithFloors>Poser les sols</RMR_WithFloors>
-  <RMR_ShapeSquare>Carré</RMR_ShapeSquare>
-  <RMR_ShapeRectangle>Rectangle</RMR_ShapeRectangle>
-  <RMR_ShapeRound>Rond</RMR_ShapeRound>
-  <RMR_ShapeOther>Bases et autres formes</RMR_ShapeOther>
-  <RMR_ShapeDesc>Choisis un plan prêt à poser de cette forme.</RMR_ShapeDesc>
   <RMR_LibraryTitle>Choisis un plan</RMR_LibraryTitle>
   <RMR_RoomAll>Toutes les pièces</RMR_RoomAll>
   <RMR_RoomBase>Bases</RMR_RoomBase>
@@ -32,4 +27,5 @@
   <RMR_RoomPower>Énergie</RMR_RoomPower>
   <RMR_RoomBarn>Étables</RMR_RoomBarn>
   <RMR_RoomEmpty>Pièces vides</RMR_RoomEmpty>
+  <RMR_RoomDesc>Choisis un plan prêt à poser pour cette pièce.</RMR_RoomDesc>
 </LanguageData>

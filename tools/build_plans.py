@@ -73,7 +73,7 @@ class Plan:
     def __init__(s, name, en, fr, den, dfr, w, h, floor="WoodPlankFloor", mask=None):
         s.name, s.en, s.fr, s.den, s.dfr, s.w, s.h, s.floor = name, en, fr, den, dfr, w, h, floor
         s.t, s.wires = [], set()
-        s.c, s.shape, s.room = (w // 2, h // 2), None, None
+        s.c, s.room = (w // 2, h // 2), None
         mask = mask or (lambda x, z: True)
         m = lambda x, z: 0 <= x < w and 0 <= z < h and mask(x, z)
         s.g = {}
@@ -142,10 +142,6 @@ def shell():
                 "Une pièce vide de 13x13 avec une porte. Son toit tient sans colonne.",
                 13, 13).door((6, 0))
 
-def bedroom5():
-    p = Plan("Bedroom5", "single bedroom 5x5", "chambre simple 5x5", "A small, cheap bedroom for one colonist.",
-             "Une petite chambre bon marché pour un colon.", 5, 5).door((2, 0))
-    return p.add("Bed", S, (1, 2)).add("EndTable", S, (2, 3)).add("Dresser", W, (3, 2)).add("StandingLamp", N, (1, 1)).add("Heater", N, (3, 1))
 
 def bedroom7():
     p = Plan("Bedroom7", "double bedroom 7x7", "chambre double 7x7", "A comfortable bedroom for a couple.",
@@ -171,48 +167,39 @@ def barracks():
     p.add("Bed", S, *[(x, 10) for x in (1, 3, 5, 7, 9, 11)]).add("EndTable", S, (2, 11), (6, 11), (10, 11))
     p.add("Bed", N, *[(x, 1) for x in (1, 3, 9, 11)]).add("EndTable", N, (2, 1), (10, 1))
     p.add("Table2x4c", E, (4, 5)).add("DiningChair", S, *[(x, 7) for x in range(4, 8)]).add("DiningChair", N, *[(x, 4) for x in range(4, 8)])
-    return (p.add("Dresser", E, (1, 7)).add("Dresser", W, (11, 7)).add("StandingLamp", N, (1, 6), (11, 6)).add("Heater", N, (1, 4), (11, 4)))
+    return (p.add("Dresser", E, (1, 7)).add("Dresser", W, (11, 7)).add("StandingLamp", N, (1, 5), (11, 5)).add("Heater", N, (1, 4), (11, 4)))
 
-def dining(lamps=((6, 6), (1, 6), (11, 6))):
+def dining():
     p = Plan("Dining13", "dining and recreation 13x13", "salle à manger et loisirs 13x13",
-             "Sixteen seats, a chess table and a television corner.", "Seize places, une table d'échecs et un coin télévision.",
-             13, 13).door((6, 0))
+             "Sixteen seats, a chess table and a television corner. Doors on three sides, so it can sit at the heart of the base.",
+             "Seize places, une table d'échecs et un coin télévision. Trois portes, pour servir de centre à la base.",
+             13, 13).door((6, 0), (0, 6), (12, 6))
     for o in (2, 7):
         p.add("Table2x4c", E, (o, 8)).add("DiningChair", S, *[(o + i, 10) for i in range(4)]).add("DiningChair", N, *[(o + i, 7) for i in range(4)])
     p.add("ChessTable", N, (2, 3)).add("DiningChair", E, (1, 3)).add("DiningChair", W, (3, 3))
     p.add("TubeTelevision", N, (9, 1)).add("Armchair", S, (8, 4), (9, 4), (10, 4))
-    return p.add("PlantPot", N, (1, 1), (11, 1), (1, 11), (11, 11)).add("StandingLamp", N, *lamps).add("Heater", N, (5, 1), (7, 1))
+    return p.add("PlantPot", N, (1, 1), (11, 1), (1, 11), (11, 11)).add("StandingLamp", N, (4, 1), (1, 8), (11, 8)).add("Heater", N, (5, 1), (7, 1))
 
 def kitchen():
     p = Plan("Kitchen13", "kitchen and freezer 13x13", "cuisine et chambre froide 13x13",
-             "A clean kitchen, a separate butcher room and a freezer with two coolers. Set the coolers to a negative temperature.",
-             "Une cuisine propre, une boucherie séparée et une chambre froide avec deux climatiseurs. Règle les climatiseurs sur une température négative.",
+             "A clean kitchen, a separate butcher room and a freezer with its own door outside, so haulers stay out of the kitchen. Set the coolers to a negative temperature.",
+             "Une cuisine propre, une boucherie séparée et une chambre froide avec sa propre porte, pour que les porteurs ne traversent pas la cuisine. Règle les climatiseurs sur une température négative.",
              13, 13, "SterileTile")
-    p.wall(1, 6, 11, 6).wall(4, 1, 4, 5).door((6, 0), (6, 6), (2, 6))
+    p.wall(1, 6, 11, 6).wall(4, 1, 4, 5).door((6, 0), (6, 6), (2, 6), (0, 8))
     p.add("Cooler", N, (4, 12), (8, 12)).add("Shelf", N, (2, 11), (6, 11), (9, 11))
     p.add("Shelf", N, *[(x, z) for z in (7, 9) for x in (3, 8, 10)], (1, 9)).add("StandingLamp", N, (11, 11))
     workbench(p, "TableButcher", S, 1, 1); p.add("StandingLamp", N, (1, 5))
     workbench(p, "ElectricStove", N, 8, 5); workbench(p, "ElectricStove", E, 11, 1)
     return p.add("Shelf", N, (8, 1)).add("StandingLamp", N, (5, 1))
 
-def infirmary():
-    p = Plan("Infirmary13", "infirmary 13x13", "infirmerie 13x13",
-             "Eight medical beds with vitals monitors. Mark the beds as medical if normal beds were used instead.",
-             "Huit lits médicalisés avec moniteurs. Si des lits normaux sont posés à la place, marque-les comme médicaux.",
-             13, 13, "SterileTile").door((6, 0))
-    for o in (2, 8):
-        p.add("HospitalBed", S, (o, 10), (o + 2, 10)).add("VitalsMonitor", S, (o + 1, 11))
-        p.add("HospitalBed", N, (o, 1), (o + 2, 1)).add("VitalsMonitor", N, (o + 1, 1))
-    return (p.add("ShelfSmall", N, (6, 11), (5, 11), (7, 11)).add("StandingLamp", N, (6, 6), (1, 6), (11, 6))
-            .add("Heater", N, (1, 5), (11, 5)).add("PlantPot", N, (1, 7), (11, 7)))
 
 def workshop():
-    p = Plan("Workshop13", "workshop 13x13", "atelier 13x13", "Five workbenches, tool cabinets and storage.",
-             "Cinq établis, des caisses à outils et du rangement.", 13, 13, "Concrete").door((6, 0))
-    workbench(p, "ElectricTailoringBench", N, 1, 11); workbench(p, "ElectricSmithy", N, 5, 11); workbench(p, "TableMachining", N, 9, 11)
-    workbench(p, "TableStonecutter", W, 1, 5); workbench(p, "TableSculpting", E, 11, 5)
-    p.add("ToolCabinet", N, (5, 6), (7, 6)).add("Shelf", N, (1, 1), (3, 1), (8, 1), (10, 1))
-    return p.add("StandingLamp", N, (4, 11), (8, 11), (5, 1), (7, 1)).add("Heater", N, (1, 3), (11, 3))
+    p = Plan("Workshop13x9", "workshop 13x9", "atelier 13x9", "Five workbenches, each within reach of two tool cabinets, with shelves by the door for materials.",
+             "Cinq établis, chacun à portée de deux caisses à outils, et des étagères près de la porte pour les matériaux.", 13, 9, "Concrete").door((6, 0))
+    workbench(p, "ElectricTailoringBench", N, 1, 7); workbench(p, "ElectricSmithy", N, 5, 7); workbench(p, "TableMachining", N, 9, 7)
+    workbench(p, "TableStonecutter", S, 1, 1); workbench(p, "TableSculpting", S, 9, 1)
+    p.add("ToolCabinet", N, (4, 4), (7, 4)).add("Shelf", N, (4, 1), (7, 1))
+    return p.add("StandingLamp", N, (4, 7), (8, 7)).add("Heater", N, (1, 3), (11, 3))
 
 def lab1():
     p = Plan("Lab9x7", "simple laboratory 9x7", "laboratoire simple 9x7", "Two simple research benches.",
@@ -227,10 +214,12 @@ def lab2():
     return (p.add("MultiAnalyzer", N, (6, 6)).add("StandingLamp", N, (1, 4), (12, 4)).add("Heater", N, (1, 3), (12, 3))
             .add("Bookcase", N, (3, 1), (9, 1)).add("PlantPot", N, (1, 1), (12, 1)))
 
-def warehouse(lamps=((1, 6), (11, 6))):
-    p = Plan("Warehouse13", "warehouse 13x13", "entrepôt 13x13", "Twenty-four shelves with aisles and two doors.",
-             "Vingt-quatre étagères avec allées et deux portes.", 13, 13, "Concrete").door((6, 0), (6, 12))
-    return p.add("Shelf", N, *[(x, z) for z in range(1, 12, 2) for x in (1, 3, 8, 10)]).add("StandingLamp", N, *lamps)
+def warehouse():
+    p = Plan("Warehouse13", "warehouse 13x13", "entrepôt 13x13", "Twenty-four large and twelve small shelves. Every shelf is along an aisle, with doors on all four sides.",
+             "Vingt-quatre grandes étagères et douze petites. Chacune borde une allée, avec une porte de chaque côté.", 13, 13, "Concrete").door((6, 0), (6, 12), (0, 6), (12, 6))
+    for z in (2, 4, 5, 7, 8, 10):
+        p.add("Shelf", N, (1, z), (3, z), (8, z), (10, z)).add("ShelfSmall", N, (5, z), (7, z))
+    return p.add("StandingLamp", N, (1, 1), (11, 11))
 
 def lhouse():
     p = Plan("HouseL13", "L-shaped starter house 13x13", "maison de départ en L 13x13",
@@ -242,26 +231,6 @@ def lhouse():
     workbench(p, "ElectricStove", S, 1, 1); workbench(p, "SimpleResearchBench", N, 9, 4)
     return (p.add("Table2x2c", N, (6, 2)).add("DiningChair", S, (6, 4), (7, 4)).add("DiningChair", N, (6, 1), (7, 1)).add("Shelf", N, (9, 1)))
 
-def cross():
-    p = Plan("CrossRec13", "cross-shaped recreation room 13x13", "salle de loisirs en croix 13x13",
-             "Television, chess, the game of Ur and books, one per arm.", "Télévision, échecs, jeu d'Ur et livres, un par branche.",
-             13, 13, "WoodPlankFloor", lambda x, z: 3 <= x <= 9 or 3 <= z <= 9).door((6, 0))
-    p.add("TubeTelevision", S, (6, 11)).add("Armchair", N, (5, 8), (6, 8), (7, 8))
-    p.add("ChessTable", N, (2, 6)).add("DiningChair", E, (1, 6)).add("DiningChair", W, (3, 6))
-    p.add("GameOfUrBoard", N, (10, 6)).add("DiningChair", E, (9, 6)).add("DiningChair", W, (11, 6))
-    p.add("Bookcase", E, (4, 1)).add("Bookcase", W, (8, 1)).add("StandingLamp", N, (6, 6)).add("Heater", N, (4, 4), (8, 4))
-    return p.add("PlantPot", N, (1, 4), (1, 8), (11, 4), (11, 8), (4, 11), (8, 11))
-
-def base():
-    p = Plan("FullBase37x25", "complete base 37x25", "base complète 37x25",
-             "Four bedrooms, dining and recreation, kitchen with freezer and a warehouse, all connected.",
-             "Quatre chambres, salle à manger et loisirs, cuisine avec chambre froide et entrepôt, le tout relié.", 37, 25)
-    p.g = {c: "_" for c in p.g}
-    for q, ox, oz in ((quad(), 0, 0), (dining(((6, 6), (1, 4), (11, 4))), 12, 0), (kitchen(), 12, 12), (warehouse(((6, 6), (11, 6))), 24, 0)):
-        for (x, z), c in q.g.items():
-            if p.g[x + ox, z + oz] != "D": p.g[x + ox, z + oz] = c
-        p.t += [(d, x + ox, z + oz, r) for d, x, z, r in q.t]
-    return p.door((24, 6))
 
 # ---- carrés
 def shell7():
@@ -301,13 +270,6 @@ def lab7():
     workbench(p, "SimpleResearchBench", N, 2, 4)
     return p.add("Bookcase", N, (1, 1)).add("StandingLamp", N, (5, 5)).add("Heater", N, (5, 1)).add("PlantPot", N, (1, 5))
 
-def lab14():
-    p = Plan("HiTechLab14", "hi-tech laboratory 14x14", "laboratoire hi-tech 14x14", "Four hi-tech research benches and two multi-analyzers. A single door keeps the dirt out.",
-             "Quatre postes de recherche hi-tech et deux multi-analyseurs. Une seule porte limite la saleté.", 14, 14, "SterileTile").door((0, 6))
-    for x in (1, 8):
-        workbench(p, "HiTechResearchBench", N, x, 11); workbench(p, "HiTechResearchBench", S, x, 1)
-    p.add("MultiAnalyzer", N, (6, 11), (6, 1)).add("Bookcase", E, (6, 6)).add("Bookcase", W, (7, 6))
-    return p.add("StandingLamp", N, (3, 6), (10, 6), (12, 8)).add("Heater", N, (1, 8), (1, 4), (12, 5)).add("PlantPot", N, (1, 9), (12, 9), (12, 4))
 
 def warehouse7():
     return (Plan("Warehouse7", "storeroom 7x7", "réserve 7x7", "Six shelves for a small colony.", "Six étagères pour une petite colonie.", 7, 7, "Concrete").door((3, 0))
@@ -352,9 +314,15 @@ def grow(p, cx, cz, keep=(), count=24):
 GROW_EN = "Twenty-four hydroponics basins fill the light of one sun lamp. Colonists step over the basins to work."
 GROW_FR = "Vingt-quatre bassins hydroponiques remplissent la lumière d'une lampe horticole. Les colons enjambent les bassins pour travailler."
 
+def aisles(p, cx, cz):
+    """Quatorze bassins sous une lampe, chacun le long d'une allée."""
+    p.add("SunLamp", N, (cx, cz)).add("HydroponicsBasin", N, *[(cx + x, cz + z) for x in (-4, -2, -1, 1, 2, 4) for z in (-4, 1)], (cx - 5, cz - 2), (cx + 5, cz - 2))
+    return p
+
 def green13():
-    p = Plan("Greenhouse13", "greenhouse 13x13", "serre 13x13", GROW_EN, GROW_FR, 13, 13, "Concrete").door((1, 0))
-    return grow(p, 6, 6).add("Heater", N, (1, 11), (11, 1)).add("FirefoamPopper", N, (11, 11))
+    p = Plan("Greenhouse13", "greenhouse with aisles 13x13", "serre avec allées 13x13", "Fourteen hydroponics basins under one sun lamp, each one along an aisle.",
+             "Quatorze bassins hydroponiques sous une lampe horticole, chacun le long d'une allée.", 13, 13, "Concrete").door((6, 0))
+    return aisles(p, 6, 6).add("Heater", N, (1, 11), (11, 1)).add("FirefoamPopper", N, (11, 11))
 
 def power9():
     p = Plan("Power9", "power room 9x9", "salle électrique 9x9", "Two wood-fired generators, six batteries and a firefoam popper. Use stone walls.",
@@ -384,7 +352,7 @@ def barracks17():
 
 def dining19():
     p = Plan("Dining19x11", "great hall 19x11", "grande salle 19x11", "Twenty-four seats, chess, the game of Ur and a television corner.",
-             "Vingt-quatre places, des échecs, un jeu d'Ur et un coin télévision.", 19, 11).door((9, 0))
+             "Vingt-quatre places, des échecs, un jeu d'Ur et un coin télévision.", 19, 11).door((9, 0), (0, 4), (18, 4))
     for o in (2, 8, 14):
         p.add("Table2x4c", E, (o, 7)).add("DiningChair", S, *[(o + i, 9) for i in range(4)]).add("DiningChair", N, *[(o + i, 6) for i in range(4)])
     p.add("ChessTable", N, (2, 3)).add("DiningChair", E, (1, 3)).add("DiningChair", W, (3, 3))
@@ -401,19 +369,13 @@ def kitchen17():
     workbench(p, "TableButcher", S, 2, 1); workbench(p, "ElectricStove", N, 9, 7); workbench(p, "ElectricStove", N, 13, 7)
     return p.add("Shelf", N, (9, 1), (14, 1)).add("StandingLamp", N, (12, 7))
 
-def infirmary15():
-    p = Plan("Infirmary15x9", "infirmary 15x9", "infirmerie 15x9", "Ten medical beds in pairs, one vitals monitor between each pair.",
-             "Dix lits médicalisés par paires, un moniteur entre les deux lits.", 15, 9, "SterileTile").door((7, 0))
-    for x in (2, 6, 10): p.add("HospitalBed", S, (x, 6), (x + 2, 6)).add("VitalsMonitor", S, (x + 1, 7))
-    for x in (2, 10): p.add("HospitalBed", N, (x, 1), (x + 2, 1)).add("VitalsMonitor", N, (x + 1, 1))
-    return p.add("ShelfSmall", N, (6, 1), (8, 1)).add("StandingLamp", N, (1, 4), (13, 4)).add("Heater", N, (1, 7), (13, 7)).add("PlantPot", N, (1, 1), (13, 1))
 
 def workshop17():
     p = Plan("Workshop17x9", "workshop 17x9", "atelier 17x9", "Six workbenches, each within reach of two tool cabinets.", "Six établis, chacun à portée de deux caisses à outils.",
              17, 9, "Concrete").door((8, 0))
     workbench(p, "ElectricTailoringBench", N, 1, 7); workbench(p, "TableMachining", N, 6, 7); workbench(p, "FabricationBench", N, 11, 6)
     workbench(p, "TableStonecutter", S, 1, 1); workbench(p, "ElectricSmithy", S, 5, 1); workbench(p, "DrugLab", S, 10, 1)
-    return p.add("ToolCabinet", N, (6, 4), (8, 4)).add("Shelf", N, (13, 1), (4, 7)).add("StandingLamp", N, (9, 7), (4, 1), (15, 1)).add("Heater", N, (1, 4), (15, 4))
+    return p.add("ToolCabinet", N, (6, 4), (8, 4)).add("Shelf", N, (13, 1), (4, 7)).add("StandingLamp", N, (9, 7), (4, 1), (15, 1)).add("Heater", N, (1, 3), (15, 3))
 
 def warehouse19():
     p = Plan("Warehouse19x9", "warehouse 19x9", "entrepôt 19x9", "Thirty-two shelves with aisles and two doors.", "Trente-deux étagères avec allées et deux portes.", 19, 9, "Concrete").door((9, 0), (9, 8))
@@ -427,9 +389,9 @@ def prison17():
     return p.add("StandingLamp", N, (1, 1), (15, 1))
 
 def green24():
-    p = Plan("Greenhouse24x13", "large greenhouse 24x13", "grande serre 24x13", "Two sun lamps and forty-eight hydroponics basins. Colonists step over the basins to work.",
-             "Deux lampes horticoles et quarante-huit bassins hydroponiques. Les colons enjambent les bassins pour travailler.", 24, 13, "Concrete").door((11, 0))
-    return grow(grow(p, 6, 6), 17, 6).add("Heater", N, (1, 1), (22, 1), (1, 11), (22, 11)).add("FirefoamPopper", N, (11, 11))
+    p = Plan("Greenhouse24x13", "large greenhouse 24x13", "grande serre 24x13", "Twenty-eight hydroponics basins under two sun lamps, each one along an aisle.",
+             "Vingt-huit bassins hydroponiques sous deux lampes horticoles, chacun le long d'une allée.", 24, 13, "Concrete").door((6, 0), (17, 0))
+    return aisles(aisles(p, 6, 6), 17, 6).add("Heater", N, (1, 1), (22, 1), (1, 11), (22, 11)).add("FirefoamPopper", N, (11, 11))
 
 def power13():
     p = Plan("Power13x7", "power room 13x7", "salle électrique 13x7", "Three wood-fired generators, eight batteries and a firefoam popper. Use stone walls.",
@@ -463,30 +425,9 @@ def bedroom_round():
     return (p.around("DoubleBed", -1, 2, S, (0,)).around("EndTable", 1, 3, S, (0,)).around("Dresser", 3, 0, W, (0,)).around("StandingLamp", -3, 1, N, (0,))
             .around("Heater", -3, -1, N, (0,)).around("PlantPot", 2, -2, N, (0,)))
 
-def four_round(name, en, fr, den, dfr, floor, doors):
-    """Quatre quartiers de disque autour d'un couloir en croix."""
-    p = disc(name, en, fr, den, dfr, 17, 7.8, floor); c = 8
-    for (x, z), v in list(p.g.items()):
-        if v == "." and 1 in (abs(x - c), abs(z - c)) and min(abs(x - c), abs(z - c)) != 0: p.g[x, z] = "#"
-    p.door(*doors)
-    for a, b in ((1, 4), (4, -1), (-1, -4), (-4, 1)): p.door((c + a, c + b))
-    return p
 
-def rooms_round():
-    p = four_round("BedroomsRound17", "four round bedrooms 17x17", "quatre chambres en rond 17x17", "Four double bedrooms, one per quarter, around a cross-shaped corridor.",
-                   "Quatre chambres doubles, une par quartier, autour d'un couloir en croix.", "WoodPlankFloor", [(8, 0), (8, 16)])
-    return p.around("DoubleBed", 4, 2, N).around("EndTable", 6, 2, N).around("Dresser", 3, 6, S).around("StandingLamp", 2, 7, N).around("Heater", 2, 2, N).around("PlantPot", 5, 5, N)
 
-def prison_round():
-    p = four_round("PrisonRound17", "round prison 17x17", "prison ronde 17x17", "Four cells, one per quarter, and a single way out. " + CELLS_EN,
-                   "Quatre cellules, une par quartier, et une seule sortie. " + CELLS_FR, "Concrete", [(8, 0)])
-    return p.around("Bed", 5, 2, N).around("EndTable", 6, 2, N).around("Table1x2c", 3, 6, E).around("DiningChair", 3, 5, N).around("StandingLamp", 2, 7, N).around("Heater", 2, 2, N)
 
-def barracks_round():
-    p = d13("BarracksRound13", "round barracks 13x13", "dortoir rond 13x13", "Nine beds around a shared table.", "Neuf lits autour d'une table commune.")
-    p.around("Bed", -2, 4, S, TOP).around("Bed", 0, 4, S, TOP).around("Bed", 2, 4, S, TOP).around("EndTable", -1, 5, S, TOP).around("EndTable", 1, 5, S, TOP)
-    p.around("Table2x2c", 0, 0, N, (0,)).around("DiningChair", 0, 2, S, (0,)).around("DiningChair", 1, 2, S, (0,)).around("DiningChair", 0, -1, N, (0,)).around("DiningChair", 1, -1, N, (0,))
-    return p.around("StandingLamp", 4, 4, N, (0, 2)).around("StandingLamp", -4, 4, N, (0,)).around("Heater", 4, -4, N, (0,)).around("Dresser", -3, -4, N, (0,))
 
 def dining_round():
     p = d13("DiningRound13", "round dining hall 13x13", "salle à manger ronde 13x13", "Twelve seats around a large central table.", "Douze places autour d'une grande table centrale.").door((6, 12))
@@ -494,93 +435,123 @@ def dining_round():
     for i in (-1, 0, 1): p.around("DiningChair", i, 2, S)
     return p.around("StandingLamp", 5, 0, N, (0, 2)).around("Heater", 2, -5, N, (0,)).around("Heater", -2, -5, N, (0,)).around("PlantPot", 4, 4, N).around("PlantPot", 2, 5, N, (0,)).around("PlantPot", -2, 5, N, (0,))
 
-def rec_round():
-    p = d13("RecreationRound13", "round recreation room 13x13", "salle de loisirs ronde 13x13", "Billiards in the centre, television, chess and the game of Ur around it.",
-            "Un billard au centre, entouré d'une télévision, d'échecs et d'un jeu d'Ur.")
-    p.around("BilliardsTable", -1, -1, N, (0,)).around("TubeTelevision", 0, 5, S, (0,))
-    for i in (-1, 0, 1): p.around("Armchair", i, 2, N, (0,))
-    p.around("ChessTable", 0, 4, N, (1,)).around("DiningChair", -1, 4, E, (1,)).around("DiningChair", 1, 4, W, (1,))
-    p.around("GameOfUrBoard", 0, 4, N, (3,)).around("DiningChair", -1, 4, E, (3,)).around("DiningChair", 1, 4, W, (3,))
-    return p.around("StandingLamp", 4, 4, N, (0, 2)).around("Heater", 4, 4, N, (1, 3)).around("Bookcase", 1, -5, N, (0,)).around("Bookcase", -2, 5, S, (0,)).around("PlantPot", 2, 5, N, (0,)).around("PlantPot", -2, -5, N, (0,))
 
-def kitchen_round():
-    p = d13("KitchenRound13", "round kitchen and freezer 13x13", "cuisine et chambre froide rondes 13x13",
-            "Freezer with the butcher table in the upper half and a door outside for game, clean kitchen below. Set the coolers to a negative temperature.",
-            "Chambre froide et boucherie en haut avec une porte vers l'extérieur pour le gibier, cuisine propre en bas. Règle les climatiseurs sur une température négative.", "SterileTile")
-    p.wall(1, 6, 11, 6).door((6, 6), (12, 8))
-    one = (0,)
-    p.around("Cooler", -1, 6, N, one).around("Cooler", 1, 6, N, one)
-    for x, z in ((-5, 1), (-3, 1), (2, 1), (4, 1), (-4, 3), (-2, 3)): p.around("Shelf", x, z, N, one)
-    p.around("StandingLamp", -4, 4, N, one).bench("TableButcher", 2, 4, N)
-    p.bench("ElectricStove", -4, -1, N).bench("ElectricStove", 2, -1, N).around("Shelf", 1, -5, N, one)
-    return p.around("StandingLamp", -4, -3, N, one).around("StandingLamp", 4, -3, N, one)
 
-def infirmary_round():
-    p = d13("InfirmaryRound13", "round infirmary 13x13", "infirmerie ronde 13x13", "Nine medical beds in three groups, medicine by the door.", "Neuf lits médicalisés en trois groupes, les médicaments près de la porte.", "SterileTile")
-    for x in (-2, 0, 2): p.around("HospitalBed", x, 4, S, TOP)
-    p.around("VitalsMonitor", -1, 5, S, TOP).around("VitalsMonitor", 1, 5, S, TOP)
-    for x in (-2, -1, 1, 2): p.around("ShelfSmall", x, -5, N, (0,))
-    return p.around("StandingLamp", 0, 0, N, (0,)).around("StandingLamp", 4, 4, N, (0, 3)).around("Heater", 4, -4, N, (0, 1))
 
-def workshop_round():
-    p = d13("WorkshopRound13", "round workshop 13x13", "atelier rond 13x13", "Three workbenches around two tool cabinets, with shelves beside each bench.",
-            "Trois établis autour de deux caisses à outils, avec des étagères à côté de chaque établi.", "Concrete")
-    p.bench("ElectricTailoringBench", -1, 5, N).bench("TableMachining", -1, 5, N, (1,)).bench("ElectricSmithy", -1, 5, N, (3,))
-    p.around("ToolCabinet", -1, 0, N, (0,)).around("ToolCabinet", -1, -1, N, (0,))
-    p.around("Shelf", 2, 4, N, TOP).around("Shelf", -3, 4, N, TOP)
-    return p.around("StandingLamp", 4, 4, N, (1, 2)).around("StandingLamp", 1, 0, N, (0,)).around("Heater", 2, -5, N, (0,))
 
-def lab_round():
-    p = d13("LabRound13", "round hi-tech laboratory 13x13", "laboratoire hi-tech rond 13x13", "Three hi-tech research benches and two multi-analyzers.",
-            "Trois postes de recherche hi-tech et deux multi-analyseurs.", "SterileTile")
-    p.bench("HiTechResearchBench", -2, 4, N, TOP).around("MultiAnalyzer", -2, 1, N, (0,)).around("MultiAnalyzer", 1, 1, N, (0,))
-    return p.around("StandingLamp", 4, 4, N, (0, 3)).around("Bookcase", 1, -5, N, (0,)).around("Bookcase", -2, -5, N, (0,)).around("Heater", 4, -4, N, (0, 1))
 
-def warehouse_round():
-    p = d13("WarehouseRound13", "round warehouse 13x13", "entrepôt rond 13x13", "Twenty shelves with a central aisle and two doors.", "Vingt étagères avec une allée centrale et deux portes.", "Concrete").door((6, 12))
-    for z in (-4, -2, 0, 2, 4):
-        for x in (1, 3, -2, -4): p.around("Shelf", x, z, N, (0,))
-    return p.around("StandingLamp", 5, 1, N, (0,)).around("StandingLamp", -5, 1, N, (0,))
 
 def green_round():
     p = d13("GreenhouseRound13", "round greenhouse 13x13", "serre ronde 13x13", "The exact shape of a sun lamp's light, with no wasted wall. " + GROW_EN,
             "La forme exacte de la lumière d'une lampe horticole, sans mur perdu. " + GROW_FR, "Concrete", False).door((8, 0))
     return grow(p, 6, 6, [(2, -5)])
 
-def power_round():
-    p = disc("PowerRound9", "round power room 9x9", "salle électrique ronde 9x9", "One wood-fired generator, four batteries and a firefoam popper. Use stone walls.",
-             "Un générateur à bois, quatre batteries et un extincteur à mousse. Préfère des murs en pierre.", 9, 3.5, "Concrete").door((4, 0))
-    p.around("WoodFiredGenerator", -1, 2, N, (0,))
-    for x, z in ((-3, 0), (3, 0), (-2, -2), (2, -2)): p.around("Battery", x, z, N, (0,))
-    return p.around("StandingLamp", 2, 2, N, (0,)).around("FirefoamPopper", -2, 2, N, (0,))
 
-def barn_round():
-    p = d13("BarnRound13", "round barn 13x13", "étable ronde 13x13", "Twenty-four sleeping boxes in a ring.", "Vingt-quatre box en anneau.", "StrawMatting")
-    for x, z in ((1, 3), (2, 3), (1, 4), (-1, 3), (-2, 3), (-1, 4)): p.around("AnimalSleepingBox", x, z, N)
-    return p.around("StandingLamp", 0, 0, N, (0,)).around("StandingLamp", 4, 4, N, (0, 2)).around("Heater", 4, 4, N, (1, 3)).around("Shelf", -1, 5, S, (0,))
+
+# ---- petites pièces et variantes
+def barracks9():
+    p = Plan("Barracks9x7", "small barracks 9x7", "petit dortoir 9x7", "Four beds for the first nights.", "Quatre lits pour les premières nuits.", 9, 7).door((4, 0))
+    p.add("Bed", S, *[(x, 4) for x in (1, 3, 5, 7)]).add("EndTable", S, (2, 5), (6, 5)).add("Dresser", N, (1, 1))
+    return p.add("StandingLamp", N, (7, 1)).add("Heater", N, (6, 1))
+
+def dining7():
+    p = Plan("Dining7", "small dining room 7x7", "petite salle à manger 7x7", "Eight seats in the smallest space.", "Huit places dans le plus petit espace.", 7, 7).door((3, 0), (6, 3))
+    p.add("Table2x4c", E, (1, 3)).add("DiningChair", S, *[(x, 5) for x in (1, 2, 3, 4)]).add("DiningChair", N, *[(x, 2) for x in (1, 2, 3, 4)])
+    return p.add("StandingLamp", N, (1, 1)).add("Heater", N, (5, 1))
+
+def kitchen7():
+    p = Plan("Kitchen7x13", "small kitchen and freezer 7x13", "petite cuisine et chambre froide 7x13",
+             "Two stoves right next to the freezer door, meals by the entrance. The freezer has its own door outside. Set the cooler to a negative temperature.",
+             "Deux cuisinières juste à côté de la chambre froide, les repas près de l'entrée. La chambre froide a sa propre porte. Règle le climatiseur sur une température négative.",
+             7, 13, "SterileTile").wall(1, 6, 5, 6).door((3, 0), (3, 6), (6, 8))
+    p.add("Cooler", N, (3, 12)).add("Shelf", N, (1, 11), (4, 11), (4, 9), (4, 7)).add("StandingLamp", N, (2, 9))
+    workbench(p, "TableButcher", W, 1, 7); workbench(p, "ElectricStove", W, 1, 3); workbench(p, "ElectricStove", E, 5, 3)
+    return p.add("Shelf", N, (1, 1)).add("ShelfSmall", N, (4, 1)).add("StandingLamp", N, (5, 1))
+
+def clinic7():
+    p = Plan("Infirmary7", "small infirmary 7x7", "petite infirmerie 7x7", "Two medical beds sharing a vitals monitor, with medicine at hand.",
+             "Deux lits médicalisés qui partagent un moniteur, avec les médicaments à portée.", 7, 7, "SterileTile").door((3, 0))
+    p.add("HospitalBed", S, (2, 4), (4, 4)).add("VitalsMonitor", S, (3, 5))
+    return p.add("ShelfSmall", N, (1, 1), (5, 1)).add("StandingLamp", N, (1, 5)).add("Heater", N, (5, 5))
+
+def infirmary(w=13, name="Infirmary13x9", en="infirmary 13x9", fr="infirmerie 13x9", beds=("Eight", "Huit"), pairs=(2, 8)):
+    p = Plan(name, en, fr, beds[0] + " medical beds in pairs, one vitals monitor between the two, and a wide aisle for doctors.",
+             beds[1] + " lits médicalisés par paires, un moniteur entre les deux, et une large allée pour les médecins.", w, 9, "SterileTile").door((w // 2, 0))
+    for x in pairs:
+        p.add("HospitalBed", S, (x, 6), (x + 2, 6)).add("VitalsMonitor", S, (x + 1, 7)).add("HospitalBed", N, (x, 1), (x + 2, 1)).add("VitalsMonitor", N, (x + 1, 1))
+    m = w // 2
+    if w == 13: p.add("ShelfSmall", N, (m - 1, 7), (m + 1, 7))
+    else: p.add("ShelfSmall", N, (5, 7), (13, 7))
+    return p.add("StandingLamp", N, (1, 7), (w - 2, 1)).add("Heater", N, (1, 1), (w - 2, 7))
+
+infirmary19 = lambda: infirmary(19, "Infirmary19x9", "large infirmary 19x9", "grande infirmerie 19x9", ("Sixteen", "Seize"), (2, 6, 10, 14))
+
+def workshop7():
+    p = Plan("Workshop7x9", "small workshop 7x9", "petit atelier 7x9", "Three workbenches within reach of two tool cabinets.", "Trois établis à portée de deux caisses à outils.", 7, 9, "Concrete").door((3, 0))
+    workbench(p, "ElectricTailoringBench", N, 2, 7); workbench(p, "TableStonecutter", W, 1, 2); workbench(p, "ElectricSmithy", E, 5, 2)
+    return p.add("ToolCabinet", E, (1, 6), (5, 6)).add("ShelfSmall", N, (1, 5), (5, 5)).add("StandingLamp", N, (1, 1)).add("Heater", N, (5, 1))
+
+def lab11():
+    p = Plan("HiTechLab14x11", "large hi-tech laboratory 14x11", "grand laboratoire hi-tech 14x11", "Four hi-tech research benches and two multi-analyzers. A single door keeps the dirt out.",
+             "Quatre postes de recherche hi-tech et deux multi-analyseurs. Une seule porte limite la saleté.", 14, 11, "SterileTile").door((0, 5))
+    for x in (1, 8):
+        workbench(p, "HiTechResearchBench", N, x, 8); workbench(p, "HiTechResearchBench", S, x, 1)
+    return p.add("MultiAnalyzer", N, (6, 8), (6, 1)).add("Bookcase", N, (6, 5)).add("StandingLamp", N, (4, 5), (12, 5)).add("Heater", N, (1, 7), (12, 7))
+
+def prison9():
+    p = Plan("Prison9x7", "shared cell 9x7", "cellule commune 9x7", "Three beds and a table for the first prisoners. Set the beds for prisoners once built.",
+             "Trois lits et une table pour les premiers prisonniers. Réserve les lits aux prisonniers une fois construits.", 9, 7, "Concrete").door((4, 0))
+    p.add("Bed", S, (1, 4), (3, 4), (5, 4)).add("Table1x2c", N, (7, 3)).add("DiningChair", S, (7, 5)).add("DiningChair", E, (6, 3))
+    return p.add("StandingLamp", N, (7, 1)).add("Heater", N, (1, 1))
+
+def compose(name, en, fr, den, dfr, w, h, *mods):
+    """Assemble des plans qui partagent leurs murs."""
+    p = Plan(name, en, fr, den, dfr, w, h)
+    p.g = {c: "_" for c in p.g}
+    for q, ox, oz in mods:
+        for (x, z), c in q.g.items():
+            if p.g[x + ox, z + oz] != "D": p.g[x + ox, z + oz] = c
+        p.t += [(d, x + ox, z + oz, r) for d, x, z, r in q.t]
+    return p
+
+def base_start():
+    k = kitchen7(); k.g[3, 0] = "#"; k.g[0, 2] = "D"; k.t = [t for t in k.t if t[:3] != ("Shelf", 1, 1)] + [("Shelf", 2, 1, N)]
+    return compose("StartBase31x13", "starter base 31x13", "base de départ 31x13",
+                   "Four double bedrooms, a dining and recreation room and a kitchen with freezer, all connected.",
+                   "Quatre chambres doubles, une salle à manger avec loisirs et une cuisine avec chambre froide, le tout relié.",
+                   31, 13, (quad(), 0, 0), (dining(), 12, 0), (k, 24, 0)).wall(24, 6, 24, 6)
+
+def base():
+    return compose("FullBase37x25", "complete base 37x25", "base complète 37x25",
+                   "Four bedrooms, dining and recreation, kitchen with freezer and a warehouse, all connected.",
+                   "Quatre chambres, salle à manger et loisirs, cuisine avec chambre froide et entrepôt, le tout relié.",
+                   37, 25, (quad(), 0, 0), (dining(), 12, 0), (kitchen(), 12, 12), (warehouse(), 24, 0))
 
 
 six = lambda: bedroom_row(3, "Bedrooms13x17", "six bedrooms 13x17", "six chambres 13x17", "Six double bedrooms on both sides of a wide corridor.", "Six chambres doubles de part et d'autre d'un large couloir.")
 eight = lambda: bedroom_row(4, "Bedrooms17", "eight bedrooms 17x17", "huit chambres 17x17", "Eight double bedrooms on both sides of a wide corridor.", "Huit chambres doubles de part et d'autre d'un large couloir.")
 
+# Un bouton par pièce dans le menu, du plus petit plan au plus grand.
 BOOK = {
-    "Square": [("Bedroom", bedroom5, bedroom7, quad, eight), ("Barracks", barracks), ("Dining", dining, rec11), ("Kitchen", kitchen), ("Hospital", infirmary9, infirmary),
-               ("Workshop", workshop), ("Laboratory", lab7, lab14), ("Storage", warehouse7, warehouse), ("Prison", prison13), ("Greenhouse", green13), ("Power", power9), ("Barn", barn13), ("Empty", shell7, shell)],
-    "Rectangle": [("Bedroom", bedroom5x7, six), ("Barracks", barracks17), ("Dining", dining19), ("Kitchen", kitchen17), ("Hospital", infirmary15), ("Workshop", workshop17),
-                  ("Laboratory", lab1, lab2), ("Storage", warehouse19), ("Prison", prison17), ("Greenhouse", green24), ("Power", power13), ("Barn", barn19), ("Empty", shell_rect)],
-    "Round": [("Bedroom", bedroom_round, rooms_round), ("Barracks", barracks_round), ("Dining", dining_round, rec_round), ("Kitchen", kitchen_round), ("Hospital", infirmary_round), ("Workshop", workshop_round),
-              ("Laboratory", lab_round), ("Storage", warehouse_round), ("Prison", prison_round), ("Greenhouse", green_round), ("Power", power_round), ("Barn", barn_round), ("Empty", shell_round)],
-    "Other": [("Base", lhouse, base), ("Dining", cross)],
+    "Base": [lhouse, base_start, base],
+    "Bedroom": [bedroom5x7, bedroom7, bedroom_round, quad, six, eight],
+    "Barracks": [barracks9, barracks, barracks17],
+    "Dining": [dining7, dining_round, dining, dining19, rec11],
+    "Kitchen": [kitchen7, kitchen, kitchen17],
+    "Hospital": [clinic7, infirmary9, infirmary, infirmary19],
+    "Workshop": [workshop7, workshop, workshop17],
+    "Laboratory": [lab7, lab1, lab2, lab11],
+    "Storage": [warehouse7, warehouse, warehouse19],
+    "Prison": [prison9, prison13, prison17],
+    "Greenhouse": [green13, green_round, green24],
+    "Power": [power9, power13],
+    "Barn": [barn13, barn19],
+    "Empty": [shell7, shell_rect, shell, shell_round],
 }
-SHAPES = [("Square", "plans-carres", [((20, 20, 108, 108), "rectangle")]), ("Rectangle", "plans-rectangles", [((10, 34, 118, 94), "rectangle")]),
-          ("Round", "plans-ronds", [((18, 18, 110, 110), "ellipse")]), ("Other", "plans-autres", [((16, 16, 62, 112), "rectangle"), ((54, 66, 112, 112), "rectangle")])]
 PLANS = []
-for shape, groups in BOOK.items():
-    for room, *makers in groups:
-        for make in makers:
-            plan = make(); plan.shape, plan.room = shape, room; PLANS.append(plan)
-
-
+for room, makers in BOOK.items():
+    for make in makers:
+        plan = make(); plan.room = room; PLANS.append(plan)
 
 
 def feeds(t):
@@ -675,6 +646,7 @@ def check(p):
     for t in p.t:
         if t[0] in TOOLED and near(t, "ToolCabinet", 8) < 2: err.append(f"{t} : moins de deux caisses à outils")
         if t[0] == "HiTechResearchBench" and not near(t, "MultiAnalyzer", 4): err.append(f"{t} : analyseur trop loin")
+        if t[0].startswith("Shelf") and not all(any((x + a, z + b) in seen for a, b in VEC) for x, z in rect(*t)[0]): err.append(f"{t} : étagère mal accessible")
         if t[0] == "HospitalBed" and not any(u[0] == "VitalsMonitor" and any(max(abs(u[1] - x), abs(u[2] - z)) <= 1 for x, z in rect(*t)[0]) for u in p.t):
             err.append(f"{t} : sans moniteur")
     if p.wires:
@@ -721,7 +693,7 @@ def main():
     fr = ['<?xml version="1.0" encoding="utf-8"?>', "<LanguageData>"]
     for i, p in enumerate(PLANS):
         o += ["  <ReadyMadeRooms.PresetPlanDef>", f"    <defName>RMR_{p.name}</defName>", f"    <label>{escape(p.en)}</label>",
-              f"    <description>{escape(p.den)}</description>", f"    <iconPath>ReadyMadeRooms/{p.name}</iconPath>", f"    <order>{(i + 1) * 10}</order>", f"    <shape>{p.shape}</shape>", f"    <room>{p.room}</room>",
+              f"    <description>{escape(p.den)}</description>", f"    <iconPath>ReadyMadeRooms/{p.name}</iconPath>", f"    <order>{(i + 1) * 10}</order>", f"    <room>{p.room}</room>",
               f"    <floor>{p.floor}</floor>", "    <rows>"] + [f"      <li>{r}</li>" for r in p.rows()] + ["    </rows>"]
         if p.t:
             o.append("    <things>")
@@ -736,31 +708,28 @@ def main():
         im.save(f"{d}/{p.name}.png")
     write("Defs/PresetPlans.xml", "\n".join(o + ["</Defs>", ""]))
     write("Languages/French/DefInjected/ReadyMadeRooms.PresetPlanDef/PresetPlans.xml", "\n".join(fr + ["</LanguageData>", ""]))
-    # une planche d'aperçu par forme, et une icône par forme
-    try: font = ImageFont.truetype("DejaVuSans.ttf", 14)
-    except OSError: font = ImageFont.load_default(14)
+    # planche d'aperçu, une rangée par type de pièce
+    font = ImageFont.truetype("DejaVuSans.ttf", 14)
     os.makedirs(os.path.join(ROOT, "docs"), exist_ok=True)
-    for shape, file, icon in SHAPES:
-        c, x, y, line, spots = 14, 20, 14, 0, []
-        for p in (q for q in PLANS if q.shape == shape):
+    c, y, spots = 13, 14, []
+    for room in BOOK:
+        x, line = 20, 0
+        for p in (q for q in PLANS if q.room == room):
             w = max(p.w * c, int(font.getlength(p.fr)))
             if x + w > 1330: x, y, line = 20, y + line, 0
             spots.append((p, x, y)); x += w + 24; line = max(line, p.h * c + 46)
-        sheet = Image.new("RGB", (1350, y + line), "#20272d"); g = ImageDraw.Draw(sheet)
-        for p, x, y in spots:
-            im = draw(p, c); g.text((x, y), p.fr, fill="white", font=font); sheet.paste(im, (x, y + 22), im)
-        sheet.save(os.path.join(ROOT, f"docs/{file}.png"))
-        im = Image.new("RGBA", (128, 128), (0, 0, 0, 0)); g = ImageDraw.Draw(im)
-        for box, kind in icon: getattr(g, kind)(box, fill="#3d4a55", outline="#d9dde0", width=9)
-        im.save(os.path.join(ROOT, f"Textures/ReadyMadeRooms/Shape{shape}.png"))
-    os.makedirs(os.path.join(ROOT, "About"), exist_ok=True)
+        y += line
+    sheet = Image.new("RGB", (1350, y), "#20272d"); g = ImageDraw.Draw(sheet)
+    for p, x, y in spots:
+        im = draw(p, c); g.text((x, y), p.fr, fill="white", font=font); sheet.paste(im, (x, y + 22), im)
+    sheet.save(os.path.join(ROOT, "docs/plans.png"))
     # vignette du Workshop
     big = lambda n: ImageFont.truetype("DejaVuSans-Bold.ttf", n)
     pick = {p.name: p for p in PLANS}
     pv = Image.new("RGB", (640, 360), "#20272d"); g = ImageDraw.Draw(pv)
     g.text((320, 44), "Ready-Made Rooms", fill="white", font=big(46), anchor="mm")
     g.text((320, 88), f"{len(PLANS)} furnished plans, one click to place", fill="#ffe27a", font=big(18), anchor="mm")
-    for name, x in (("Bedrooms13", 28), ("RecreationRound13", 229), ("CrossRec13", 430)):
+    for name, x in (("Bedrooms13", 28), ("DiningRound13", 229), ("Dining13", 430)):
         im = draw(pick[name], 14); pv.paste(im, (x, 134), im)
     pv.save(os.path.join(ROOT, "About/Preview.png"))
     print(len(PLANS), "plans vérifiés et générés")

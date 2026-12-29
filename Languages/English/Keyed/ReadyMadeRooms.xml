@@ -11,11 +11,6 @@
   <RMR_WithFurniture>Place furniture</RMR_WithFurniture>
   <RMR_WithPower>Use electricity</RMR_WithPower>
   <RMR_WithFloors>Place floors</RMR_WithFloors>
-  <RMR_ShapeSquare>Square</RMR_ShapeSquare>
-  <RMR_ShapeRectangle>Rectangle</RMR_ShapeRectangle>
-  <RMR_ShapeRound>Round</RMR_ShapeRound>
-  <RMR_ShapeOther>Bases and other shapes</RMR_ShapeOther>
-  <RMR_ShapeDesc>Choose a ready-made plan of this shape.</RMR_ShapeDesc>
   <RMR_LibraryTitle>Choose a plan</RMR_LibraryTitle>
   <RMR_RoomAll>All rooms</RMR_RoomAll>
   <RMR_RoomBase>Bases</RMR_RoomBase>
@@ -32,4 +27,5 @@
   <RMR_RoomPower>Power</RMR_RoomPower>
   <RMR_RoomBarn>Barns</RMR_RoomBarn>
   <RMR_RoomEmpty>Empty rooms</RMR_RoomEmpty>
+  <RMR_RoomDesc>Choose a ready-made plan for this room.</RMR_RoomDesc>
 </LanguageData>
