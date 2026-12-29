@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RMR_AlreadyDone>Ce plan est déjà en place.</RMR_AlreadyDone>
+  <RMR_NothingFits>Rien de ce plan ne peut être posé ici.</RMR_NothingFits>
+  <RMR_Blocked>{0} éléments bloqués. Maintiens Maj pour poser le reste</RMR_Blocked>
+  <RMR_NotResearched>Non posé, recherche manquante : {0}. Repose le plan au même endroit plus tard pour les ajouter.</RMR_NotResearched>
+  <RMR_RotateLeft>Gauche ({0})</RMR_RotateLeft>
+  <RMR_RotateRight>Droite ({0})</RMR_RotateRight>
+  <RMR_Walls>Murs : {0}</RMR_Walls>
+  <RMR_Furniture>Portes et meubles : {0}</RMR_Furniture>
+  <RMR_WithFurniture>Poser le mobilier</RMR_WithFurniture>
+  <RMR_WithPower>Utiliser l'électricité</RMR_WithPower>
+  <RMR_WithFloors>Poser les sols</RMR_WithFloors>
+  <RMR_ShapeSquare>Carré</RMR_ShapeSquare>
+  <RMR_ShapeRectangle>Rectangle</RMR_ShapeRectangle>
+  <RMR_ShapeRound>Rond</RMR_ShapeRound>
+  <RMR_ShapeOther>Bases et autres formes</RMR_ShapeOther>
+  <RMR_ShapeDesc>Choisis un plan prêt à poser de cette forme.</RMR_ShapeDesc>
+  <RMR_LibraryTitle>Choisis un plan</RMR_LibraryTitle>
+  <RMR_RoomAll>Toutes les pièces</RMR_RoomAll>
+  <RMR_RoomBase>Bases</RMR_RoomBase>
+  <RMR_RoomBedroom>Chambres</RMR_RoomBedroom>
+  <RMR_RoomBarracks>Dortoirs</RMR_RoomBarracks>
+  <RMR_RoomDining>Repas et loisirs</RMR_RoomDining>
+  <RMR_RoomKitchen>Cuisines</RMR_RoomKitchen>
+  <RMR_RoomHospital>Infirmeries</RMR_RoomHospital>
+  <RMR_RoomWorkshop>Ateliers</RMR_RoomWorkshop>
+  <RMR_RoomLaboratory>Laboratoires</RMR_RoomLaboratory>
+  <RMR_RoomStorage>Stockage</RMR_RoomStorage>
+  <RMR_RoomPrison>Prisons</RMR_RoomPrison>
+  <RMR_RoomGreenhouse>Serres</RMR_RoomGreenhouse>
+  <RMR_RoomPower>Énergie</RMR_RoomPower>
+  <RMR_RoomBarn>Étables</RMR_RoomBarn>
+  <RMR_RoomEmpty>Pièces vides</RMR_RoomEmpty>
+</LanguageData>

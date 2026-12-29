@@ -1,4 +1,4 @@
-# Preset Base Builder (RimWorld 1.7)
+# Ready-Made Rooms (RimWorld 1.7)
 
 Des pièces et des bases prêtes à poser : murs, portes, câbles et mobilier en un clic. Les colons n'ont plus qu'à construire.
 
@@ -10,7 +10,7 @@ Des pièces et des bases prêtes à poser : murs, portes, câbles et mobilier en
 
 1. Télécharge le dépôt (bouton **Code > Download ZIP**) et décompresse-le dans le dossier `Mods` de RimWorld.
    Sous Steam : clic droit sur RimWorld > Gérer > Parcourir les fichiers locaux > `Mods`.
-2. Active **Preset Base Builder** dans le menu Mods du jeu. Aucun autre mod n'est nécessaire.
+2. Active **Ready-Made Rooms** dans le menu Mods du jeu. Aucun autre mod n'est nécessaire.
 
 ## Utiliser
 

@@ -1,12 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>Preset Base Builder</name>
+  <name>Ready-Made Rooms</name>
   <author>AbbeSoury</author>
-  <packageId>AbbeSoury.PresetBaseBuilder</packageId>
+  <packageId>AbbeSoury.ReadyMadeRooms</packageId>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
-  <description>Place ready-made rooms and whole bases in one click: walls, doors, wiring and furniture. Your colonists only have to build them.
+  <description>Place furnished rooms and whole bases in one click. Your colonists only have to build them.
 
-Pose des pièces et des bases complètes en un clic : murs, portes, câbles et mobilier. Tes colons n'ont plus qu'à construire.</description>
+54 plans, sorted by shape (square, rectangle, round, others) and by room: bedrooms, barracks, dining and recreation, kitchens with freezers, infirmaries, workshops, laboratories, storage, prisons, greenhouses, power rooms, barns and complete bases.
+
+- Open Architect > Presets, choose a shape, a room and a plan, then click on the map.
+- Rotate the plan and choose the materials for walls and furniture.
+- Furniture, electricity and floors can be turned on or off.
+- Missing research? A simpler version is used when there is one, such as a torch instead of a lamp.
+- Total cost shown before placing.
+
+No other mod and no DLC required. English and French.
+
+---
+
+Pose des pièces meublées et des bases entières en un clic. Tes colons n'ont plus qu'à construire.
+
+54 plans, rangés par forme (carré, rectangle, rond, autres) et par type de pièce. Ouvre Architecte > Préfabs, choisis une forme, une pièce et un plan, puis clique sur la carte. Matériaux, mobilier, électricité et sols sont réglables. Aucun autre mod ni DLC requis.</description>
 </ModMetaData>

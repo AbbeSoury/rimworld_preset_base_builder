@@ -4,7 +4,7 @@ using RimWorld;
 using UnityEngine;
 using Verse;
 
-namespace PresetBaseBuilder;
+namespace ReadyMadeRooms;
 
 /// <summary>Pose un plan entier : aperçu sous la souris, rotation, puis plans de construction.</summary>
 public class Designator_PresetPlan : Designator
@@ -80,11 +80,11 @@ public class Designator_PresetPlan : Designator
         ResolvedPlan p = EvaluatedAt(loc, true);
         int blocked = p.parts.Count(x => x.state == CellState.Blocked);
         if (!p.parts.Any(x => x.state == CellState.Ready))
-            return blocked == 0 ? "PBB_AlreadyDone".Translate() : "PBB_NothingFits".Translate();
+            return blocked == 0 ? "RMR_AlreadyDone".Translate() : "RMR_NothingFits".Translate();
         if (blocked > 0 && !ShiftHeld)
         {
             string reason = p.parts.First(x => x.state == CellState.Blocked).reason;
-            string text = "PBB_Blocked".Translate(blocked);
+            string text = "RMR_Blocked".Translate(blocked);
             return reason.NullOrEmpty() ? text : text + " (" + reason + ")";
         }
         return true;
@@ -98,7 +98,7 @@ public class Designator_PresetPlan : Designator
         foreach (PlacedPart part in p.parts)
             if (part.state == CellState.Ready) Place(part, c + part.offset);
         if (p.notResearched.Count > 0)
-            Messages.Message("PBB_NotResearched".Translate(p.notResearched.ToCommaList()), MessageTypeDefOf.NeutralEvent, false);
+            Messages.Message("RMR_NotResearched".Translate(p.notResearched.ToCommaList()), MessageTypeDefOf.NeutralEvent, false);
         evaluatedAt = IntVec3.Invalid;
     }
 
@@ -152,20 +152,20 @@ public class Designator_PresetPlan : Designator
             Rect inner = new Rect(0f, 0f, PanelWidth, PanelHeight).ContractedBy(10f);
             float y = inner.y, half = (inner.width - 8f) / 2f;
             Text.Font = GameFont.Small;
-            if (Widgets.ButtonText(new Rect(inner.x, y, half, 30f), "PBB_RotateLeft".Translate(KeyBindingDefOf.Designator_RotateLeft.MainKeyLabel)))
+            if (Widgets.ButtonText(new Rect(inner.x, y, half, 30f), "RMR_RotateLeft".Translate(KeyBindingDefOf.Designator_RotateLeft.MainKeyLabel)))
                 Rotate(RotationDirection.Counterclockwise);
-            if (Widgets.ButtonText(new Rect(inner.x + half + 8f, y, half, 30f), "PBB_RotateRight".Translate(KeyBindingDefOf.Designator_RotateRight.MainKeyLabel)))
+            if (Widgets.ButtonText(new Rect(inner.x + half + 8f, y, half, 30f), "RMR_RotateRight".Translate(KeyBindingDefOf.Designator_RotateRight.MainKeyLabel)))
                 Rotate(RotationDirection.Clockwise);
             y += 36f;
-            if (Widgets.ButtonText(new Rect(inner.x, y, inner.width, 30f), "PBB_Walls".Translate(PlanOptions.WallStuff.LabelCap)))
+            if (Widgets.ButtonText(new Rect(inner.x, y, inner.width, 30f), "RMR_Walls".Translate(PlanOptions.WallStuff.LabelCap)))
                 OpenStuffMenu(ThingDefOf.Wall, s => PlanOptions.wallStuff = s);
             y += 34f;
-            if (Widgets.ButtonText(new Rect(inner.x, y, inner.width, 30f), "PBB_Furniture".Translate(PlanOptions.FurnitureStuff.LabelCap)))
+            if (Widgets.ButtonText(new Rect(inner.x, y, inner.width, 30f), "RMR_Furniture".Translate(PlanOptions.FurnitureStuff.LabelCap)))
                 OpenStuffMenu(ThingDefOf.Door, s => PlanOptions.furnitureStuff = s);
             y += 38f;
-            Toggle(inner, ref y, "PBB_WithFurniture", ref PlanOptions.furniture);
-            Toggle(inner, ref y, "PBB_WithPower", ref PlanOptions.power);
-            Toggle(inner, ref y, "PBB_WithFloors", ref PlanOptions.floors);
+            Toggle(inner, ref y, "RMR_WithFurniture", ref PlanOptions.furniture);
+            Toggle(inner, ref y, "RMR_WithPower", ref PlanOptions.power);
+            Toggle(inner, ref y, "RMR_WithFloors", ref PlanOptions.floors);
         });
     }
 

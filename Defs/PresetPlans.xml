@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Généré par tools/build_plans.py -->
 <Defs>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Bedroom5</defName>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Bedroom5</defName>
     <label>single bedroom 5x5</label>
     <description>A small, cheap bedroom for one colonist.</description>
-    <iconPath>PresetBaseBuilder/Bedroom5</iconPath>
+    <iconPath>ReadyMadeRooms/Bedroom5</iconPath>
     <order>10</order>
     <shape>Square</shape>
     <room>Bedroom</room>
@@ -24,12 +24,12 @@
       <li><def>StandingLamp</def><at>(1,1)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
       <li><def>Heater</def><at>(3,1)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Bedroom7</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Bedroom7</defName>
     <label>double bedroom 7x7</label>
     <description>A comfortable bedroom for a couple.</description>
-    <iconPath>PresetBaseBuilder/Bedroom7</iconPath>
+    <iconPath>ReadyMadeRooms/Bedroom7</iconPath>
     <order>20</order>
     <shape>Square</shape>
     <room>Bedroom</room>
@@ -52,12 +52,12 @@
       <li><def>Heater</def><at>(1,1)</at><rot>North</rot></li>
       <li><def>PlantPot</def><at>(5,1)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Bedrooms13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Bedrooms13</defName>
     <label>four bedrooms 13x13</label>
     <description>Four double bedrooms along a central corridor.</description>
-    <iconPath>PresetBaseBuilder/Bedrooms13</iconPath>
+    <iconPath>ReadyMadeRooms/Bedrooms13</iconPath>
     <order>30</order>
     <shape>Square</shape>
     <room>Bedroom</room>
@@ -103,12 +103,12 @@
       <li><def>Dresser</def><at>(10,4)</at><rot>South</rot></li>
       <li><def>Heater</def><at>(7,4)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Bedrooms17</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Bedrooms17</defName>
     <label>eight bedrooms 17x17</label>
     <description>Eight double bedrooms on both sides of a wide corridor.</description>
-    <iconPath>PresetBaseBuilder/Bedrooms17</iconPath>
+    <iconPath>ReadyMadeRooms/Bedrooms17</iconPath>
     <order>40</order>
     <shape>Square</shape>
     <room>Bedroom</room>
@@ -177,12 +177,12 @@
       <li><def>Heater</def><at>(15,5)</at><rot>North</rot></li>
       <li><def>StandingLamp</def><at>(12,9)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Barracks13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Barracks13</defName>
     <label>barracks 13x13</label>
     <description>Ten beds and a shared table under one roof.</description>
-    <iconPath>PresetBaseBuilder/Barracks13</iconPath>
+    <iconPath>ReadyMadeRooms/Barracks13</iconPath>
     <order>50</order>
     <shape>Square</shape>
     <room>Barracks</room>
@@ -234,12 +234,12 @@
       <li><def>Heater</def><at>(1,4)</at><rot>North</rot></li>
       <li><def>Heater</def><at>(11,4)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Dining13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Dining13</defName>
     <label>dining and recreation 13x13</label>
     <description>Sixteen seats, a chess table and a television corner.</description>
-    <iconPath>PresetBaseBuilder/Dining13</iconPath>
+    <iconPath>ReadyMadeRooms/Dining13</iconPath>
     <order>60</order>
     <shape>Square</shape>
     <room>Dining</room>
@@ -295,12 +295,12 @@
       <li><def>Heater</def><at>(5,1)</at><rot>North</rot></li>
       <li><def>Heater</def><at>(7,1)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Recreation11</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Recreation11</defName>
     <label>recreation room 11x11</label>
     <description>Billiards with room to play, chess, the game of Ur, television and books.</description>
-    <iconPath>PresetBaseBuilder/Recreation11</iconPath>
+    <iconPath>ReadyMadeRooms/Recreation11</iconPath>
     <order>70</order>
     <shape>Square</shape>
     <room>Dining</room>
@@ -338,12 +338,12 @@
       <li><def>PlantPot</def><at>(1,9)</at><rot>North</rot></li>
       <li><def>PlantPot</def><at>(3,9)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Kitchen13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Kitchen13</defName>
     <label>kitchen and freezer 13x13</label>
     <description>A clean kitchen, a separate butcher room and a freezer with two coolers. Set the coolers to a negative temperature.</description>
-    <iconPath>PresetBaseBuilder/Kitchen13</iconPath>
+    <iconPath>ReadyMadeRooms/Kitchen13</iconPath>
     <order>80</order>
     <shape>Square</shape>
     <room>Kitchen</room>
@@ -387,12 +387,12 @@
       <li><def>Shelf</def><at>(8,1)</at><rot>North</rot></li>
       <li><def>StandingLamp</def><at>(5,1)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Infirmary9</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Infirmary9</defName>
     <label>compact infirmary 9x9</label>
     <description>Seven medical beds around a single vitals monitor, with one side left open to reach it.</description>
-    <iconPath>PresetBaseBuilder/Infirmary9</iconPath>
+    <iconPath>ReadyMadeRooms/Infirmary9</iconPath>
     <order>90</order>
     <shape>Square</shape>
     <room>Hospital</room>
@@ -424,12 +424,12 @@
       <li><def>Heater</def><at>(7,1)</at><rot>North</rot></li>
       <li><def>Heater</def><at>(1,7)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Infirmary13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Infirmary13</defName>
     <label>infirmary 13x13</label>
     <description>Eight medical beds with vitals monitors. Mark the beds as medical if normal beds were used instead.</description>
-    <iconPath>PresetBaseBuilder/Infirmary13</iconPath>
+    <iconPath>ReadyMadeRooms/Infirmary13</iconPath>
     <order>100</order>
     <shape>Square</shape>
     <room>Hospital</room>
@@ -473,12 +473,12 @@
       <li><def>PlantPot</def><at>(1,7)</at><rot>North</rot></li>
       <li><def>PlantPot</def><at>(11,7)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Workshop13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Workshop13</defName>
     <label>workshop 13x13</label>
     <description>Five workbenches, tool cabinets and storage.</description>
-    <iconPath>PresetBaseBuilder/Workshop13</iconPath>
+    <iconPath>ReadyMadeRooms/Workshop13</iconPath>
     <order>110</order>
     <shape>Square</shape>
     <room>Workshop</room>
@@ -522,12 +522,12 @@
       <li><def>Heater</def><at>(1,3)</at><rot>North</rot></li>
       <li><def>Heater</def><at>(11,3)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Lab7</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Lab7</defName>
     <label>small laboratory 7x7</label>
     <description>One simple research bench and books, for the first days.</description>
-    <iconPath>PresetBaseBuilder/Lab7</iconPath>
+    <iconPath>ReadyMadeRooms/Lab7</iconPath>
     <order>120</order>
     <shape>Square</shape>
     <room>Laboratory</room>
@@ -549,12 +549,12 @@
       <li><def>Heater</def><at>(5,1)</at><rot>North</rot></li>
       <li><def>PlantPot</def><at>(1,5)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_HiTechLab14</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_HiTechLab14</defName>
     <label>hi-tech laboratory 14x14</label>
     <description>Four hi-tech research benches and two multi-analyzers. A single door keeps the dirt out.</description>
-    <iconPath>PresetBaseBuilder/HiTechLab14</iconPath>
+    <iconPath>ReadyMadeRooms/HiTechLab14</iconPath>
     <order>130</order>
     <shape>Square</shape>
     <room>Laboratory</room>
@@ -598,12 +598,12 @@
       <li><def>PlantPot</def><at>(12,9)</at><rot>North</rot></li>
       <li><def>PlantPot</def><at>(12,4)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Warehouse7</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Warehouse7</defName>
     <label>storeroom 7x7</label>
     <description>Six shelves for a small colony.</description>
-    <iconPath>PresetBaseBuilder/Warehouse7</iconPath>
+    <iconPath>ReadyMadeRooms/Warehouse7</iconPath>
     <order>140</order>
     <shape>Square</shape>
     <room>Storage</room>
@@ -626,12 +626,12 @@
       <li><def>Shelf</def><at>(4,5)</at><rot>North</rot></li>
       <li><def>StandingLamp</def><at>(3,5)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Warehouse13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Warehouse13</defName>
     <label>warehouse 13x13</label>
     <description>Twenty-four shelves with aisles and two doors.</description>
-    <iconPath>PresetBaseBuilder/Warehouse13</iconPath>
+    <iconPath>ReadyMadeRooms/Warehouse13</iconPath>
     <order>150</order>
     <shape>Square</shape>
     <room>Storage</room>
@@ -679,12 +679,12 @@
       <li><def>StandingLamp</def><at>(1,6)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
       <li><def>StandingLamp</def><at>(11,6)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Prison13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Prison13</defName>
     <label>prison 13x13</label>
     <description>Four cells and a single way out. Each cell has a bed, a table, a chair and a light. Set the beds for prisoners once built.</description>
-    <iconPath>PresetBaseBuilder/Prison13</iconPath>
+    <iconPath>ReadyMadeRooms/Prison13</iconPath>
     <order>160</order>
     <shape>Square</shape>
     <room>Prison</room>
@@ -730,12 +730,12 @@
       <li><def>StandingLamp</def><at>(11,4)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
       <li><def>Heater</def><at>(7,4)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Greenhouse13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Greenhouse13</defName>
     <label>greenhouse 13x13</label>
     <description>Twenty-four hydroponics basins fill the light of one sun lamp. Colonists step over the basins to work.</description>
-    <iconPath>PresetBaseBuilder/Greenhouse13</iconPath>
+    <iconPath>ReadyMadeRooms/Greenhouse13</iconPath>
     <order>170</order>
     <shape>Square</shape>
     <room>Greenhouse</room>
@@ -785,12 +785,12 @@
       <li><def>Heater</def><at>(11,1)</at><rot>North</rot></li>
       <li><def>FirefoamPopper</def><at>(11,11)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Power9</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Power9</defName>
     <label>power room 9x9</label>
     <description>Two wood-fired generators, six batteries and a firefoam popper. Use stone walls.</description>
-    <iconPath>PresetBaseBuilder/Power9</iconPath>
+    <iconPath>ReadyMadeRooms/Power9</iconPath>
     <order>180</order>
     <shape>Square</shape>
     <room>Power</room>
@@ -818,12 +818,12 @@
       <li><def>StandingLamp</def><at>(4,7)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
       <li><def>FirefoamPopper</def><at>(4,4)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Barn13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Barn13</defName>
     <label>barn 13x13</label>
     <description>Twenty-four sleeping boxes, shelves for hay and heating.</description>
-    <iconPath>PresetBaseBuilder/Barn13</iconPath>
+    <iconPath>ReadyMadeRooms/Barn13</iconPath>
     <order>190</order>
     <shape>Square</shape>
     <room>Barn</room>
@@ -878,12 +878,12 @@
       <li><def>Heater</def><at>(1,6)</at><rot>North</rot></li>
       <li><def>Heater</def><at>(11,6)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Shell7</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Shell7</defName>
     <label>empty room 7x7</label>
     <description>A small empty room with one door.</description>
-    <iconPath>PresetBaseBuilder/Shell7</iconPath>
+    <iconPath>ReadyMadeRooms/Shell7</iconPath>
     <order>200</order>
     <shape>Square</shape>
     <room>Empty</room>
@@ -897,12 +897,12 @@
       <li>#.....#</li>
       <li>###D###</li>
     </rows>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Shell13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Shell13</defName>
     <label>empty room 13x13</label>
     <description>An empty 13x13 room with one door. Its roof needs no columns.</description>
-    <iconPath>PresetBaseBuilder/Shell13</iconPath>
+    <iconPath>ReadyMadeRooms/Shell13</iconPath>
     <order>210</order>
     <shape>Square</shape>
     <room>Empty</room>
@@ -922,12 +922,12 @@
       <li>#...........#</li>
       <li>######D######</li>
     </rows>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Bedroom5x7</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Bedroom5x7</defName>
     <label>double bedroom 5x7</label>
     <description>A 3x5 interior, the cheapest size that can become very impressive once decorated.</description>
-    <iconPath>PresetBaseBuilder/Bedroom5x7</iconPath>
+    <iconPath>ReadyMadeRooms/Bedroom5x7</iconPath>
     <order>220</order>
     <shape>Rectangle</shape>
     <room>Bedroom</room>
@@ -949,12 +949,12 @@
       <li><def>Heater</def><at>(3,1)</at><rot>North</rot></li>
       <li><def>PlantPot</def><at>(3,2)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Bedrooms13x17</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Bedrooms13x17</defName>
     <label>six bedrooms 13x17</label>
     <description>Six double bedrooms on both sides of a wide corridor.</description>
-    <iconPath>PresetBaseBuilder/Bedrooms13x17</iconPath>
+    <iconPath>ReadyMadeRooms/Bedrooms13x17</iconPath>
     <order>230</order>
     <shape>Rectangle</shape>
     <room>Bedroom</room>
@@ -1012,12 +1012,12 @@
       <li><def>Heater</def><at>(11,5)</at><rot>North</rot></li>
       <li><def>StandingLamp</def><at>(8,9)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Barracks17x9</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Barracks17x9</defName>
     <label>barracks 17x9</label>
     <description>Fourteen beds in two rows with a wide aisle.</description>
-    <iconPath>PresetBaseBuilder/Barracks17x9</iconPath>
+    <iconPath>ReadyMadeRooms/Barracks17x9</iconPath>
     <order>240</order>
     <shape>Rectangle</shape>
     <room>Barracks</room>
@@ -1065,12 +1065,12 @@
       <li><def>Heater</def><at>(7,1)</at><rot>North</rot></li>
       <li><def>Heater</def><at>(9,1)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Dining19x11</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Dining19x11</defName>
     <label>great hall 19x11</label>
     <description>Twenty-four seats, chess, the game of Ur and a television corner.</description>
-    <iconPath>PresetBaseBuilder/Dining19x11</iconPath>
+    <iconPath>ReadyMadeRooms/Dining19x11</iconPath>
     <order>250</order>
     <shape>Rectangle</shape>
     <room>Dining</room>
@@ -1136,12 +1136,12 @@
       <li><def>PlantPot</def><at>(17,1)</at><rot>North</rot></li>
       <li><def>PlantPot</def><at>(1,9)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Kitchen17x9</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Kitchen17x9</defName>
     <label>kitchen and freezer 17x9</label>
     <description>Freezer on the left with the butcher table and a door outside for game, clean kitchen on the right. Set the coolers to a negative temperature.</description>
-    <iconPath>PresetBaseBuilder/Kitchen17x9</iconPath>
+    <iconPath>ReadyMadeRooms/Kitchen17x9</iconPath>
     <order>260</order>
     <shape>Rectangle</shape>
     <room>Kitchen</room>
@@ -1176,12 +1176,12 @@
       <li><def>Shelf</def><at>(14,1)</at><rot>North</rot></li>
       <li><def>StandingLamp</def><at>(12,7)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Infirmary15x9</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Infirmary15x9</defName>
     <label>infirmary 15x9</label>
     <description>Ten medical beds in pairs, one vitals monitor between each pair.</description>
-    <iconPath>PresetBaseBuilder/Infirmary15x9</iconPath>
+    <iconPath>ReadyMadeRooms/Infirmary15x9</iconPath>
     <order>270</order>
     <shape>Rectangle</shape>
     <room>Hospital</room>
@@ -1222,12 +1222,12 @@
       <li><def>PlantPot</def><at>(1,1)</at><rot>North</rot></li>
       <li><def>PlantPot</def><at>(13,1)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Workshop17x9</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Workshop17x9</defName>
     <label>workshop 17x9</label>
     <description>Six workbenches, each within reach of two tool cabinets.</description>
-    <iconPath>PresetBaseBuilder/Workshop17x9</iconPath>
+    <iconPath>ReadyMadeRooms/Workshop17x9</iconPath>
     <order>280</order>
     <shape>Rectangle</shape>
     <room>Workshop</room>
@@ -1266,12 +1266,12 @@
       <li><def>Heater</def><at>(1,4)</at><rot>North</rot></li>
       <li><def>Heater</def><at>(15,4)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Lab9x7</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Lab9x7</defName>
     <label>simple laboratory 9x7</label>
     <description>Two simple research benches.</description>
-    <iconPath>PresetBaseBuilder/Lab9x7</iconPath>
+    <iconPath>ReadyMadeRooms/Lab9x7</iconPath>
     <order>290</order>
     <shape>Rectangle</shape>
     <room>Laboratory</room>
@@ -1294,12 +1294,12 @@
       <li><def>Heater</def><at>(1,1)</at><rot>North</rot></li>
       <li><def>Bookcase</def><at>(6,1)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_HiTechLab14x9</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_HiTechLab14x9</defName>
     <label>hi-tech laboratory 14x9</label>
     <description>Two hi-tech research benches sharing a multi-analyzer.</description>
-    <iconPath>PresetBaseBuilder/HiTechLab14x9</iconPath>
+    <iconPath>ReadyMadeRooms/HiTechLab14x9</iconPath>
     <order>300</order>
     <shape>Rectangle</shape>
     <room>Laboratory</room>
@@ -1330,12 +1330,12 @@
       <li><def>PlantPot</def><at>(1,1)</at><rot>North</rot></li>
       <li><def>PlantPot</def><at>(12,1)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Warehouse19x9</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Warehouse19x9</defName>
     <label>warehouse 19x9</label>
     <description>Thirty-two shelves with aisles and two doors.</description>
-    <iconPath>PresetBaseBuilder/Warehouse19x9</iconPath>
+    <iconPath>ReadyMadeRooms/Warehouse19x9</iconPath>
     <order>310</order>
     <shape>Rectangle</shape>
     <room>Storage</room>
@@ -1387,12 +1387,12 @@
       <li><def>StandingLamp</def><at>(1,4)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
       <li><def>StandingLamp</def><at>(17,4)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Prison17x9</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Prison17x9</defName>
     <label>prison 17x9</label>
     <description>Four cells along one corridor. Each cell has a bed, a table, a chair and a light. Set the beds for prisoners once built.</description>
-    <iconPath>PresetBaseBuilder/Prison17x9</iconPath>
+    <iconPath>ReadyMadeRooms/Prison17x9</iconPath>
     <order>320</order>
     <shape>Rectangle</shape>
     <room>Prison</room>
@@ -1432,12 +1432,12 @@
       <li><def>StandingLamp</def><at>(1,1)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
       <li><def>StandingLamp</def><at>(15,1)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Greenhouse24x13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Greenhouse24x13</defName>
     <label>large greenhouse 24x13</label>
     <description>Two sun lamps and forty-eight hydroponics basins. Colonists step over the basins to work.</description>
-    <iconPath>PresetBaseBuilder/Greenhouse24x13</iconPath>
+    <iconPath>ReadyMadeRooms/Greenhouse24x13</iconPath>
     <order>330</order>
     <shape>Rectangle</shape>
     <room>Greenhouse</room>
@@ -1514,12 +1514,12 @@
       <li><def>Heater</def><at>(22,11)</at><rot>North</rot></li>
       <li><def>FirefoamPopper</def><at>(11,11)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Power13x7</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Power13x7</defName>
     <label>power room 13x7</label>
     <description>Three wood-fired generators, eight batteries and a firefoam popper. Use stone walls.</description>
-    <iconPath>PresetBaseBuilder/Power13x7</iconPath>
+    <iconPath>ReadyMadeRooms/Power13x7</iconPath>
     <order>340</order>
     <shape>Rectangle</shape>
     <room>Power</room>
@@ -1548,12 +1548,12 @@
       <li><def>StandingLamp</def><at>(11,5)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
       <li><def>FirefoamPopper</def><at>(6,5)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Barn19x9</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Barn19x9</defName>
     <label>barn 19x9</label>
     <description>Thirty-two sleeping boxes, shelves for hay and heating.</description>
-    <iconPath>PresetBaseBuilder/Barn19x9</iconPath>
+    <iconPath>ReadyMadeRooms/Barn19x9</iconPath>
     <order>350</order>
     <shape>Rectangle</shape>
     <room>Barn</room>
@@ -1610,12 +1610,12 @@
       <li><def>Heater</def><at>(1,7)</at><rot>North</rot></li>
       <li><def>Heater</def><at>(17,7)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_Shell13x9</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_Shell13x9</defName>
     <label>empty room 13x9</label>
     <description>An empty rectangular room with one door.</description>
-    <iconPath>PresetBaseBuilder/Shell13x9</iconPath>
+    <iconPath>ReadyMadeRooms/Shell13x9</iconPath>
     <order>360</order>
     <shape>Rectangle</shape>
     <room>Empty</room>
@@ -1631,12 +1631,12 @@
       <li>#...........#</li>
       <li>######D######</li>
     </rows>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_BedroomRound9</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_BedroomRound9</defName>
     <label>round bedroom 9x9</label>
     <description>A round double bedroom.</description>
-    <iconPath>PresetBaseBuilder/BedroomRound9</iconPath>
+    <iconPath>ReadyMadeRooms/BedroomRound9</iconPath>
     <order>370</order>
     <shape>Round</shape>
     <room>Bedroom</room>
@@ -1660,12 +1660,12 @@
       <li><def>Heater</def><at>(1,3)</at><rot>North</rot></li>
       <li><def>PlantPot</def><at>(6,2)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_BedroomsRound17</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_BedroomsRound17</defName>
     <label>four round bedrooms 17x17</label>
     <description>Four double bedrooms, one per quarter, around a cross-shaped corridor.</description>
-    <iconPath>PresetBaseBuilder/BedroomsRound17</iconPath>
+    <iconPath>ReadyMadeRooms/BedroomsRound17</iconPath>
     <order>380</order>
     <shape>Round</shape>
     <room>Bedroom</room>
@@ -1715,12 +1715,12 @@
       <li><def>PlantPot</def><at>(3,3)</at><rot>South</rot></li>
       <li><def>PlantPot</def><at>(3,13)</at><rot>West</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_BarracksRound13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_BarracksRound13</defName>
     <label>round barracks 13x13</label>
     <description>Nine beds around a shared table.</description>
-    <iconPath>PresetBaseBuilder/BarracksRound13</iconPath>
+    <iconPath>ReadyMadeRooms/BarracksRound13</iconPath>
     <order>390</order>
     <shape>Round</shape>
     <room>Barracks</room>
@@ -1767,12 +1767,12 @@
       <li><def>Heater</def><at>(10,2)</at><rot>North</rot></li>
       <li><def>Dresser</def><at>(3,2)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_DiningRound13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_DiningRound13</defName>
     <label>round dining hall 13x13</label>
     <description>Twelve seats around a large central table.</description>
-    <iconPath>PresetBaseBuilder/DiningRound13</iconPath>
+    <iconPath>ReadyMadeRooms/DiningRound13</iconPath>
     <order>400</order>
     <shape>Round</shape>
     <room>Dining</room>
@@ -1817,12 +1817,12 @@
       <li><def>PlantPot</def><at>(8,11)</at><rot>North</rot></li>
       <li><def>PlantPot</def><at>(4,11)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_RecreationRound13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_RecreationRound13</defName>
     <label>round recreation room 13x13</label>
     <description>Billiards in the centre, television, chess and the game of Ur around it.</description>
-    <iconPath>PresetBaseBuilder/RecreationRound13</iconPath>
+    <iconPath>ReadyMadeRooms/RecreationRound13</iconPath>
     <order>410</order>
     <shape>Round</shape>
     <room>Dining</room>
@@ -1863,12 +1863,12 @@
       <li><def>PlantPot</def><at>(8,11)</at><rot>North</rot></li>
       <li><def>PlantPot</def><at>(4,1)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_KitchenRound13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_KitchenRound13</defName>
     <label>round kitchen and freezer 13x13</label>
     <description>Freezer with the butcher table in the upper half and a door outside for game, clean kitchen below. Set the coolers to a negative temperature.</description>
-    <iconPath>PresetBaseBuilder/KitchenRound13</iconPath>
+    <iconPath>ReadyMadeRooms/KitchenRound13</iconPath>
     <order>420</order>
     <shape>Round</shape>
     <room>Kitchen</room>
@@ -1908,12 +1908,12 @@
       <li><def>StandingLamp</def><at>(2,3)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
       <li><def>StandingLamp</def><at>(10,3)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_InfirmaryRound13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_InfirmaryRound13</defName>
     <label>round infirmary 13x13</label>
     <description>Nine medical beds in three groups, medicine by the door.</description>
-    <iconPath>PresetBaseBuilder/InfirmaryRound13</iconPath>
+    <iconPath>ReadyMadeRooms/InfirmaryRound13</iconPath>
     <order>430</order>
     <shape>Round</shape>
     <room>Hospital</room>
@@ -1959,12 +1959,12 @@
       <li><def>Heater</def><at>(10,2)</at><rot>North</rot></li>
       <li><def>Heater</def><at>(2,2)</at><rot>East</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_WorkshopRound13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_WorkshopRound13</defName>
     <label>round workshop 13x13</label>
     <description>Three workbenches around two tool cabinets, with shelves beside each bench.</description>
-    <iconPath>PresetBaseBuilder/WorkshopRound13</iconPath>
+    <iconPath>ReadyMadeRooms/WorkshopRound13</iconPath>
     <order>440</order>
     <shape>Round</shape>
     <room>Workshop</room>
@@ -2004,12 +2004,12 @@
       <li><def>StandingLamp</def><at>(7,6)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
       <li><def>Heater</def><at>(8,1)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_LabRound13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_LabRound13</defName>
     <label>round hi-tech laboratory 13x13</label>
     <description>Three hi-tech research benches and two multi-analyzers.</description>
-    <iconPath>PresetBaseBuilder/LabRound13</iconPath>
+    <iconPath>ReadyMadeRooms/LabRound13</iconPath>
     <order>450</order>
     <shape>Round</shape>
     <room>Laboratory</room>
@@ -2045,12 +2045,12 @@
       <li><def>Heater</def><at>(10,2)</at><rot>North</rot></li>
       <li><def>Heater</def><at>(2,2)</at><rot>East</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_WarehouseRound13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_WarehouseRound13</defName>
     <label>round warehouse 13x13</label>
     <description>Twenty shelves with a central aisle and two doors.</description>
-    <iconPath>PresetBaseBuilder/WarehouseRound13</iconPath>
+    <iconPath>ReadyMadeRooms/WarehouseRound13</iconPath>
     <order>460</order>
     <shape>Round</shape>
     <room>Storage</room>
@@ -2094,12 +2094,12 @@
       <li><def>StandingLamp</def><at>(11,7)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
       <li><def>StandingLamp</def><at>(1,7)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_PrisonRound17</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_PrisonRound17</defName>
     <label>round prison 17x17</label>
     <description>Four cells, one per quarter, and a single way out. Each cell has a bed, a table, a chair and a light. Set the beds for prisoners once built.</description>
-    <iconPath>PresetBaseBuilder/PrisonRound17</iconPath>
+    <iconPath>ReadyMadeRooms/PrisonRound17</iconPath>
     <order>470</order>
     <shape>Round</shape>
     <room>Prison</room>
@@ -2149,12 +2149,12 @@
       <li><def>Heater</def><at>(6,6)</at><rot>South</rot></li>
       <li><def>Heater</def><at>(6,10)</at><rot>West</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_GreenhouseRound13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_GreenhouseRound13</defName>
     <label>round greenhouse 13x13</label>
     <description>The exact shape of a sun lamp's light, with no wasted wall. Twenty-four hydroponics basins fill the light of one sun lamp. Colonists step over the basins to work.</description>
-    <iconPath>PresetBaseBuilder/GreenhouseRound13</iconPath>
+    <iconPath>ReadyMadeRooms/GreenhouseRound13</iconPath>
     <order>480</order>
     <shape>Round</shape>
     <room>Greenhouse</room>
@@ -2201,12 +2201,12 @@
       <li><def>HydroponicsBasin</def><at>(10,7)</at><rot>North</rot></li>
       <li><def>HydroponicsBasin</def><at>(11,4)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_PowerRound9</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_PowerRound9</defName>
     <label>round power room 9x9</label>
     <description>One wood-fired generator, four batteries and a firefoam popper. Use stone walls.</description>
-    <iconPath>PresetBaseBuilder/PowerRound9</iconPath>
+    <iconPath>ReadyMadeRooms/PowerRound9</iconPath>
     <order>490</order>
     <shape>Round</shape>
     <room>Power</room>
@@ -2231,12 +2231,12 @@
       <li><def>StandingLamp</def><at>(6,6)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
       <li><def>FirefoamPopper</def><at>(2,6)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_BarnRound13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_BarnRound13</defName>
     <label>round barn 13x13</label>
     <description>Twenty-four sleeping boxes in a ring.</description>
-    <iconPath>PresetBaseBuilder/BarnRound13</iconPath>
+    <iconPath>ReadyMadeRooms/BarnRound13</iconPath>
     <order>500</order>
     <shape>Round</shape>
     <room>Barn</room>
@@ -2288,12 +2288,12 @@
       <li><def>Heater</def><at>(2,10)</at><rot>West</rot></li>
       <li><def>Shelf</def><at>(5,11)</at><rot>South</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_ShellRound13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_ShellRound13</defName>
     <label>empty round room 13x13</label>
     <description>An empty round room. Its roof needs no columns.</description>
-    <iconPath>PresetBaseBuilder/ShellRound13</iconPath>
+    <iconPath>ReadyMadeRooms/ShellRound13</iconPath>
     <order>510</order>
     <shape>Round</shape>
     <room>Empty</room>
@@ -2313,12 +2313,12 @@
       <li>_###.....###_</li>
       <li>___###D###___</li>
     </rows>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_HouseL13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_HouseL13</defName>
     <label>L-shaped starter house 13x13</label>
     <description>Three beds, a cooking corner, a table and a research bench. A good first building.</description>
-    <iconPath>PresetBaseBuilder/HouseL13</iconPath>
+    <iconPath>ReadyMadeRooms/HouseL13</iconPath>
     <order>520</order>
     <shape>Other</shape>
     <room>Base</room>
@@ -2361,12 +2361,12 @@
       <li><def>DiningChair</def><at>(7,1)</at><rot>North</rot><fallbacks><li>Stool</li></fallbacks></li>
       <li><def>Shelf</def><at>(9,1)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_FullBase37x25</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_FullBase37x25</defName>
     <label>complete base 37x25</label>
     <description>Four bedrooms, dining and recreation, kitchen with freezer and a warehouse, all connected.</description>
-    <iconPath>PresetBaseBuilder/FullBase37x25</iconPath>
+    <iconPath>ReadyMadeRooms/FullBase37x25</iconPath>
     <order>530</order>
     <shape>Other</shape>
     <room>Base</room>
@@ -2506,12 +2506,12 @@
       <li><def>StandingLamp</def><at>(30,6)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
       <li><def>StandingLamp</def><at>(35,6)</at><rot>North</rot><fallbacks><li>TorchLamp</li></fallbacks></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
-  <PresetBaseBuilder.PresetPlanDef>
-    <defName>PBB_CrossRec13</defName>
+  </ReadyMadeRooms.PresetPlanDef>
+  <ReadyMadeRooms.PresetPlanDef>
+    <defName>RMR_CrossRec13</defName>
     <label>cross-shaped recreation room 13x13</label>
     <description>Television, chess, the game of Ur and books, one per arm.</description>
-    <iconPath>PresetBaseBuilder/CrossRec13</iconPath>
+    <iconPath>ReadyMadeRooms/CrossRec13</iconPath>
     <order>540</order>
     <shape>Other</shape>
     <room>Dining</room>
@@ -2554,5 +2554,5 @@
       <li><def>PlantPot</def><at>(4,11)</at><rot>North</rot></li>
       <li><def>PlantPot</def><at>(8,11)</at><rot>North</rot></li>
     </things>
-  </PresetBaseBuilder.PresetPlanDef>
+  </ReadyMadeRooms.PresetPlanDef>
 </Defs>

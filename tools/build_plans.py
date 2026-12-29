@@ -720,8 +720,8 @@ def main():
     o = ['<?xml version="1.0" encoding="utf-8"?>', "<!-- Généré par tools/build_plans.py -->", "<Defs>"]
     fr = ['<?xml version="1.0" encoding="utf-8"?>', "<LanguageData>"]
     for i, p in enumerate(PLANS):
-        o += ["  <PresetBaseBuilder.PresetPlanDef>", f"    <defName>PBB_{p.name}</defName>", f"    <label>{escape(p.en)}</label>",
-              f"    <description>{escape(p.den)}</description>", f"    <iconPath>PresetBaseBuilder/{p.name}</iconPath>", f"    <order>{(i + 1) * 10}</order>", f"    <shape>{p.shape}</shape>", f"    <room>{p.room}</room>",
+        o += ["  <ReadyMadeRooms.PresetPlanDef>", f"    <defName>RMR_{p.name}</defName>", f"    <label>{escape(p.en)}</label>",
+              f"    <description>{escape(p.den)}</description>", f"    <iconPath>ReadyMadeRooms/{p.name}</iconPath>", f"    <order>{(i + 1) * 10}</order>", f"    <shape>{p.shape}</shape>", f"    <room>{p.room}</room>",
               f"    <floor>{p.floor}</floor>", "    <rows>"] + [f"      <li>{r}</li>" for r in p.rows()] + ["    </rows>"]
         if p.t:
             o.append("    <things>")
@@ -729,13 +729,13 @@ def main():
                 fb = "".join(f"<li>{f}</li>" for f in D[d][4])
                 o.append(f"      <li><def>{d}</def><at>({x},{z})</at><rot>{ROT[r]}</rot>" + (f"<fallbacks>{fb}</fallbacks>" if fb else "") + "</li>")
             o.append("    </things>")
-        o.append("  </PresetBaseBuilder.PresetPlanDef>")
-        fr += [f"  <PBB_{p.name}.label>{escape(p.fr)}</PBB_{p.name}.label>", f"  <PBB_{p.name}.description>{escape(p.dfr)}</PBB_{p.name}.description>"]
+        o.append("  </ReadyMadeRooms.PresetPlanDef>")
+        fr += [f"  <RMR_{p.name}.label>{escape(p.fr)}</RMR_{p.name}.label>", f"  <RMR_{p.name}.description>{escape(p.dfr)}</RMR_{p.name}.description>"]
         c = max(2, 248 // max(p.w, p.h)); a = draw(p, min(c, 24)); im = Image.new("RGBA", (256, 256), (0, 0, 0, 0))
-        im.paste(a, ((256 - a.width) // 2, (256 - a.height) // 2)); d = os.path.join(ROOT, "Textures/PresetBaseBuilder"); os.makedirs(d, exist_ok=True)
+        im.paste(a, ((256 - a.width) // 2, (256 - a.height) // 2)); d = os.path.join(ROOT, "Textures/ReadyMadeRooms"); os.makedirs(d, exist_ok=True)
         im.save(f"{d}/{p.name}.png")
     write("Defs/PresetPlans.xml", "\n".join(o + ["</Defs>", ""]))
-    write("Languages/French/DefInjected/PresetBaseBuilder.PresetPlanDef/PresetPlans.xml", "\n".join(fr + ["</LanguageData>", ""]))
+    write("Languages/French/DefInjected/ReadyMadeRooms.PresetPlanDef/PresetPlans.xml", "\n".join(fr + ["</LanguageData>", ""]))
     # une planche d'aperçu par forme, et une icône par forme
     try: font = ImageFont.truetype("DejaVuSans.ttf", 14)
     except OSError: font = ImageFont.load_default(14)
@@ -752,9 +752,16 @@ def main():
         sheet.save(os.path.join(ROOT, f"docs/{file}.png"))
         im = Image.new("RGBA", (128, 128), (0, 0, 0, 0)); g = ImageDraw.Draw(im)
         for box, kind in icon: getattr(g, kind)(box, fill="#3d4a55", outline="#d9dde0", width=9)
-        im.save(os.path.join(ROOT, f"Textures/PresetBaseBuilder/Shape{shape}.png"))
+        im.save(os.path.join(ROOT, f"Textures/ReadyMadeRooms/Shape{shape}.png"))
     os.makedirs(os.path.join(ROOT, "About"), exist_ok=True)
-    pv = Image.new("RGB", (640, 360), "#20272d"); im = draw(PLANS[-1], 13); pv.paste(im, ((640 - im.width) // 2, (360 - im.height) // 2), im)
+    # vignette du Workshop
+    big = lambda n: ImageFont.truetype("DejaVuSans-Bold.ttf", n)
+    pick = {p.name: p for p in PLANS}
+    pv = Image.new("RGB", (640, 360), "#20272d"); g = ImageDraw.Draw(pv)
+    g.text((320, 44), "Ready-Made Rooms", fill="white", font=big(46), anchor="mm")
+    g.text((320, 88), f"{len(PLANS)} furnished plans, one click to place", fill="#ffe27a", font=big(18), anchor="mm")
+    for name, x in (("Bedrooms13", 28), ("RecreationRound13", 229), ("CrossRec13", 430)):
+        im = draw(pick[name], 14); pv.paste(im, (x, 134), im)
     pv.save(os.path.join(ROOT, "About/Preview.png"))
     print(len(PLANS), "plans vérifiés et générés")
 

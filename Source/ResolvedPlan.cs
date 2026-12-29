@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using RimWorld;
 using Verse;
 
-namespace PresetBaseBuilder;
+namespace ReadyMadeRooms;
 
 public enum CellState { Ready, Done, Blocked }
 

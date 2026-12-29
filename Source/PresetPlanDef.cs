@@ -3,7 +3,7 @@ using RimWorld;
 using UnityEngine;
 using Verse;
 
-namespace PresetBaseBuilder;
+namespace ReadyMadeRooms;
 
 /// <summary>Premier niveau du menu : la forme.</summary>
 public enum PlanShape { Square, Rectangle, Round, Other }

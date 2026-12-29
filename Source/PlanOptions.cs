@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using RimWorld;
 using Verse;
 
-namespace PresetBaseBuilder;
+namespace ReadyMadeRooms;
 
 /// <summary>Choix du joueur, communs à tous les plans et gardés pendant la session de jeu.</summary>
 public static class PlanOptions

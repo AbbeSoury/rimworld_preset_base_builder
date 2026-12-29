@@ -3,7 +3,7 @@ using UnityEngine;
 using Verse;
 using Verse.Sound;
 
-namespace PresetBaseBuilder;
+namespace ReadyMadeRooms;
 
 /// <summary>Bouton « Carré », « Rond »... de l'onglet : ouvre la liste des plans de cette forme.</summary>
 public abstract class Designator_PlanShape : Designator
@@ -13,9 +13,9 @@ public abstract class Designator_PlanShape : Designator
     protected Designator_PlanShape(PlanShape shape)
     {
         this.shape = shape;
-        defaultLabel = ("PBB_Shape" + shape).Translate();
-        defaultDesc = "PBB_ShapeDesc".Translate();
-        icon = ContentFinder<Texture2D>.Get("PresetBaseBuilder/Shape" + shape);
+        defaultLabel = ("RMR_Shape" + shape).Translate();
+        defaultDesc = "RMR_ShapeDesc".Translate();
+        icon = ContentFinder<Texture2D>.Get("ReadyMadeRooms/Shape" + shape);
     }
 
     public override void ProcessInput(Event ev)

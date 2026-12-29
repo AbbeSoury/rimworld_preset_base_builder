@@ -5,7 +5,7 @@ using RimWorld;
 using UnityEngine;
 using Verse;
 
-namespace PresetBaseBuilder;
+namespace ReadyMadeRooms;
 
 /// <summary>Bibliothèque de plans : la forme en haut, le type de pièce à gauche, les plans à droite.</summary>
 public class Window_PlanLibrary : Window
@@ -44,21 +44,21 @@ public class Window_PlanLibrary : Window
     public override void DoWindowContents(Rect inRect)
     {
         Text.Font = GameFont.Medium;
-        Widgets.Label(new Rect(0f, 0f, inRect.width - 40f, 34f), "PBB_LibraryTitle".Translate());
+        Widgets.Label(new Rect(0f, 0f, inRect.width - 40f, 34f), "RMR_LibraryTitle".Translate());
         Text.Font = GameFont.Small;
 
         var shapes = (PlanShape[])Enum.GetValues(typeof(PlanShape));
         float w = (inRect.width - Gap * (shapes.Length - 1)) / shapes.Length;
         for (int i = 0; i < shapes.Length; i++)
-            if (Choice(new Rect(i * (w + Gap), 42f, w, 34f), ("PBB_Shape" + shapes[i]).Translate(), shapes[i] == shape))
+            if (Choice(new Rect(i * (w + Gap), 42f, w, 34f), ("RMR_Shape" + shapes[i]).Translate(), shapes[i] == shape))
                 Show(shapes[i]);
 
         float y = 90f;
-        if (Choice(new Rect(0f, y, SideWidth, 30f), "PBB_RoomAll".Translate(), room == null)) Pick(null);
+        if (Choice(new Rect(0f, y, SideWidth, 30f), "RMR_RoomAll".Translate(), room == null)) Pick(null);
         foreach (PlanRoom r in rooms)
         {
             y += 34f;
-            if (Choice(new Rect(0f, y, SideWidth, 30f), ("PBB_Room" + r).Translate(), room == r)) Pick(r);
+            if (Choice(new Rect(0f, y, SideWidth, 30f), ("RMR_Room" + r).Translate(), room == r)) Pick(r);
         }
 
         DrawPlans(new Rect(SideWidth + 16f, 90f, inRect.width - SideWidth - 16f, inRect.height - 90f));
