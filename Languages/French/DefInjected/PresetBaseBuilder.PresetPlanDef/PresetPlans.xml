@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PBB_Shell13.label>pièce vide 13x13</PBB_Shell13.label>
+  <PBB_Shell13.description>Une pièce vide de 13x13 avec une porte. Son toit tient sans colonne.</PBB_Shell13.description>
+  <PBB_Bedroom5.label>chambre simple 5x5</PBB_Bedroom5.label>
+  <PBB_Bedroom5.description>Une petite chambre bon marché pour un colon.</PBB_Bedroom5.description>
+  <PBB_Bedroom7.label>chambre double 7x7</PBB_Bedroom7.label>
+  <PBB_Bedroom7.description>Une chambre confortable pour un couple.</PBB_Bedroom7.description>
+  <PBB_Bedrooms13.label>quatre chambres 13x13</PBB_Bedrooms13.label>
+  <PBB_Bedrooms13.description>Quatre chambres doubles autour d'un couloir central.</PBB_Bedrooms13.description>
+  <PBB_Barracks13.label>dortoir 13x13</PBB_Barracks13.label>
+  <PBB_Barracks13.description>Dix lits et une table commune sous un même toit.</PBB_Barracks13.description>
+  <PBB_Dining13.label>salle à manger et loisirs 13x13</PBB_Dining13.label>
+  <PBB_Dining13.description>Seize places, une table d'échecs et un coin télévision.</PBB_Dining13.description>
+  <PBB_Kitchen13.label>cuisine et chambre froide 13x13</PBB_Kitchen13.label>
+  <PBB_Kitchen13.description>Une cuisine propre, une boucherie séparée et une chambre froide avec deux climatiseurs. Règle les climatiseurs sur une température négative.</PBB_Kitchen13.description>
+  <PBB_Infirmary13.label>infirmerie 13x13</PBB_Infirmary13.label>
+  <PBB_Infirmary13.description>Huit lits médicalisés avec moniteurs. Si des lits normaux sont posés à la place, marque-les comme médicaux.</PBB_Infirmary13.description>
+  <PBB_Workshop13.label>atelier 13x13</PBB_Workshop13.label>
+  <PBB_Workshop13.description>Cinq établis, des caisses à outils et du rangement.</PBB_Workshop13.description>
+  <PBB_Lab9x7.label>laboratoire simple 9x7</PBB_Lab9x7.label>
+  <PBB_Lab9x7.description>Deux postes de recherche basiques.</PBB_Lab9x7.description>
+  <PBB_HiTechLab14x9.label>laboratoire hi-tech 14x9</PBB_HiTechLab14x9.label>
+  <PBB_HiTechLab14x9.description>Deux postes de recherche hi-tech reliés à un multi-analyseur.</PBB_HiTechLab14x9.description>
+  <PBB_Warehouse13.label>entrepôt 13x13</PBB_Warehouse13.label>
+  <PBB_Warehouse13.description>Vingt-quatre étagères avec allées et deux portes.</PBB_Warehouse13.description>
+  <PBB_Rotunda13.label>salle ronde 13x13</PBB_Rotunda13.label>
+  <PBB_Rotunda13.description>Une salle à manger octogonale autour d'une grande table.</PBB_Rotunda13.description>
+  <PBB_CrossRec13.label>salle de loisirs en croix 13x13</PBB_CrossRec13.label>
+  <PBB_CrossRec13.description>Télévision, échecs, jeu d'Ur et livres, un par branche.</PBB_CrossRec13.description>
+  <PBB_HouseL13.label>maison de départ en L 13x13</PBB_HouseL13.label>
+  <PBB_HouseL13.description>Trois lits, un coin cuisine, une table et un poste de recherche. Un bon premier bâtiment.</PBB_HouseL13.description>
+  <PBB_FullBase37x25.label>base complète 37x25</PBB_FullBase37x25.label>
+  <PBB_FullBase37x25.description>Quatre chambres, salle à manger et loisirs, cuisine avec chambre froide et entrepôt, le tout relié.</PBB_FullBase37x25.description>
+</LanguageData>

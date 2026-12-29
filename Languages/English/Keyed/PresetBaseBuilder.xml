@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PBB_AlreadyDone>This plan is already in place.</PBB_AlreadyDone>
+  <PBB_NothingFits>Nothing from this plan can be placed here.</PBB_NothingFits>
+  <PBB_Blocked>{0} blocked parts. Hold Shift to place the rest</PBB_Blocked>
+  <PBB_NotResearched>Skipped, research missing: {0}. Place the plan again on the same spot later to add them.</PBB_NotResearched>
+  <PBB_RotateLeft>Rotate left ({0})</PBB_RotateLeft>
+  <PBB_RotateRight>Rotate right ({0})</PBB_RotateRight>
+  <PBB_Walls>Walls: {0}</PBB_Walls>
+  <PBB_Furniture>Doors and furniture: {0}</PBB_Furniture>
+  <PBB_WithFurniture>Place furniture</PBB_WithFurniture>
+  <PBB_WithPower>Use electricity</PBB_WithPower>
+  <PBB_WithFloors>Place floors</PBB_WithFloors>
+</LanguageData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <PBB_AlreadyDone>Ce plan est déjà en place.</PBB_AlreadyDone>
+  <PBB_NothingFits>Rien de ce plan ne peut être posé ici.</PBB_NothingFits>
+  <PBB_Blocked>{0} éléments bloqués. Maintiens Maj pour poser le reste</PBB_Blocked>
+  <PBB_NotResearched>Non posé, recherche manquante : {0}. Repose le plan au même endroit plus tard pour les ajouter.</PBB_NotResearched>
+  <PBB_RotateLeft>Gauche ({0})</PBB_RotateLeft>
+  <PBB_RotateRight>Droite ({0})</PBB_RotateRight>
+  <PBB_Walls>Murs : {0}</PBB_Walls>
+  <PBB_Furniture>Portes et meubles : {0}</PBB_Furniture>
+  <PBB_WithFurniture>Poser le mobilier</PBB_WithFurniture>
+  <PBB_WithPower>Utiliser l'électricité</PBB_WithPower>
+  <PBB_WithFloors>Poser les sols</PBB_WithFloors>
+</LanguageData>

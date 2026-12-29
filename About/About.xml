@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Preset Base Builder</name>
+  <author>AbbeSoury</author>
+  <packageId>AbbeSoury.PresetBaseBuilder</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Place ready-made rooms and whole bases in one click: walls, doors, wiring and furniture. Your colonists only have to build them.
+
+Pose des pièces et des bases complètes en un clic : murs, portes, câbles et mobilier. Tes colons n'ont plus qu'à construire.</description>
+</ModMetaData>
